@@ -1,0 +1,57 @@
+// swift-tools-version: 6.1
+// The swift-tools-version declares the minimum version of Swift required to build this package.
+
+import PackageDescription
+
+let package = Package(
+    name: "Persistence",
+    platforms: [
+        .iOS(.v17),
+        .tvOS(.v17),
+        .macOS(.v14),
+    ],
+    products: [
+        .library(name: "Persistence", targets: ["Persistence"]),
+        .library(name: "PersistenceTestSupport", targets: ["PersistenceTestSupport"]),
+    ],
+    dependencies: [
+        .package(path: "../../Foundations/Domain"),
+        .package(path: "../../Foundations/Ergonomics"),
+        .package(path: "../../Foundations/PMLogger"),
+
+        .package(path: "../../Shared/Localization"), // LocaleWrapper is required for country code mappings
+
+        .package(url: "https://github.com/apple/swift-log.git", exact: "1.6.4"),
+        .package(url: "https://github.com/pointfreeco/swift-dependencies", .upToNextMajor(from: "1.11.0")),
+        .package(url: "https://github.com/groue/GRDB.swift", exact: "7.9.0"),
+        .package(url: "https://github.com/pointfreeco/xctest-dynamic-overlay", .upToNextMajor(from: "1.9.0")),
+    ],
+    targets: [
+        .target(
+            name: "Persistence",
+            dependencies: [
+                "Domain",
+                "Ergonomics",
+                "PMLogger",
+                "Localization",
+                .product(name: "GRDB", package: "GRDB.swift"),
+                .product(name: "Logging", package: "swift-log"),
+                .product(name: "Dependencies", package: "swift-dependencies"),
+                .product(name: "IssueReporting", package: "xctest-dynamic-overlay"),
+            ]
+        ),
+        .target(
+            name: "PersistenceTestSupport",
+            dependencies: [
+                "Persistence",
+            ]
+        ),
+        .testTarget(
+            name: "PersistenceTests",
+            dependencies: [
+                "PersistenceTestSupport",
+            ],
+            resources: [.process("Resources")]
+        ),
+    ]
+)

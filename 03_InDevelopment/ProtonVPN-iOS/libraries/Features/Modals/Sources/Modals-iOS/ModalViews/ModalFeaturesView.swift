@@ -1,0 +1,46 @@
+//
+//  Created on 13/12/2023.
+//
+//  Copyright (c) 2023 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import ModalsShared
+import SwiftUI
+
+struct ModalFeaturesView: View {
+    let features: [Feature]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: .themeSpacing16) {
+            ForEach(features) { feature in
+                HStack(spacing: .themeSpacing8) {
+                    if let image = feature.image?.swiftUIImage {
+                        image.foregroundColor(Color(.icon, [.interactive, .active]))
+                    }
+                    if let title = feature.title(), let attrTitle = try? AttributedString(markdown: title) {
+                        Text(attrTitle).foregroundColor(Color(.text))
+                    }
+                }
+            }
+        }
+        .padding(.vertical, .themeSpacing16)
+        .padding(.horizontal, .themeSpacing24)
+        .themeBorder(cornerRadius: .radius12)
+    }
+}
+
+#Preview("Modal Features") {
+    ModalFeaturesView(features: [.banner])
+}

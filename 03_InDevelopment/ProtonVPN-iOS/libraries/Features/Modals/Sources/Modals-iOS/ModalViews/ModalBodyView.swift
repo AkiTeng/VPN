@@ -1,0 +1,169 @@
+//
+//  Created on 13/12/2023.
+//
+//  Copyright (c) 2023 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import ModalsShared
+import SwiftUI
+import Theme
+
+struct ModalBodyView: View {
+    let modalType: ModalType
+    let modalModel: ModalModel
+
+    private let onFeatureUpdate: ((Feature) -> Void)?
+
+    init(
+        modalType: ModalType,
+        onFeatureUpdate: ((Feature) -> Void)? = nil
+    ) {
+        self.modalType = modalType
+        self.modalModel = modalType.modalModel()
+        self.onFeatureUpdate = onFeatureUpdate
+    }
+
+    var body: some View {
+        if modalType.shouldVerticallyCenterContent {
+            VerticallyCenteringScrollView {
+                content
+            }
+            .padding(.horizontal, .themeSpacing16)
+        } else {
+            ScrollView {
+                content.frame(maxHeight: .infinity, alignment: .top)
+            }
+        }
+    }
+
+    private var content: some View {
+        VStack(spacing: 0) {
+            Group {
+                modalType.artImage()
+            }
+            .accessibilityHidden(true)
+
+            Group {
+                mainContent
+
+                Spacer().frame(height: .themeSpacing24)
+
+                featuresContentView
+            }
+            .padding(.horizontal, .themeSpacing16)
+        }
+    }
+
+    @ViewBuilder
+    private var mainContent: some View {
+        if let (stepCount, totalStepCount) = modalType.multipleStepsModal {
+            VStack(spacing: .themeSpacing8) {
+                ProgressView(value: Double(stepCount) / Double(totalStepCount))
+                    .progressViewStyle(.linear)
+                    .tint(Asset.onboardingTint.swiftUIColor)
+                    .padding(.top, .themeSpacing8)
+
+                Text("Step \(stepCount) of \(totalStepCount)")
+                    .foregroundColor(Color(.text, .weak))
+                    .themeFont(.caption(emphasised: false))
+                    .multilineTextAlignment(.center)
+                    .padding(.bottom, .themeSpacing8)
+            }
+            .padding(.vertical, .themeSpacing24)
+        }
+
+        VStack(spacing: .themeSpacing8) {
+            Text(modalModel.title)
+                .themeFont(.headline)
+                .multilineTextAlignment(.center)
+            if let subtitle = modalModel.subtitle?.attributedString {
+                Text(subtitle)
+                    .themeFont(.body1(.regular))
+                    .foregroundColor(subtitleContentColor)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .padding(.horizontal, .themeSpacing16)
+    }
+
+    @ViewBuilder
+    private var featuresContentView: some View {
+        let features = modalModel.features
+        if shouldDisplaySpecificFeatures(features) {
+            VStack(alignment: .leading, spacing: .zero) {
+                ForEach(features) { feature in
+                    if case .banner = feature {
+                        NoLogsBannerView(useAlternateWording: shouldBannerUseAlternateWording)
+                    } else if case let .toggle(id, title, subtitle, initialState) = feature {
+                        ToggleFeatureView(title: title, subtitle: subtitle, initialState: initialState) { newValue in
+                            onFeatureUpdate?(.toggle(id: id, title: title, subtitle: subtitle, state: newValue))
+                        }
+                        .onAppear {
+                            onFeatureUpdate?(feature) // initial call
+                        }
+                    }
+                }
+            }
+        } else if !features.isEmpty {
+            ModalFeaturesView(features: features)
+        }
+    }
+
+    private func shouldDisplaySpecificFeatures(_ features: some Collection<Feature>) -> Bool {
+        features.contains { feature in
+            switch feature {
+            case .banner:
+                true
+            case .toggle:
+                true
+            default:
+                false
+            }
+        }
+    }
+
+    private var shouldBannerUseAlternateWording: Bool {
+        switch modalType {
+        case .onboardingWelcome:
+            true
+        default:
+            false
+        }
+    }
+
+    private var subtitleContentColor: Color {
+        switch modalType {
+        case .onboardingWelcome, .onboardingGetStarted:
+            .white
+        default:
+            Color(.text, .weak)
+        }
+    }
+}
+
+private extension ModalModel.Subtitle {
+    var attributedString: AttributedString? {
+        let markdown = boldText
+            .reduce(into: text) { partialResult, boldPart in
+                partialResult = partialResult.replacingOccurrences(of: boldPart, with: "**\(boldPart)**")
+            }
+        return try? AttributedString(markdown: markdown, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))
+    }
+}
+
+#Preview("ModalBody") {
+    ModalBodyView(modalType: .onboardingGetStarted)
+}

@@ -1,0 +1,1824 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F297A2E2B63B1E100BC487D /* ProtonCoreTestingToolkitUITestsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1F297A2D2B63B1E100BC487D /* ProtonCoreTestingToolkitUITestsCore */; };
+		4C93F5792CDCD9B8006BFD77 /* Ergonomics in Frameworks */ = {isa = PBXBuildFile; productRef = 4C93F5782CDCD9B8006BFD77 /* Ergonomics */; };
+		4CEFB7572D3E69A600CE36FD /* Strings in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB7562D3E69A600CE36FD /* Strings */; };
+		4CEFB7592D3E69F800CE36FD /* ProtonCoreQuarkCommands in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB7582D3E69F800CE36FD /* ProtonCoreQuarkCommands */; };
+		4CEFB75B2D3E6A2400CE36FD /* ProtonCoreLog in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB75A2D3E6A2400CE36FD /* ProtonCoreLog */; };
+		4CEFB75D2D3E6A3700CE36FD /* ProtonCoreDoh in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB75C2D3E6A3700CE36FD /* ProtonCoreDoh */; };
+		4CEFB75F2D3E6A3B00CE36FD /* ProtonCoreEnvironment in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB75E2D3E6A3B00CE36FD /* ProtonCoreEnvironment */; };
+		4CEFB7612D3E6A4700CE36FD /* ProtonCoreTestingToolkitUnitTestsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB7602D3E6A4700CE36FD /* ProtonCoreTestingToolkitUnitTestsCore */; };
+		4CEFB7632D3E6A5E00CE36FD /* ProtonCoreHumanVerification in Frameworks */ = {isa = PBXBuildFile; productRef = 4CEFB7622D3E6A5E00CE36FD /* ProtonCoreHumanVerification */; };
+		6640FF2A2ED5B09B004A4A9A /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E148AE5221C1683D007AB65A /* NetworkExtension.framework */; };
+		6640FF322ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6640FF292ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6640FF3A2ED5B1A2004A4A9A /* ProTUNExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 6640FF392ED5B1A2004A4A9A /* ProTUNExtension */; };
+		77E01AC92CC10AB40013F3D7 /* UITestsHelpers in Frameworks */ = {isa = PBXBuildFile; productRef = 77E01AC82CC10AB40013F3D7 /* UITestsHelpers */; };
+		77E12E622C89B76E000803B1 /* ProtonCoreTestingToolkitPerformance in Frameworks */ = {isa = PBXBuildFile; productRef = 77E12E612C89B76E000803B1 /* ProtonCoreTestingToolkitPerformance */; };
+		A41554992ECB965000794B1A /* ios_app in Frameworks */ = {isa = PBXBuildFile; productRef = A41554982ECB965000794B1A /* ios_app */; };
+		A41554D22ECC84B400794B1A /* VPNLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A41554D12ECC84B400794B1A /* VPNLaunchScreen.storyboard */; };
+		A44463C82ECF17200008288D /* ProtonVPN_ike_root.der in Resources */ = {isa = PBXBuildFile; fileRef = A44463C72ECF17200008288D /* ProtonVPN_ike_root.der */; };
+		A468180C2FD882BF00901B14 /* ProtonCoreCryptoVPNPatchedGoImplementation in Frameworks */ = {isa = PBXBuildFile; productRef = A468180B2FD882BF00901B14 /* ProtonCoreCryptoVPNPatchedGoImplementation */; };
+		A48BE9B42E05AEA300B891DA /* Atlantis in Frameworks */ = {isa = PBXBuildFile; productRef = A48BE9B32E05AEA300B891DA /* Atlantis */; };
+		A48FC3422DCBAD210042759B /* WidgetIntents in Frameworks */ = {isa = PBXBuildFile; productRef = A48FC3412DCBAD210042759B /* WidgetIntents */; };
+		A4A30E642EE2F1200086D938 /* OHHTTPStubs in Frameworks */ = {isa = PBXBuildFile; productRef = A4A30E632EE2F1200086D938 /* OHHTTPStubs */; };
+		A4A30E662EE2F1200086D938 /* OHHTTPStubsSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A4A30E652EE2F1200086D938 /* OHHTTPStubsSwift */; };
+		AD70D75E2B63238400B39ABA /* PMLogger in Frameworks */ = {isa = PBXBuildFile; productRef = AD70D75D2B63238400B39ABA /* PMLogger */; };
+		E531EB3C2A78EE9D00E56D7D /* fusion in Frameworks */ = {isa = PBXBuildFile; productRef = E531EB3B2A78EE9D00E56D7D /* fusion */; };
+		E531EB3E2A78EF6300E56D7D /* ProtonCoreTestingToolkitUITestsLogin in Frameworks */ = {isa = PBXBuildFile; productRef = E531EB3D2A78EF6300E56D7D /* ProtonCoreTestingToolkitUITestsLogin */; };
+		E531EB402A78F74900E56D7D /* ProtonCoreTestingToolkitUnitTestsLoginUI in Frameworks */ = {isa = PBXBuildFile; productRef = E531EB3F2A78F74900E56D7D /* ProtonCoreTestingToolkitUnitTestsLoginUI */; };
+		E531EB422A78F98D00E56D7D /* ProtonCoreTestingToolkitUITestsPaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = E531EB412A78F98D00E56D7D /* ProtonCoreTestingToolkitUITestsPaymentsUI */; };
+		E55CCA9E2D30121E00FD0AAD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E55CCA9D2D30121E00FD0AAD /* SwiftUI.framework */; };
+		E55CCAAB2D30122100FD0AAD /* ConnectWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E55CCA9A2D30121E00FD0AAD /* ConnectWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E55CCABF2D3142ED00FD0AAD /* ConnectWidget in Frameworks */ = {isa = PBXBuildFile; productRef = E55CCABE2D3142ED00FD0AAD /* ConnectWidget */; };
+		E5CE8CE02F73F37800AE36BD /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5CE8CDF2F73F37800AE36BD /* Localizable.xcstrings */; };
+		E5ECD4852F39DC55008FEFA7 /* WidgetIntents in Frameworks */ = {isa = PBXBuildFile; productRef = E5ECD4842F39DC55008FEFA7 /* WidgetIntents */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6640FF302ED5B09B004A4A9A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 791DE5D1208DDA3000A29EA5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6640FF282ED5B09B004A4A9A;
+			remoteInfo = "ProTUN-Extension-Mobile";
+		};
+		791DE5F0208DDA3200A29EA5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 791DE5D1208DDA3000A29EA5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 791DE5D8208DDA3000A29EA5;
+			remoteInfo = ProtonVPN;
+		};
+		D5811D82229BBD870087B63A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 791DE5D1208DDA3000A29EA5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 791DE5D8208DDA3000A29EA5;
+			remoteInfo = ProtonVPN;
+		};
+		E55CCAA92D30122100FD0AAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 791DE5D1208DDA3000A29EA5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E55CCA992D30121E00FD0AAD;
+			remoteInfo = ConnectWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E148AE4E21C141B0007AB65A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6640FF322ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex in Embed Foundation Extensions */,
+				E55CCAAB2D30122100FD0AAD /* ConnectWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3521E0F264A9D2C0070F177 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6640FF292ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ProTUN-Extension-Mobile.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		791DE5D9208DDA3000A29EA5 /* ProtonVPN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProtonVPN.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		791DE5EF208DDA3200A29EA5 /* ProtonVPNTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProtonVPNTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A41554D12ECC84B400794B1A /* VPNLaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = VPNLaunchScreen.storyboard; path = "../../external/protoncore/libraries/UIFoundations/Resources-iOS/Resources-iOS/LaunchScreenStoryboards/VPNLaunchScreen.storyboard"; sourceTree = SOURCE_ROOT; };
+		A44463C72ECF17200008288D /* ProtonVPN_ike_root.der */ = {isa = PBXFileReference; lastKnownFileType = file; name = ProtonVPN_ike_root.der; path = ../../libraries/Core/LegacyCommon/Sources/LegacyCommon/Resources/ProtonVPN_ike_root.der; sourceTree = SOURCE_ROOT; };
+		ADA595EC2F34C0670087E150 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		D573D113264A70980033CE19 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		D5811D7D229BBD870087B63A /* ProtonVPNUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProtonVPNUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E148AE3F21C141B0007AB65A /* NotificationCenter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NotificationCenter.framework; path = System/Library/Frameworks/NotificationCenter.framework; sourceTree = SDKROOT; };
+		E148AE5221C1683D007AB65A /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		E18006E6218B0B7B009E01E3 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		E198D6B02163B31A00F2F0E0 /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
+		E55CCA9A2D30121E00FD0AAD /* ConnectWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ConnectWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E55CCA9B2D30121E00FD0AAD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E55CCA9D2D30121E00FD0AAD /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E5CE8CDF2F73F37800AE36BD /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = ../../libraries/Shared/WidgetIntents/Sources/WidgetIntents/Resources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
+		F38BB450265C0CF600329619 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Config.xcconfig; path = ../ios/Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6640FF372ED5B09B004A4A9A /* Exceptions for "ProTUN-Extension-Mobile" folder in "ProTUN-Extension-Mobile" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6640FF282ED5B09B004A4A9A /* ProTUN-Extension-Mobile */;
+		};
+		A454BAD42FDC15A600218EF0 /* Exceptions for "ProtonVPN" folder in "ProTUN-Extension-Mobile" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Properties/Client.plist,
+			);
+			target = 6640FF282ED5B09B004A4A9A /* ProTUN-Extension-Mobile */;
+		};
+		A46819272FD95AD100901B14 /* Exceptions for "ProtonVPNTests" folder in "ProtonVPNTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TestAppDelegate.swift,
+			);
+			target = 791DE5EE208DDA3200A29EA5 /* ProtonVPNTests */;
+		};
+		A4681A602FD95CFA00901B14 /* Exceptions for "ProtonVPNUITests" folder in "ProtonVPNUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.gitignore,
+				credentials_bf22.example.plist,
+				credentials.example.plist,
+				Info.plist,
+				subusercredentials.example.plist,
+				twofausercredentials.example.plist,
+				twopasstwofausercredentials.example.plist,
+				twopassusercredentials.example.plist,
+			);
+			target = D5811D7C229BBD870087B63A /* ProtonVPNUITests */;
+		};
+		A4681A982FD95ECB00901B14 /* Exceptions for "ProtonVPN" folder in "ProtonVPN" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Info-Debug.plist",
+				Info.plist,
+				ObfuscatedConstants.example.swift,
+			);
+			target = 791DE5D8208DDA3000A29EA5 /* ProtonVPN */;
+		};
+		A4681A992FD95ECB00901B14 /* Exceptions for "ProtonVPN" folder in "ProtonVPNUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ObfuscatedConstants.swift,
+			);
+			target = D5811D7C229BBD870087B63A /* ProtonVPNUITests */;
+		};
+		E55CCAAF2D30122100FD0AAD /* Exceptions for "ConnectWidget" folder in "ConnectWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E55CCA992D30121E00FD0AAD /* ConnectWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6640FF2B2ED5B09B004A4A9A /* ProTUN-Extension-Mobile */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6640FF372ED5B09B004A4A9A /* Exceptions for "ProTUN-Extension-Mobile" folder in "ProTUN-Extension-Mobile" target */,
+			);
+			path = "ProTUN-Extension-Mobile";
+			sourceTree = "<group>";
+		};
+		A46819202FD95AC600901B14 /* TestPlans */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TestPlans;
+			sourceTree = "<group>";
+		};
+		A46819252FD95AD000901B14 /* ProtonVPNTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A46819272FD95AD100901B14 /* Exceptions for "ProtonVPNTests" folder in "ProtonVPNTests" target */,
+			);
+			path = ProtonVPNTests;
+			sourceTree = "<group>";
+		};
+		A4681A262FD95CF900901B14 /* ProtonVPNUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A4681A602FD95CFA00901B14 /* Exceptions for "ProtonVPNUITests" folder in "ProtonVPNUITests" target */,
+			);
+			path = ProtonVPNUITests;
+			sourceTree = "<group>";
+		};
+		A4681A8A2FD95ECA00901B14 /* ProtonVPN */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A4681A982FD95ECB00901B14 /* Exceptions for "ProtonVPN" folder in "ProtonVPN" target */,
+				A4681A992FD95ECB00901B14 /* Exceptions for "ProtonVPN" folder in "ProtonVPNUITests" target */,
+				A454BAD42FDC15A600218EF0 /* Exceptions for "ProtonVPN" folder in "ProTUN-Extension-Mobile" target */,
+			);
+			path = ProtonVPN;
+			sourceTree = "<group>";
+		};
+		E55CCA9F2D30121E00FD0AAD /* ConnectWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E55CCAAF2D30122100FD0AAD /* Exceptions for "ConnectWidget" folder in "ConnectWidgetExtension" target */,
+			);
+			path = ConnectWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6640FF262ED5B09B004A4A9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6640FF3A2ED5B1A2004A4A9A /* ProTUNExtension in Frameworks */,
+				6640FF2A2ED5B09B004A4A9A /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5D6208DDA3000A29EA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4A30E642EE2F1200086D938 /* OHHTTPStubs in Frameworks */,
+				A468180C2FD882BF00901B14 /* ProtonCoreCryptoVPNPatchedGoImplementation in Frameworks */,
+				A4A30E662EE2F1200086D938 /* OHHTTPStubsSwift in Frameworks */,
+				A48BE9B42E05AEA300B891DA /* Atlantis in Frameworks */,
+				A48FC3422DCBAD210042759B /* WidgetIntents in Frameworks */,
+				A41554992ECB965000794B1A /* ios_app in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5EC208DDA3200A29EA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5811D7A229BBD870087B63A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C93F5792CDCD9B8006BFD77 /* Ergonomics in Frameworks */,
+				4CEFB7592D3E69F800CE36FD /* ProtonCoreQuarkCommands in Frameworks */,
+				4CEFB7632D3E6A5E00CE36FD /* ProtonCoreHumanVerification in Frameworks */,
+				4CEFB7572D3E69A600CE36FD /* Strings in Frameworks */,
+				AD70D75E2B63238400B39ABA /* PMLogger in Frameworks */,
+				E531EB3C2A78EE9D00E56D7D /* fusion in Frameworks */,
+				4CEFB75F2D3E6A3B00CE36FD /* ProtonCoreEnvironment in Frameworks */,
+				77E01AC92CC10AB40013F3D7 /* UITestsHelpers in Frameworks */,
+				E531EB402A78F74900E56D7D /* ProtonCoreTestingToolkitUnitTestsLoginUI in Frameworks */,
+				77E12E622C89B76E000803B1 /* ProtonCoreTestingToolkitPerformance in Frameworks */,
+				E531EB3E2A78EF6300E56D7D /* ProtonCoreTestingToolkitUITestsLogin in Frameworks */,
+				E531EB422A78F98D00E56D7D /* ProtonCoreTestingToolkitUITestsPaymentsUI in Frameworks */,
+				4CEFB75B2D3E6A2400CE36FD /* ProtonCoreLog in Frameworks */,
+				4CEFB7612D3E6A4700CE36FD /* ProtonCoreTestingToolkitUnitTestsCore in Frameworks */,
+				4CEFB75D2D3E6A3700CE36FD /* ProtonCoreDoh in Frameworks */,
+				1F297A2E2B63B1E100BC487D /* ProtonCoreTestingToolkitUITestsCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E55CCA972D30121E00FD0AAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E55CCA9E2D30121E00FD0AAD /* SwiftUI.framework in Frameworks */,
+				E5ECD4852F39DC55008FEFA7 /* WidgetIntents in Frameworks */,
+				E55CCABF2D3142ED00FD0AAD /* ConnectWidget in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		791DE5D0208DDA3000A29EA5 = {
+			isa = PBXGroup;
+			children = (
+				F38BB450265C0CF600329619 /* Config.xcconfig */,
+				ADA595EC2F34C0670087E150 /* Version.xcconfig */,
+				A4681A6F2FD95E5700901B14 /* External */,
+				A4681A8A2FD95ECA00901B14 /* ProtonVPN */,
+				A46819202FD95AC600901B14 /* TestPlans */,
+				A46819252FD95AD000901B14 /* ProtonVPNTests */,
+				A4681A262FD95CF900901B14 /* ProtonVPNUITests */,
+				E55CCA9F2D30121E00FD0AAD /* ConnectWidget */,
+				6640FF2B2ED5B09B004A4A9A /* ProTUN-Extension-Mobile */,
+				791DE5DA208DDA3000A29EA5 /* Products */,
+				7995FCFF2090A66F0030E1EB /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		791DE5DA208DDA3000A29EA5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				791DE5D9208DDA3000A29EA5 /* ProtonVPN.app */,
+				791DE5EF208DDA3200A29EA5 /* ProtonVPNTests.xctest */,
+				D5811D7D229BBD870087B63A /* ProtonVPNUITests.xctest */,
+				E55CCA9A2D30121E00FD0AAD /* ConnectWidgetExtension.appex */,
+				6640FF292ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7995FCFF2090A66F0030E1EB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D573D113264A70980033CE19 /* UIKit.framework */,
+				E148AE5221C1683D007AB65A /* NetworkExtension.framework */,
+				E18006E6218B0B7B009E01E3 /* StoreKit.framework */,
+				E198D6B02163B31A00F2F0E0 /* libc++.tbd */,
+				E148AE3F21C141B0007AB65A /* NotificationCenter.framework */,
+				E55CCA9B2D30121E00FD0AAD /* WidgetKit.framework */,
+				E55CCA9D2D30121E00FD0AAD /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A4681A6F2FD95E5700901B14 /* External */ = {
+			isa = PBXGroup;
+			children = (
+				A41554D12ECC84B400794B1A /* VPNLaunchScreen.storyboard */,
+				E5CE8CDF2F73F37800AE36BD /* Localizable.xcstrings */,
+				A44463C72ECF17200008288D /* ProtonVPN_ike_root.der */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6640FF282ED5B09B004A4A9A /* ProTUN-Extension-Mobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6640FF382ED5B09B004A4A9A /* Build configuration list for PBXNativeTarget "ProTUN-Extension-Mobile" */;
+			buildPhases = (
+				66949C3F2ED5BD8C009680B0 /* Swiftlint */,
+				6640FF252ED5B09B004A4A9A /* Sources */,
+				6640FF262ED5B09B004A4A9A /* Frameworks */,
+				6640FF272ED5B09B004A4A9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6640FF2B2ED5B09B004A4A9A /* ProTUN-Extension-Mobile */,
+			);
+			name = "ProTUN-Extension-Mobile";
+			packageProductDependencies = (
+				6640FF392ED5B1A2004A4A9A /* ProTUNExtension */,
+			);
+			productName = "ProTUN-Extension-Mobile";
+			productReference = 6640FF292ED5B09B004A4A9A /* ProTUN-Extension-Mobile.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		791DE5D8208DDA3000A29EA5 /* ProtonVPN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 791DE603208DDA3200A29EA5 /* Build configuration list for PBXNativeTarget "ProtonVPN" */;
+			buildPhases = (
+				791DE5D5208DDA3000A29EA5 /* Sources */,
+				791DE5D6208DDA3000A29EA5 /* Frameworks */,
+				791DE5D7208DDA3000A29EA5 /* Resources */,
+				E148AE4E21C141B0007AB65A /* Embed Foundation Extensions */,
+				D5136C0C2284154F0002C095 /* Run SwiftLint Script */,
+				F3521E0F264A9D2C0070F177 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E55CCAAA2D30122100FD0AAD /* PBXTargetDependency */,
+				6640FF312ED5B09B004A4A9A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A4681A8A2FD95ECA00901B14 /* ProtonVPN */,
+			);
+			name = ProtonVPN;
+			packageProductDependencies = (
+				A48BE9B32E05AEA300B891DA /* Atlantis */,
+				A48FC3412DCBAD210042759B /* WidgetIntents */,
+				A41554982ECB965000794B1A /* ios_app */,
+				A4A30E632EE2F1200086D938 /* OHHTTPStubs */,
+				A4A30E652EE2F1200086D938 /* OHHTTPStubsSwift */,
+				A468180B2FD882BF00901B14 /* ProtonCoreCryptoVPNPatchedGoImplementation */,
+			);
+			productName = ProtonVPN;
+			productReference = 791DE5D9208DDA3000A29EA5 /* ProtonVPN.app */;
+			productType = "com.apple.product-type.application";
+		};
+		791DE5EE208DDA3200A29EA5 /* ProtonVPNTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 791DE606208DDA3200A29EA5 /* Build configuration list for PBXNativeTarget "ProtonVPNTests" */;
+			buildPhases = (
+				791DE5EB208DDA3200A29EA5 /* Sources */,
+				791DE5EC208DDA3200A29EA5 /* Frameworks */,
+				791DE5ED208DDA3200A29EA5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				791DE5F1208DDA3200A29EA5 /* PBXTargetDependency */,
+			);
+			name = ProtonVPNTests;
+			productName = ProtonVPNTests;
+			productReference = 791DE5EF208DDA3200A29EA5 /* ProtonVPNTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D5811D7C229BBD870087B63A /* ProtonVPNUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5811D86229BBD870087B63A /* Build configuration list for PBXNativeTarget "ProtonVPNUITests" */;
+			buildPhases = (
+				D5811D79229BBD870087B63A /* Sources */,
+				D5811D7A229BBD870087B63A /* Frameworks */,
+				D5811D7B229BBD870087B63A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D5811D83229BBD870087B63A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A4681A262FD95CF900901B14 /* ProtonVPNUITests */,
+			);
+			name = ProtonVPNUITests;
+			packageProductDependencies = (
+				E531EB3B2A78EE9D00E56D7D /* fusion */,
+				E531EB3D2A78EF6300E56D7D /* ProtonCoreTestingToolkitUITestsLogin */,
+				E531EB3F2A78F74900E56D7D /* ProtonCoreTestingToolkitUnitTestsLoginUI */,
+				E531EB412A78F98D00E56D7D /* ProtonCoreTestingToolkitUITestsPaymentsUI */,
+				AD70D75D2B63238400B39ABA /* PMLogger */,
+				1F297A2D2B63B1E100BC487D /* ProtonCoreTestingToolkitUITestsCore */,
+				77E12E612C89B76E000803B1 /* ProtonCoreTestingToolkitPerformance */,
+				77E01AC82CC10AB40013F3D7 /* UITestsHelpers */,
+				4C93F5782CDCD9B8006BFD77 /* Ergonomics */,
+				4CEFB7562D3E69A600CE36FD /* Strings */,
+				4CEFB7582D3E69F800CE36FD /* ProtonCoreQuarkCommands */,
+				4CEFB75A2D3E6A2400CE36FD /* ProtonCoreLog */,
+				4CEFB75C2D3E6A3700CE36FD /* ProtonCoreDoh */,
+				4CEFB75E2D3E6A3B00CE36FD /* ProtonCoreEnvironment */,
+				4CEFB7602D3E6A4700CE36FD /* ProtonCoreTestingToolkitUnitTestsCore */,
+				4CEFB7622D3E6A5E00CE36FD /* ProtonCoreHumanVerification */,
+			);
+			productName = ProtonVPNUITests;
+			productReference = D5811D7D229BBD870087B63A /* ProtonVPNUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E55CCA992D30121E00FD0AAD /* ConnectWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E55CCAB02D30122100FD0AAD /* Build configuration list for PBXNativeTarget "ConnectWidgetExtension" */;
+			buildPhases = (
+				E55CCA962D30121E00FD0AAD /* Sources */,
+				E55CCA972D30121E00FD0AAD /* Frameworks */,
+				E55CCA982D30121E00FD0AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E55CCA9F2D30121E00FD0AAD /* ConnectWidget */,
+			);
+			name = ConnectWidgetExtension;
+			packageProductDependencies = (
+				E55CCABE2D3142ED00FD0AAD /* ConnectWidget */,
+				E5ECD4842F39DC55008FEFA7 /* WidgetIntents */,
+			);
+			productName = ConnectWidgetExtension;
+			productReference = E55CCA9A2D30121E00FD0AAD /* ConnectWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		791DE5D1208DDA3000A29EA5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				ORGANIZATIONNAME = "Proton Technologies AG";
+				TargetAttributes = {
+					6640FF282ED5B09B004A4A9A = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					791DE5D8208DDA3000A29EA5 = {
+						CreatedOnToolsVersion = 9.3;
+						LastSwiftMigration = 1020;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 1;
+							};
+							com.apple.Keychain = {
+								enabled = 1;
+							};
+							com.apple.NetworkExtensions.iOS = {
+								enabled = 1;
+							};
+							com.apple.VPNLite = {
+								enabled = 1;
+							};
+						};
+					};
+					791DE5EE208DDA3200A29EA5 = {
+						CreatedOnToolsVersion = 9.3;
+						LastSwiftMigration = 1020;
+						TestTargetID = 791DE5D8208DDA3000A29EA5;
+					};
+					D5811D7C229BBD870087B63A = {
+						CreatedOnToolsVersion = 10.2.1;
+						TestTargetID = 791DE5D8208DDA3000A29EA5;
+					};
+					E55CCA992D30121E00FD0AAD = {
+						CreatedOnToolsVersion = 16.1;
+					};
+				};
+			};
+			buildConfigurationList = 791DE5D4208DDA3000A29EA5 /* Build configuration list for PBXProject "iOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				pl,
+				nl,
+				fr,
+				it,
+				"pt-BR",
+				es,
+				de,
+				ru,
+				fa,
+				el,
+				ja,
+				id,
+				pt,
+				tr,
+				uk,
+				"es-419",
+				cs,
+				ro,
+				be,
+				sk,
+				fi,
+				sv,
+				"zh-Hant",
+				ka,
+				ko,
+				"sl-SI",
+				ca,
+				hu,
+				nb,
+				"zh-Hans",
+				da,
+				ar,
+				fil,
+				th,
+				vi,
+			);
+			mainGroup = 791DE5D0208DDA3000A29EA5;
+			packageReferences = (
+				A48BE9B22E05AEA300B891DA /* XCRemoteSwiftPackageReference "atlantis" */,
+				A4A30E622EE2F1200086D938 /* XCRemoteSwiftPackageReference "OHHTTPStubs" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 791DE5DA208DDA3000A29EA5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				791DE5D8208DDA3000A29EA5 /* ProtonVPN */,
+				791DE5EE208DDA3200A29EA5 /* ProtonVPNTests */,
+				D5811D7C229BBD870087B63A /* ProtonVPNUITests */,
+				E55CCA992D30121E00FD0AAD /* ConnectWidgetExtension */,
+				6640FF282ED5B09B004A4A9A /* ProTUN-Extension-Mobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6640FF272ED5B09B004A4A9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5D7208DDA3000A29EA5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5CE8CE02F73F37800AE36BD /* Localizable.xcstrings in Resources */,
+				A44463C82ECF17200008288D /* ProtonVPN_ike_root.der in Resources */,
+				A41554D22ECC84B400794B1A /* VPNLaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5ED208DDA3200A29EA5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5811D7B229BBD870087B63A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E55CCA982D30121E00FD0AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		66949C3F2ED5BD8C009680B0 /* Swiftlint */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = Swiftlint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [[ \"$(uname -m)\" == \"arm64\" ]]; then\n    export PATH=\"/opt/homebrew/bin:$PATH\"\nfi\n\nif command -v swiftlint >/dev/null 2>&1; then\n    swiftlint \\\n        --working-directory \"${PROJECT_DIR}/ProTUN-Extension-Mobile\" \\\n        --config \"${PROJECT_DIR}/../../.swiftlint.yml\"\nelse\n    echo \"Swiftlint not found, skipping...\"\nfi\n";
+		};
+		D5136C0C2284154F0002C095 /* Run SwiftLint Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run SwiftLint Script";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [[ \"$(uname -m)\" == arm64 ]]\nthen\n    export PATH=\"/opt/homebrew/bin:$PATH\"\nfi\n\nif command -v swiftlint >/dev/null 2>&1\nthen\n    swiftlint --config ../../.swiftlint.yml\nelse\n    echo \"Swiftlint not found, skipping...\"\nfi\n\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6640FF252ED5B09B004A4A9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5D5208DDA3000A29EA5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		791DE5EB208DDA3200A29EA5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5811D79229BBD870087B63A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E55CCA962D30121E00FD0AAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6640FF312ED5B09B004A4A9A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6640FF282ED5B09B004A4A9A /* ProTUN-Extension-Mobile */;
+			targetProxy = 6640FF302ED5B09B004A4A9A /* PBXContainerItemProxy */;
+		};
+		791DE5F1208DDA3200A29EA5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 791DE5D8208DDA3000A29EA5 /* ProtonVPN */;
+			targetProxy = 791DE5F0208DDA3200A29EA5 /* PBXContainerItemProxy */;
+		};
+		D5811D83229BBD870087B63A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 791DE5D8208DDA3000A29EA5 /* ProtonVPN */;
+			targetProxy = D5811D82229BBD870087B63A /* PBXContainerItemProxy */;
+		};
+		E55CCAAA2D30122100FD0AAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E55CCA992D30121E00FD0AAD /* ConnectWidgetExtension */;
+			targetProxy = E55CCAA92D30122100FD0AAD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4CCAA7F72D3AC0C4007A0224 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F38BB450265C0CF600329619 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_CODE_COVERAGE = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1028;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_CODE_COVERAGE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_PROFILING_CODE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_SWIFT_FLAGS = "-DRELEASE";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Profile;
+		};
+		4CCAA7F82D3AC0C4007A0224 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = AlternateAppIcon1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ProtonVPN/ProtonVPN.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1085;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/OpenPGP/headers/",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "ProtonVPN/Info-Debug.plist";
+				INFOPLIST_KEY_UILaunchStoryboardName = VPNLaunchScreen.storyboard;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MODULEMAP_FILE = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_INCLUDE_PATHS = CommonCrypto;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+			};
+			name = Profile;
+		};
+		4CCAA7FC2D3AC0C4007A0224 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = prt.ProtonVPNTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProtonVPN.app/ProtonVPN";
+			};
+			name = Profile;
+		};
+		4CCAA7FD2D3AC0C4007A0224 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ProtonVPNUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProtonVPN;
+			};
+			name = Profile;
+		};
+		6640FF332ED5B09B004A4A9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = "ProTUN-Extension-Mobile/ProTUN_Extension_Mobile.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ProTUN-Extension-Mobile/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ProTUN-Extension-Mobile";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.protonmail.vpn.WireGuardiOS-Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6640FF342ED5B09B004A4A9A /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = "ProTUN-Extension-Mobile/ProTUN_Extension_Mobile.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ProTUN-Extension-Mobile/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ProTUN-Extension-Mobile";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.protonmail.vpn.debug.WireGuardiOS-Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-Staging";
+		};
+		6640FF352ED5B09B004A4A9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = "ProTUN-Extension-Mobile/ProTUN_Extension_Mobile.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ProTUN-Extension-Mobile/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ProTUN-Extension-Mobile";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.protonmail.vpn.WireGuardiOS-Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6640FF362ED5B09B004A4A9A /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = "ProTUN-Extension-Mobile/ProTUN_Extension_Mobile.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ProTUN-Extension-Mobile/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ProTUN-Extension-Mobile";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "ch.protonmail.vpn.WireGuardiOS-Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Profile;
+		};
+		791DE601208DDA3200A29EA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F38BB450265C0CF600329619 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_CODE_COVERAGE = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1028;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		791DE602208DDA3200A29EA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F38BB450265C0CF600329619 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_CODE_COVERAGE = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1028;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_CODE_COVERAGE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_SWIFT_FLAGS = "-DRELEASE";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		791DE604208DDA3200A29EA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = AlternateAppIcon1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "ProtonVPN/ProtonVPN-DEBUG.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1085;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/OpenPGP/headers/",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "ProtonVPN/Info-Debug.plist";
+				INFOPLIST_KEY_UILaunchStoryboardName = VPNLaunchScreen.storyboard;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MODULEMAP_FILE = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG TLS_PIN_DISABLE";
+				SWIFT_INCLUDE_PATHS = CommonCrypto;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+			};
+			name = Debug;
+		};
+		791DE605208DDA3200A29EA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = AlternateAppIcon1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ProtonVPN/ProtonVPN.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1085;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/OpenPGP/headers/",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ProtonVPN/Info.plist;
+				INFOPLIST_KEY_UILaunchStoryboardName = VPNLaunchScreen.storyboard;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MODULEMAP_FILE = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "ProtonVPN Release";
+				SWIFT_INCLUDE_PATHS = CommonCrypto;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+			};
+			name = Release;
+		};
+		791DE607208DDA3200A29EA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = prt.ProtonVPNTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProtonVPN.app/ProtonVPN";
+			};
+			name = Debug;
+		};
+		791DE608208DDA3200A29EA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = prt.ProtonVPNTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProtonVPN.app/ProtonVPN";
+			};
+			name = Release;
+		};
+		D5811D84229BBD870087B63A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					"TEST_VAR=$(TEST_VAR)",
+				);
+				INFOPLIST_FILE = ProtonVPNUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ProtonVPNUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProtonVPN;
+			};
+			name = Debug;
+		};
+		D5811D85229BBD870087B63A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ProtonVPNUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProtonVPN;
+			};
+			name = Release;
+		};
+		E1144E3F22E9C5150087A685 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F38BB450265C0CF600329619 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_CODE_COVERAGE = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1028;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = "Debug-Staging";
+		};
+		E1144E4022E9C5150087A685 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = AlternateAppIcon1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconDebug;
+				CODE_SIGN_ENTITLEMENTS = ProtonVPN/ProtonVPN.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1085;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/OpenPGP/headers/",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "ProtonVPN/Info-Debug.plist";
+				INFOPLIST_KEY_UILaunchStoryboardName = VPNLaunchScreen.storyboard;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MODULEMAP_FILE = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.debug;
+				PRODUCT_NAME = "$(TARGET_NAME) Test";
+				PROVISIONING_PROFILE_SPECIFIER = "ProtonVPN Debug";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG TLS_PIN_DISABLE STAGING";
+				SWIFT_INCLUDE_PATHS = CommonCrypto;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+			};
+			name = "Debug-Staging";
+		};
+		E1144E4622E9C5150087A685 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				INFOPLIST_FILE = ProtonVPNTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = prt.ProtonVPNTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProtonVPN.app/ProtonVPN";
+			};
+			name = "Debug-Staging";
+		};
+		E1144E4722E9C5150087A685 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					"TEST_VAR=$(TEST_VAR)",
+				);
+				INFOPLIST_FILE = ProtonVPNUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ProtonVPNUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProtonVPN;
+			};
+			name = "Debug-Staging";
+		};
+		E55CCAAC2D30122100FD0AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_ENTITLEMENTS = ConnectWidget/ConnectWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ConnectWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ConnectWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ConnectWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E55CCAAD2D30122100FD0AAD /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_ENTITLEMENTS = ConnectWidget/ConnectWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ConnectWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ConnectWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.debug.ConnectWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-Staging";
+		};
+		E55CCAAE2D30122100FD0AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_ENTITLEMENTS = ConnectWidget/ConnectWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ConnectWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ConnectWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ConnectWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EBE8244F2D5BAE0D00E8D787 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ConnectWidget/ConnectWidgetExtensionProfile.entitlements;
+				DEVELOPMENT_TEAM = 2SB5Z68H26;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ConnectWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ConnectWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = ch.protonmail.vpn.ConnectWidget;
+				PRODUCT_NAME = ConnectWidgetExtension;
+			};
+			name = Profile;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6640FF382ED5B09B004A4A9A /* Build configuration list for PBXNativeTarget "ProTUN-Extension-Mobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6640FF332ED5B09B004A4A9A /* Debug */,
+				6640FF342ED5B09B004A4A9A /* Debug-Staging */,
+				6640FF352ED5B09B004A4A9A /* Release */,
+				6640FF362ED5B09B004A4A9A /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		791DE5D4208DDA3000A29EA5 /* Build configuration list for PBXProject "iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				791DE601208DDA3200A29EA5 /* Debug */,
+				E1144E3F22E9C5150087A685 /* Debug-Staging */,
+				791DE602208DDA3200A29EA5 /* Release */,
+				4CCAA7F72D3AC0C4007A0224 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		791DE603208DDA3200A29EA5 /* Build configuration list for PBXNativeTarget "ProtonVPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				791DE604208DDA3200A29EA5 /* Debug */,
+				E1144E4022E9C5150087A685 /* Debug-Staging */,
+				791DE605208DDA3200A29EA5 /* Release */,
+				4CCAA7F82D3AC0C4007A0224 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		791DE606208DDA3200A29EA5 /* Build configuration list for PBXNativeTarget "ProtonVPNTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				791DE607208DDA3200A29EA5 /* Debug */,
+				E1144E4622E9C5150087A685 /* Debug-Staging */,
+				791DE608208DDA3200A29EA5 /* Release */,
+				4CCAA7FC2D3AC0C4007A0224 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5811D86229BBD870087B63A /* Build configuration list for PBXNativeTarget "ProtonVPNUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5811D84229BBD870087B63A /* Debug */,
+				E1144E4722E9C5150087A685 /* Debug-Staging */,
+				D5811D85229BBD870087B63A /* Release */,
+				4CCAA7FD2D3AC0C4007A0224 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E55CCAB02D30122100FD0AAD /* Build configuration list for PBXNativeTarget "ConnectWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E55CCAAC2D30122100FD0AAD /* Debug */,
+				E55CCAAD2D30122100FD0AAD /* Debug-Staging */,
+				E55CCAAE2D30122100FD0AAD /* Release */,
+				EBE8244F2D5BAE0D00E8D787 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A48BE9B22E05AEA300B891DA /* XCRemoteSwiftPackageReference "atlantis" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ProxymanApp/atlantis";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.34.0;
+			};
+		};
+		A4A30E622EE2F1200086D938 /* XCRemoteSwiftPackageReference "OHHTTPStubs" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AliSoftware/OHHTTPStubs";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F297A2D2B63B1E100BC487D /* ProtonCoreTestingToolkitUITestsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitUITestsCore;
+		};
+		4C93F5782CDCD9B8006BFD77 /* Ergonomics */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Ergonomics;
+		};
+		4CEFB7562D3E69A600CE36FD /* Strings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Strings;
+		};
+		4CEFB7582D3E69F800CE36FD /* ProtonCoreQuarkCommands */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreQuarkCommands;
+		};
+		4CEFB75A2D3E6A2400CE36FD /* ProtonCoreLog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreLog;
+		};
+		4CEFB75C2D3E6A3700CE36FD /* ProtonCoreDoh */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreDoh;
+		};
+		4CEFB75E2D3E6A3B00CE36FD /* ProtonCoreEnvironment */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreEnvironment;
+		};
+		4CEFB7602D3E6A4700CE36FD /* ProtonCoreTestingToolkitUnitTestsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitUnitTestsCore;
+		};
+		4CEFB7622D3E6A5E00CE36FD /* ProtonCoreHumanVerification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreHumanVerification;
+		};
+		6640FF392ED5B1A2004A4A9A /* ProTUNExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProTUNExtension;
+		};
+		77E01AC82CC10AB40013F3D7 /* UITestsHelpers */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UITestsHelpers;
+		};
+		77E12E612C89B76E000803B1 /* ProtonCoreTestingToolkitPerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitPerformance;
+		};
+		A41554982ECB965000794B1A /* ios_app */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ios_app;
+		};
+		A468180B2FD882BF00901B14 /* ProtonCoreCryptoVPNPatchedGoImplementation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreCryptoVPNPatchedGoImplementation;
+		};
+		A48BE9B32E05AEA300B891DA /* Atlantis */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A48BE9B22E05AEA300B891DA /* XCRemoteSwiftPackageReference "atlantis" */;
+			productName = Atlantis;
+		};
+		A48FC3412DCBAD210042759B /* WidgetIntents */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WidgetIntents;
+		};
+		A4A30E632EE2F1200086D938 /* OHHTTPStubs */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4A30E622EE2F1200086D938 /* XCRemoteSwiftPackageReference "OHHTTPStubs" */;
+			productName = OHHTTPStubs;
+		};
+		A4A30E652EE2F1200086D938 /* OHHTTPStubsSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4A30E622EE2F1200086D938 /* XCRemoteSwiftPackageReference "OHHTTPStubs" */;
+			productName = OHHTTPStubsSwift;
+		};
+		AD70D75D2B63238400B39ABA /* PMLogger */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PMLogger;
+		};
+		E531EB3B2A78EE9D00E56D7D /* fusion */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = fusion;
+		};
+		E531EB3D2A78EF6300E56D7D /* ProtonCoreTestingToolkitUITestsLogin */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitUITestsLogin;
+		};
+		E531EB3F2A78F74900E56D7D /* ProtonCoreTestingToolkitUnitTestsLoginUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitUnitTestsLoginUI;
+		};
+		E531EB412A78F98D00E56D7D /* ProtonCoreTestingToolkitUITestsPaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProtonCoreTestingToolkitUITestsPaymentsUI;
+		};
+		E55CCABE2D3142ED00FD0AAD /* ConnectWidget */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ConnectWidget;
+		};
+		E5ECD4842F39DC55008FEFA7 /* WidgetIntents */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WidgetIntents;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 791DE5D1208DDA3000A29EA5 /* Project object */;
+}

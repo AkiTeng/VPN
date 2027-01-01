@@ -1,0 +1,171 @@
+//
+//  CreateOrEditProfileViewModelTests.swift
+//  ProtonVPN - Created on 19/07/2019.
+//
+//  Copyright (c) 2019 Proton Technologies AG
+//
+//  This file is part of ProtonVPN.
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+//
+
+import CommonNetworking
+import Dependencies
+import Domain
+@testable import ios_app
+import LegacyCommon
+import Localization
+import Persistence
+import Strings
+import VPNAppCore // UnauthKeychain
+import VPNShared
+import XCTest
+
+class CreateOrEditProfileViewModelTests: XCTestCase {
+    lazy var servers = [
+        serverModel("serv3", tier: .free, feature: ServerFeature.zero, exitCountryCode: "US", entryCountryCode: "CH"),
+        serverModel("serv4", tier: .free, feature: ServerFeature.zero, exitCountryCode: "UK", entryCountryCode: "CH"),
+        serverModel("serv5", tier: .free, feature: ServerFeature.zero, exitCountryCode: "DE", entryCountryCode: "CH"),
+        serverModel("serv6", tier: .paid, feature: ServerFeature.secureCore, exitCountryCode: "US", entryCountryCode: "BE"),
+        serverModel("serv7", tier: .paid, feature: ServerFeature.secureCore, exitCountryCode: "UK", entryCountryCode: "CH"),
+        serverModel("serv8", tier: .paid, feature: ServerFeature.secureCore, exitCountryCode: "DE", entryCountryCode: "CH"),
+        serverModel("serv9", tier: .paid, feature: ServerFeature.secureCore, exitCountryCode: "FR", entryCountryCode: "CH"),
+    ]
+
+    lazy var standardProfile = Profile(accessTier: VpnTier(rawValue: 4), profileIcon: .circle(0), profileType: .user, serverType: .standard, serverOffering: .fastest("US"), name: "", connectionProtocol: ConnectionProtocol.vpnProtocol(.ike))
+    lazy var secureCoreProfile = Profile(accessTier: VpnTier(rawValue: 4), profileIcon: .circle(0), profileType: .user, serverType: .secureCore, serverOffering: .fastest("US"), name: "", connectionProtocol: ConnectionProtocol.vpnProtocol(.ike))
+
+    lazy var vpnKeychainMock: VpnKeychainProtocol = VpnKeychainMock(planName: "visionary", maxTier: VpnTier(rawValue: 4))
+
+    var profileService: ProfileServiceMock!
+
+    override func setUp() {
+        super.setUp()
+        profileService = ProfileServiceMock() // Ensures dataSet isn't carried over from previously run tests
+    }
+
+    func testCountriesList_standard() throws {
+        try triggerDataSetCreation(secureCore: false, dataSetType: .country)
+
+        let dataSet = try XCTUnwrap(profileService.dataSet)
+        XCTAssertEqual(1, dataSet.data.count)
+        XCTAssertEqual(3, dataSet.data[0].cells.count)
+    }
+
+    func testCountriesList_secureCore() throws {
+        try triggerDataSetCreation(secureCore: true, dataSetType: .country)
+
+        let dataSet = try XCTUnwrap(profileService.dataSet)
+        XCTAssertEqual(1, dataSet.data.count)
+        XCTAssertEqual(4, dataSet.data[0].cells.count)
+    }
+
+    func testServersList_standard() throws {
+        try triggerDataSetCreation(secureCore: false, dataSetType: .server)
+
+        let dataSet = try XCTUnwrap(profileService.dataSet)
+        XCTAssertEqual(2, dataSet.data.count)
+        XCTAssertEqual(2, dataSet.data[0].cells.count) // Random and fastest
+        XCTAssertEqual(1, dataSet.data[1].cells.count)
+    }
+
+    func testServersList_secureCore() throws {
+        try triggerDataSetCreation(secureCore: true, dataSetType: .server)
+
+        let dataSet = try XCTUnwrap(profileService.dataSet)
+        XCTAssertEqual(2, dataSet.data.count)
+        XCTAssertEqual(2, dataSet.data[0].cells.count) // Random and fastest
+        XCTAssertEqual(1, dataSet.data[1].cells.count)
+    }
+
+    // MARK: - Private
+
+    private func serverModel(_ name: String, tier: VpnTier, feature: ServerFeature, exitCountryCode: String, entryCountryCode: String) -> VPNServer {
+        VPNServer(
+            logical: Logical(
+                id: name,
+                name: name,
+                domain: "1",
+                load: 1,
+                entryCountryCode: entryCountryCode,
+                exitCountryCode: exitCountryCode,
+                tier: tier,
+                score: 11,
+                status: 1,
+                feature: feature,
+                city: nil,
+                state: nil,
+                hostCountry: nil,
+                translatedCity: nil,
+                latitude: 1,
+                longitude: 2,
+                gatewayName: nil
+            ),
+            endpoints: [
+                ServerEndpoint(
+                    id: UUID().uuidString,
+                    entryIp: "192.168.1.1",
+                    exitIp: "127.0.0.1",
+                    domain: "Endpoint",
+                    status: 1,
+                    label: "1",
+                    x25519PublicKey: nil,
+                    protocolEntries: nil
+                ),
+            ]
+        )
+    }
+
+    private enum DataSetType {
+        case country
+        case server
+    }
+
+    private func triggerDataSetCreation(secureCore: Bool, dataSetType: DataSetType) throws {
+        let serverRepository: ServerRepository = ServerRepositoryKey.liveValue
+        serverRepository.upsert(servers: servers)
+
+        let viewModel = withDependencies {
+            $0.serverRepository = serverRepository
+            $0.vpnKeychain = vpnKeychainMock
+        } operation: {
+            CreateOrEditProfileViewModel(
+                username: "user1",
+                for: secureCore ? secureCoreProfile : standardProfile,
+                profileService: profileService,
+                protocolSelectionService: ProtocolServiceMock()
+            )
+        }
+
+        let tableViewCellTitle: String = switch dataSetType {
+        case .country:
+            Localizable.country
+        case .server:
+            Localizable.server
+        }
+
+        for section in viewModel.tableViewData {
+            for cell in section.cells {
+                switch cell {
+                case .pushKeyValueAttributed(key: let key, value: _, handler: let handler):
+                    if key == tableViewCellTitle {
+                        // Triggers request on profileService to create selection VS, which causes profileService's dataSet to be filled by viewModel's countrySelectionDataSet
+                        handler()
+                    }
+                default: break
+                }
+            }
+        }
+    }
+}

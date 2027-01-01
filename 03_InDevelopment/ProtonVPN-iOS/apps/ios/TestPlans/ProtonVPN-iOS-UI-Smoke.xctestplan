@@ -1,0 +1,72 @@
+{
+  "configurations": [
+    {
+      "id": "A2DF8CAF-50FD-4713-9C95-5ECC362BFAF8",
+      "name": "Tests running on simulator",
+      "options": {
+        "environmentVariableEntries": [
+          {
+            "key": "DYNAMIC_DOMAIN",
+            "value": "$(DYNAMIC_DOMAIN)"
+          }
+        ],
+        "testRepetitionMode": "retryOnFailure"
+      }
+    }
+  ],
+  "defaultOptions": {
+    "environmentVariableEntries": [
+      {
+        "key": "CI_PROJECT_DIR",
+        "value": "$(CI_PROJECT_DIR)"
+      }
+    ],
+    "commandLineArgumentEntries": [
+      {
+        "argument": "ATLAS_SECRET_PLACEHOLDER"
+      },
+      {
+        "argument": "DYNAMIC_DOMAIN_PLACEHOLDER"
+      }
+    ],
+    "language": "en",
+    "targetForVariableExpansion": {
+      "containerPath": "container:iOS.xcodeproj",
+      "identifier": "791DE5D8208DDA3000A29EA5",
+      "name": "ProtonVPN"
+    }
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Home",
+        "identifier": "HomeSlowSnapshotTests",
+        "name": "HomeSlowSnapshotTests"
+      }
+    },
+    {
+      "selectedTests": [
+        "LoginTests/testLoginAsSubuserWithNoConnectionsAssigned()",
+        "LoginTests/testLoginWithIncorrectCredentials()",
+        "LoginTests/testLoginWithTwoPassAnd2FAUser()",
+        "ProfilesTests/testCreateAndDeleteProfile()",
+        "ProfilesTests/testCreateProfileWithTheSameName()",
+        "ProfilesTests/testEditProfile()",
+        "ProfilesTests/testMakeSecureCoreProfilePlusUser()"
+      ],
+      "target": {
+        "containerPath": "container:iOS.xcodeproj",
+        "identifier": "D5811D7C229BBD870087B63A",
+        "name": "ProtonVPNUITests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shells/Tabular",
+        "identifier": "TabularFastSnapshotTests",
+        "name": "TabularFastSnapshotTests"
+      }
+    }
+  ],
+  "version": 1
+}

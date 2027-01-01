@@ -1,0 +1,56 @@
+# Xcode
+**/xcuserdata
+
+### OSX ###
+*.DS_Store
+.AppleDouble
+.LSOverride
+/fastlane
+DerivedData
+swiftlint.xml
+.swiftpm
+.ruby-version
+
+# Directory created by gitlab-runner
+builds
+*.swift.plist
+swiftlint.json
+codequality_report.json
+
+# Produced when running scripts/code_quality.sh locally
+codequality_report.json-e
+
+# Produced when updating Version.xcconfig
+apps/*/release.txt
+
+apps/ios/ProtonVPNUITests/Credentials/*
+apps/macos/ProtonVPNUITests/Credentials/*
+libraries/Foundations/Domain/Sources/DomainTestSupport/UserDefaults+Mock.swift_*
+
+build/
+.DerivedData
+output_directory/
+libraries/**/Package.resolved
+libraries/**/.build
+libraries/**/.swiftpm
+
+fastlane/coverage.json
+fastlane/ios/metadata
+fastlane/ios/screenshots
+output/
+
+# Obfuscated constants
+**/ObfuscatedConstants.swift
+*.strings.env
+
+# Configuration
+.gitconfig
+.vscode/
+
+# 2027-01-01: keep local dependency checkouts and credentials out of this snapshot.
+/external/*/
+*.mobileprovision
+*.p12
+*.p8
+*.private.swift
+.env*

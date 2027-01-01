@@ -1,0 +1,3486 @@
+/* Common word */
+"_cancel" = "Скасувати";
+
+/* Common word */
+"_connect" = "З'єднатися";
+
+/* Common word */
+"_connected" = "Під'єднано";
+
+/* Common word */
+"_delete" = "Видалити";
+
+/* Common word */
+"_disconnect" = "Від'єднати";
+
+/* Common word */
+"_disconnected" = "Від'єднано";
+
+/* Status of VPN connection reported by Siri */
+"_disconnecting" = "Роз'єднання";
+
+/* Common word */
+"_done" = "Виконано";
+
+/* Common word */
+"_edit" = "Редагувати";
+
+/* Common word */
+"_ok" = "OK";
+
+/* Common word */
+"_save" = "Зберегти";
+
+/* Common word */
+"_unavailable" = "Недоступно";
+
+/* Common word */
+"_success" = "Успішно";
+
+/* Common word */
+"_not_found" = "Не знайдено";
+
+/* Proton VPN Connected - used in Notifications */
+"_proton_vpn_connected" = "Proton VPN під'єднано";
+
+/* Description of the expand/collapse button used by accessibility Voice Over */
+"_expand_list_of_servers" = "Розгорнути список серверів";
+
+"_collapse_list_of_servers" = "Згорнути список серверів";
+
+/* Description of the upsell icon button for VoiceOver */
+"_vpnPlus_upsell_accessibility" = "VPN Plus";
+
+/* Used as a title in alerts/modals */
+"_warning" = "Попередження";
+
+/* Button in many places in both iOS and MacOS apps */
+"_upgrade" = "Покращити";
+
+/* iOS: Plan selection during plan upgarde, button insettings screen */
+"_upgrade_subscription" = "Покращити тарифний план";
+
+/* MacOS: Settings -> Account. Button leading to web interface. */
+"_manage_subscription" = "Керувати передплатою";
+
+/* iOS & MacOS: text near country or server; MacOS: title of several alerts */
+"_upgrade_required" = "Необхідний тарифний план вищого рівня";
+
+/* MacOS: voice over indication for a country or server on maintenance */
+"_on_maintenance" = "Обслуговується";
+
+/* iOS & MacOS: text that requires restart connection */
+"_reconnection_required" = "Необхідно повторно під'єднатися";
+
+/* Users must be disconnected to switch accounts. This is the title of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_required" = "Від'єднайтеся, щоб продовжити";
+
+/* Users must be disconnected to switch accounts. This is the description of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_to_sign_in_description" = "Щоб увійти до облікового запису або зареєструватися, потрібно від'єднатися від VPN.";
+
+/* Server status in many places in iOS and MacOS apps */
+"_maintenance" = "Обслуговування";
+
+/* MacOS: quit application button in custom status menu */
+"_quit" = "Вийти";
+
+/* MacOS: alert show before quitting app if VPN is connected */
+"_quit_warning" = "Вихід із програми від'єднає активне VPN-з'єднання. Хочете продовжити?";
+
+/* Common word */
+"_enabled" = "Увімкнено";
+
+/* Common word */
+"_enable" = "Увімкнути";
+
+/* Common word */
+"_disabled" = "Вимкнено";
+
+/* Button in some alerts */
+"_disable" = "Вимкнути";
+
+/* Button in Kill switch error alert */
+"_report" = "Звіт";
+
+/* Button in Kill switch error alert */
+"_ignore" = "Ігнорувати";
+
+"_continue" = "Продовжити";
+
+/* Button in some alerts */
+"_show_instructions" = "Показати інструкції";
+
+/* iOS: quick connect widget */
+"_network_unreachable" = "Мережа недоступна";
+
+/* Title in no internet alert */
+"_not_connected_to_the_internet" = "Не вдалося встановити VPN-з'єднання. Ви не під'єднані до інтернету.";
+
+/* MacOS: alert before disconnection on protocol and/or SecureCore state change */
+"_vpn_connection_active" = "VPN-з'єднання активне";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (title) */
+"_vpn_protocol_not_supported_title" = "Протокол VPN не підтримується";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (text) */
+"_vpn_protocol_not_supported_text" = "Протокол VPN недоступний для обраного вами з'єднання. Спробуйте змінити протокол або сервер.";
+
+/* iOS: button in settings screen */
+"_log_out" = "Вийти";
+
+/* iOS: Logout alert */
+"_log_out_warning" = "Вихід завершить ваш сеанс VPN.";
+
+/* MacOS: Logout alert */
+"_log_out_warning_long" = "Вихід із програми від'єднає активне VPN-з'єднання. Хочете продовжити?";
+
+/* Warning text that changing the VPN protocol will require the current VPN session to be disconnected */
+"_change_protocol_disconnect_warning" = "Зміна протоколів завершить ваш поточний сеанс VPN.";
+
+/* Slogan text under the logo in may places in iOS and MacOS apps */
+"_loading_screen_slogan" = "Безпечний інтернет всюди";
+
+/* Main mac app menu item */
+"_report_an_issue" = "Повідомити про проблему...";
+
+/* Main app menu; User with \Proton VPN\ inside the same main menu as a name for item that opens help page. */
+"_help" = "Допомога";
+
+/* MacOS: link in login screen */
+"_learn_more" = "Докладніше";
+
+/* iOS: Status view */
+"_ip" = "IP-адреса";
+
+/* Common word */
+"_close" = "Закрити";
+
+/* Changing settings title */
+"_change_settings" = "Змінити налаштування";
+
+/* Suggest the user to upgrade account for new features */
+"_get_plus_for_feature" = "Отримайте Proton VPN Plus для доступу до цієї та інших функцій.";
+
+/* Display more information */
+"_more_info" = "Докладніше";
+
+/* Display less information */
+"_less_info" = "Менше інформації";
+
+/* Text addressing to contact costumer support on several sites of the app */
+"_contact_our_support" = "Зв'язатися з підтримкою";
+
+"_turn_on" = "Увімкнути";
+
+"_not_now" = "Не зараз";
+
+"_allow" = "Дозволити";
+
+/* %@ is an IP address e.g. IP: 123.45.67.890 */
+"_ip_value" = "IP-адреса: %@";
+
+/* %@ is an IP address e.g. Public IP: 123.45.67.890 */
+"_public_ip" = "Публічна IP-адреса: %@";
+
+/* Several places in both iOS and Mac apps */
+"_quick_connect" = "Швидке з'єднання";
+
+/* Title of the change server button */
+"_change_server" = "Змінити сервер";
+
+/* Used in many places in MacOS app */
+"_secure_core" = "Secure Core увімкнено";
+
+/* Used in MacOS app for Secure core button in quick settings to turn on */
+"_secure_core_status_on" = "Secure Core увімкнено";
+
+/* Used in MacOS app for Secure core button in quick settings to turn off */
+"_secure_core_status_off" = "Secure Core вимкнено";
+
+/* %@ is a country e.g. Secure Core Switzerland */
+"_secure_core_country" = "Secure Core %@";
+
+/* Profile create/edit menu */
+"_country" = "Країна";
+
+"_show_protonvpn" = "Показати Proton VPN";
+
+/* Main mac app menu item */
+"_clear_application_data" = "Очистити дані програми";
+
+/* Main mac app menu item */
+"_system_extension_tutorial_menu_item" = "Посібник з розширення системи";
+
+/* MacOS: connecting overlay */
+"_preparing_connection" = "Перевірка доступності сервера";
+
+/* iOS: main button in tabbar during connecting to vpn phase */
+"_connecting" = "З'єднання";
+
+"_connectingDotDotDot" = "З'єднання...";
+
+/* iOS: countries list section header */
+"_countries_free" = "Безплатні країни";
+
+/* iOS: countries list section header */
+"_countries_premium" = "Преміум країни";
+
+/* MacOS: connecting overlay. %@ is a failure or timeout e.g. Connecting failed */
+"_connecting_vpn" = "З'єднання %@";
+
+/* MacOS: connecting overlay. %@ is a country followed by a server e.g. Connecting to Switzerland CH#1. iOS: String in connection status screen. %@ is a country followed by `>> second country` in case it is a connection with SecureCore */
+"_connecting_to" = "З'єднання з %@";
+
+"_reconnecting_to" = "Повторне з'єднання з %@";
+
+/* iOS status view */
+"_connected_to" = "З'єднано з";
+
+/* macOS: Text on connection overlay shown after connection timed out */
+"_connection_timed_out" = "Час очікування з'єднання минув";
+
+/* Text that should be bold in _connection_timed_out string */
+"_connection_timed_out_bold" = "час очікування завершився";
+
+/* %@ is a country followed by a server e.g. Connected to Switzerland CH#1 */
+"_connected_to_vpn" = "З'єднано з %@";
+
+/* iOS: connection bar; Main mac app menu item; */
+"_not_connected" = "Не з'єднано";
+
+/* macOS overlay when reconnecting & text in main window */
+"_you_are_not_protected" = "Ви не захищені";
+
+/* macos header title when authentication is needed */
+"_header_auth_required" = "Необхідно пройти автентифікацію";
+
+/* macos header subtitle when authentication is needed */
+"_header_vpn_traffic_blocked" = "Трафік VPN блокуватиметься доки ви не пройдете автентифікацію.";
+
+/* MacOS: button in connecting overlay */
+"_try_again" = "Спробувати знову";
+
+"_try_again_without_killswitch" = "Вимкніть Kill Switch і повторіть спробу";
+
+/* Button in some alerts */
+"_retry" = "Повторити спробу";
+
+/* iOS: section header in countries list */
+"_free_servers" = "Сервери Free";
+
+/* iOS: section header in countries list */
+"_plus_servers" = "Сервери Plus";
+
+/* iOS: section header in countries list */
+"_test_servers" = "ТЕСТОВІ сервери";
+
+/* MacOS: connecting overlay */
+"_initializing_connection" = "Ініціалізація з'єднання...";
+
+/* MacOS: connecting overlay */
+"_successfully_connected" = "Успішно з'єднано";
+
+/* MacOS: connecting overlay */
+"_failed" = "невдача";
+
+/* Connection error translation. iOS quick connect widget: text shown on error. */
+"_connection_failed" = "Збій з'єднання";
+
+/* iOS status view */
+"_security" = "Безпека";
+
+/* iOS status view */
+"_session_time" = "Час сеансу";
+
+/* iOS status view */
+"_location" = "Розташування";
+
+/* iOS status view */
+"_city" = "Місто";
+
+/* iOS status view */
+"_technical_details" = "Технічні подробиці";
+
+/* Main mac app menu item */
+"_open_app_to_log_in" = "Показати Proton VPN для входу...";
+
+/* Main mac app menu item */
+"_upgrade_to_plus" = "Покращити до Plus";
+
+/* Main mac app menu item */
+"_upgrade_for_secure_core" = "для використання Secure Core";
+
+"_switch_side_button_on" = "УВІМК";
+
+"_switch_side_button_off" = "ВИМК";
+
+/* MacOS: shown when connection timed out and user has problematic setup involving ikev2 and kill switch on */
+"_timeout_ks_ike_descritpion" = "Інша програма може перешкоджати роботі Kill Switch. Щоб усунути цю проблему, перемкніть на протокол OpenVPN або вимкніть Kill Switch і повторіть спробу.";
+
+/* Free tier plan title */
+"free_tier_plan_title" = "Proton VPN Free";
+
+/* Disconnect notification */
+"_kill_switch_blocking_connection" = "Kill Switch блокує всі з'єднання";
+
+/* Disconnect notification */
+"_always_on_will_reconnect" = "Постійна VPN автоматично відновлюватиме з'єднання";
+
+/* Subtitle of the Notification shown with the port number */
+"_port_forwarding_info_subtitle" = "Номер активного порту: %@";
+
+/* Explanation of the Notification about port forwarding */
+"_port_forwarding_info_body" = "Відкрийте свій торент-клієнт або програму P2P та введіть цей номер.";
+
+/* Copy button in the Notification about port forwarding */
+"_port_forwarding_info_copy_button" = "Копіювати";
+
+/* Subtitle of the Notification shown when a port mapping request failed */
+"_port_forwarding_error_subtitle" = "Неможливо отримати номер активного порту";
+
+/* Explanation of the Notification about a failed port mapping request */
+"_port_forwarding_error_body" = "Перезапустіть з'єднання і повторіть спробу. Якщо це не спрацює, спробуйте інший сервер.";
+
+/* MacOS: About window title */
+"_about" = "Про програму";
+
+/* iOS setting: after this word actual version and build number are appended */
+"_version" = "Версія";
+
+/* MacOS: About window */
+"_version_current" = "Поточна версія:";
+
+/* MacOS: About window */
+"_release_date" = "Дата випуску:";
+
+/* MacOS: About window */
+"_changelog" = "Список змін";
+
+/* MacOS: About window */
+"_acknowledgements" = "Подяки";
+
+/* Used in sign-in, sign-up and in settings */
+"_username" = "Ім'я користувача";
+
+/* Used in sign-in, sign-up */
+"_password" = "Пароль";
+
+/* Sign-up form */
+"_password_confirm" = "Підтвердити пароль";
+
+/* Show/hide password switch */
+"_show" = "ПОКАЗАТИ";
+
+/* Show/hide password switch */
+"_hide" = "ПРИХОВАТИ";
+
+/* MacOS: Login button */
+"_login" = "Увійти";
+
+/* iOS: Login button in several places */
+"_log_in" = "Увійти";
+
+/* MacOS: label in login and settings screens */
+"_remember_login" = "Запам'ятати вхід";
+
+/* MacOS: label in login and settings screens */
+"_start_on_boot" = "Запускати під час завантаження";
+
+/* MacOS: button in login screen */
+"_create_account" = "Створити обліковий запис";
+
+/* MacOS: button in login screen */
+"_need_help" = "Потрібна допомога?";
+
+/* MacOS: button in login screen */
+"_reset_password" = "Скинути пароль";
+
+/* MacOS: button in login screen */
+"_common_issues" = "Поширені проблеми з входом";
+
+/* MacOS: button in login screen */
+"_forgot_username" = "Забули ім'я користувача";
+
+/* MacOS: generic failure message for SSO login */
+"_sso_login_failure" = "Не вдалося увійти з SSO. Повторіть спробу.";
+
+/* iOS: button in login screen */
+"_forgot_password" = "Забули пароль?";
+
+/* iOS: button in login and onboarding screens */
+"_sign_up" = "Зареєструватися";
+
+/* MacOS: alert shown during login if already connected to VPN */
+"_warning_vpn_session_is_active" = "На цьому пристрої активний сеанс іншого користувача Proton VPN. Продовживши вхід, поточний сеанс завершиться. Хочете продовжити?";
+
+/* iOS: placeholder for email field in signup and email verification screens */
+"_enter_email_address" = "Введіть адресу е-пошти";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_country_code_placeholder" = "Код";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_number_placeholder" = "Введіть номер телефону";
+
+/* iOS: title of phone country code selection screen */
+"_select_phone_country_code" = "Виберіть код країни";
+
+/* iOS: placeholder in phone country code selection screen */
+"_search_phone_country_code_placeholder" = "Пошук країни";
+
+/* iOS: button for switching from sign-up to sign-in screen */
+"_already_have_account" = "У мене вже є обліковий запис";
+
+/* iOS: Button in email verification screen */
+"_get_verification_email" = "Отримати підтверджувальний лист";
+
+/* iOS: Button in SMS verification screen */
+"_get_verification_sms" = "Отримати підтверджувальне SMS";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option" = "Виберіть варіант підтвердження, щоб продовжити:";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option_top_message" = "Для запобігання зловживань, вам необхідно пройти перевірку.";
+
+/* iOS: human verification option select button */
+"_use_captcha_verification" = "Перевірити через CAPTCHA";
+
+/* iOS: human verification option select button */
+"_use_other_email_address" = "Підтвердити електронною поштою";
+
+"_use_sms_verification" = "Перевірити за допомогою SMS";
+
+/* iOS: human verification option select button */
+"_request_invitation" = "Запит ручної активації";
+
+/* iOS: placeholder for code in human verification code form */
+"_enter_verification_code" = "123 456";
+
+/* iOS: button in human verification code form */
+"_submit_verification_code" = "Відправити";
+
+/* iOS: button in human verification code form */
+"_resend_no_code" = "Не отримали код?";
+
+/* iOS: button in human verification code form */
+"_resend_code" = "Запитати новий код";
+
+/* iOS: message after human verification code resending */
+"_resend_success" = "Запитано новий код";
+
+/* iOS: link inside text under sign-up form */
+"_terms_and_conditions" = "Умови та положення";
+
+/* iOS: text under sign-up form. %@1 is a link with a title of 'Terms and Conditions'; %@2 is a link with a title of 'Privacy Policy' */
+"_terms_and_conditions_disclaimer" = "Використовуючи Proton VPN, ви приймаєте наші\n%1$@ та %2$@";
+
+/* iOS: link inside text under sign-up form */
+"_privacy_policy" = "Політика приватності";
+
+/* iOS: text in human verification code form */
+"_verification_instructions" = "Код підтвердження було надіслано вам. Будь ласка, введіть його нижче.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete" = "Налаштування завершено";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_free" = "Ви зареєструвалися з тарифним планом Proton VPN Free. Скористайтеся нагодою випробувати тарифний план Proton VPN Plus протягом 7 днів безплатно.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_plus" = "Покупка успішна. Ваш тарифний план Proton VPN Plus тепер активний.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_title" = "Захистіть себе в мережі";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_text" = "Proton VPN відданий захисту і повазі до вашої приватності. Нашою політикою є збір найменшої необхідної кількості даних користувачів для гарантування приватності та анонімності під час роботи програми, зокрема:\n\n%@ – для забезпечення вашого входу, допомоги відновлення пароля, а також інформування про важливі службові оновлення.\n\n%@ – лише для звітів про збої та помилки.\n\nПрограма Proton VPN не обробляє будь-яку інформацію про користувачів, окрім цих даних. Ми не зберігаємо записи про вашу діяльність в мережі та будь-яку інформацію, за якою можна визначити вашу особистість. Усі зазначені вище дані зберігаються та обробляються в нашій власній системі Proton VPN, без можливості доступу будь-яких сторонніх осіб.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_user_details" = "Ім'я користувача, адреса е-пошти";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_device_details" = "Модель вашого пристрою та версія ОС";
+
+/* iOS: data disclaimer screen button */
+"_data_disclaimer_agree" = "Прийняти та продовжити";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_show" = "Показати карту";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_hide" = "Приховати карту";
+
+/* Description shown together with server info icon */
+"_tor_description" = "З'єднання з мережею TOR";
+
+/* Description shown together with server info icon */
+"_p2p_description" = "Підтримує трафік P2P";
+
+/* Description shown together with server info icon */
+"_premium_description" = "Premium сервер";
+
+/* Used for SecureCore connection labels. %@ is a country e.g. via Switzerland */
+"_via_country" = "через %@";
+
+/* Used for SecureCore connection labels when connecting to the fastest country. */
+"_via_secure_core" = "через Secure Core";
+
+/* Used for SecureCore connection labels when connecting to a random country. */
+"_random_via_secure_core" = "Випадкове через Secure Core";
+
+/* Used in several places in iOS to make SecureCore server description, similar to 'viaCountry' translation */
+"_via" = "через";
+
+/* Server load percentage, shown in the sidebar header when connected to a server. Also shown in the tooltip when hovering over a server load icon in the sidebar country list. %@ is a placeholder for the numeric percentage value. */
+"_server_load_percentage" = "Навантаження: %@%%";
+
+/* iOS: Home screen title, tab bar item title; MacOS: TabBar tab title; */
+"_home" = "Домівка";
+
+/* iOS: Countries screen title, tab bar item title; MacOS: TabBar tab title; */
+"_countries" = "Країни";
+
+"_no_servers_to_show" = "Наразі немає серверів для показу.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_plan_does_not_include_secure_core" = "Ваш тарифний план не включає функцію Secure Core.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_learn_more_about_secure_core" = "Дізнатися більше про Secure Core";
+
+/* MacOS: placeholder for country search */
+"_search_for_country" = "Пошук країни";
+
+/* MacOS: secure core tooltip */
+"_secure_core_info" = "Забезпечує додатковий захист від компрометації VPN-сервера, спрямовуючи трафік через нашу мережу Secure Core";
+
+/* Text in warning screen before actions that will disconnect VPN */
+"_view_toggle_will_cause_disconnect" = "Перемкнувши Secure Core, ваше поточне з'єднання завершиться.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and a Secure Core server exists in the currently-connected country */
+"_view_toggle_on_reconnect_same_country" = "Увімкнення Secure Core призведе до завершення поточного з'єднання і спроби повторного під'єднання до цієї ж країни.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and no Secure Core server exists in the currently-connected country (fallback). %@ is the localized country name. */
+"_view_toggle_on_reconnect_fastest_fallback" = "Функція Secure Core недоступна для %@. VPN повторно під'єднається через найшвидший доступний сервер Secure Core.";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_load" = "Навантаження сервера:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_ip" = "IP сервера:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_auto_assigned" = "Призначається автоматично";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_premium_server" = "Premium сервер";
+
+/* MacOS profile form: feature selection value */
+"_standard" = "Стандартний";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_p2p" = "P2P";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_tor" = "TOR";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_p2p_server" = "Сервер P2P";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_tor_server" = "Сервер Tor";
+
+/* MacOS Profiles Overview: Table column header */
+"_profile" = "Профіль";
+
+/* MacOS: menu item, profiles window main header, sidebar tab title; iOS: Profiles screen title and tabbar item title; */
+"_profiles" = "Профілі";
+
+/* iOS: table header section in profiles screen */
+"_recommended" = "Рекомендовано";
+
+/* iOS: table header section in profiles screen */
+"_my_profiles" = "Мої профілі";
+
+/* Button */
+"_save_as_profile" = "Зберегти профіль";
+
+/* Button */
+"_delete_profile" = "Видалити профіль";
+
+/* iOS: Success message on profile deletion */
+"_profile_deleted_successfully" = "Профіль було видалено";
+
+/* iOS: Error message if profile can't be deleted */
+"_profile_deletion_failed" = "Не вдається видалити профіль";
+
+/* MacOS: Buttons in several places; iOS: profile creation screen title */
+"_create_new_profile" = "Створити профіль";
+
+/* MacOS: button in profiles tab in main window */
+"_manage_profiles" = "Керувати профілями";
+
+/* MacOS: profiles window title */
+"_profiles_overview" = "Огляд профілів";
+
+/* iOS: success message after profile is saved */
+"_profile_created_successfully" = "Новий профіль збережено";
+
+/* iOS: failure message after profile is saved */
+"_profile_creation_failed" = "Не вдається створити профіль";
+
+/* iOS: success message after profile is saved */
+"_profile_edited_successfully" = "Профіль оновлено";
+
+/* MacOS menu item; MacOS Edit tab title; */
+"edit_menu_title" = "Редагувати";
+
+/* MacOS menu item; MacOS cut item title; */
+"cut_menu_title" = "Вирізати";
+
+/* MacOS menu item; MacOS copy item title; */
+"copy_menu_title" = "Копіювати";
+
+/* MacOS menu item; MacOS paste item title; */
+"paste_menu_title" = "Вставити";
+
+/* MacOS menu item; MacOS delete item title; */
+"delete_menu_title" = "Видалити";
+
+/* MacOS menu item; MacOS select item title; */
+"select_all_menu_title" = "Вибрати все";
+
+/* MacOS menu item; MacOS Profiles tab title; */
+"_overview" = "Огляд";
+
+/* MacOS Profiles Overview: Table column header; MacOS Settings Tab title; */
+"_connection" = "З'єднання";
+
+/* MacOS Profiles Overview: Table header for buttons column */
+"_action" = "Дія";
+
+/* Used for both profile description when fastest server option is selected and Plan speed description */
+"_fastest" = "Найшвидший";
+
+/* Profile create/change form */
+"_fastest_available_server" = "Найшвидший доступний сервер";
+
+/* iOS: Predefined profile with fastest connection */
+"_fastest_connection" = "Найшвидший";
+
+/* Profile create/change form and other places describing profile */
+"_random" = "Випадковий";
+
+/* Profile create/change form */
+"_random_available_server" = "Випадковий доступний сервер";
+
+/* iOS: Predefined profile with random server */
+"_random_connection" = "Випадковий";
+
+/* Profile create/change form */
+"_different_server_each_time" = "Щоразу інший сервер";
+
+/* Text used when no active server information is available */
+"_no_description_available" = "Опис недоступний";
+
+"_create_profile" = "Створити профіль";
+
+/* Profile create/change form */
+"_profile_settings" = "Налаштування профілю";
+
+/* Profile create/change form */
+"_connection_settings" = "Параметри з'єднання";
+
+/* Profile create/change form */
+"_name" = "Назва";
+
+/* Profile create/change form */
+"_enter_profile_name" = "Введіть назву профілю";
+
+/* Profile create/change form */
+"_color" = "Колір";
+
+"_feature" = "Функція";
+
+/* Profile create/change form */
+"_use_secure_core" = "Secure Core";
+
+/* Profile create/change form */
+"_select_country" = "Вибір країни";
+
+/* Profile create/change form */
+"_server" = "Сервер";
+
+/* Profile create/change form */
+"_select_server" = "Вибір сервера";
+
+/* Error in profile create/change form */
+"_profile_name_is_required" = "Введіть назву";
+
+/* Error in profile create/change form */
+"_profile_name_is_too_long" = "Максимальна довжина назви профілю 25 символів";
+
+/* Error when user hasn't selected profile country */
+"_country_selection_is_required" = "Виберіть країну";
+
+/* Error when user hasn't selected profile server */
+"_server_selection_is_required" = "Виберіть сервер";
+
+"_profile_name_needs_to_be_unique" = "Профіль з такою назвою вже існує";
+
+/* MacOS: profile creation cancel alert text */
+"_current_selection_will_be_lost" = "Продовживши, ви втратите свій вибір. Хочете продовжити?";
+
+/* iOS: new profkle can't be created because not all required fields are filled */
+"_check_if_fields_present" = "Перевірте, чи всі поля заповнені";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_header" = "Видалити профіль";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_warning" = "Профіль буде остаточно видалено. Хочете продовжити?";
+
+/* iOS: new profile screen */
+"_select_profile_color" = "Виберіть колір профілю";
+
+/* Plan speed */
+"_plan_speed_medium" = "Середня швидкість";
+
+/* Plan speed */
+"_plan_speed_high" = "Висока швидкість";
+
+"_plan_speed_fastest" = "Найвища швидкість";
+
+/* Unknown error that has no better description */
+"_error_internal_error" = "Внутрішня помилка API";
+
+/* VPN session is active error */
+"_error_vpn_session_is_active" = "Сеанс Proton VPN активний";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_missing" = "Не знайдено облікових даних користувача. Не вдається увійти";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_expired" = "Термін дії облікових даних користувача завершився. Будь ласка, увійдіть";
+
+/* VPN credentials can't be loaded error */
+"_error_vpn_credentials_missing" = "Облікових даних VPN не знайдено у в'язці ключів";
+
+/* Human validation failed */
+"_error_user_failed_human_validation" = "Ми не змогли перевірити, що ви людина. Спробуйте знову, або придбайте тарифний план преміум.";
+
+/* Error decoding an object */
+"_error_decode" = "Не вдалося декодувати архівні дані в класі: %@";
+
+/* Internal application error */
+"_error_email_verification_disabled" = "Перевірку електронною поштою тимчасово вимкнено";
+
+/* Error writing to system keychain */
+"_error_keychain_write" = "Proton не зміг встановити з'єднання з вашим пристроєм. Спробуйте знову пізніше.";
+
+/* Error try to restore user from the session */
+"_error_fetch_session" = "Неможливо знайти користувача з сеансу";
+
+/* Network error */
+"_ne_request_timed_out" = "Час очікування мережі завершився";
+
+/* Network error */
+"_ne_unable_to_connect_to_host" = "Послуга недоступна";
+
+/* Network error */
+"_ne_network_connection_lost" = "Зв'язок з мережею втрачено";
+
+/* Network error */
+"_ne_not_connected_to_the_internet" = "Немає з'єднання з інтернетом";
+
+/* Network error */
+"_ne_couldnt_reach_server" = "Не вдалося зв'язатися з серверами Proton";
+
+/* General title for several error alerts */
+"_error_unknown_title" = "Невідома помилка";
+
+/* Delinquent user alert */
+"_delinquent_user_title" = "Несплачений рахунок";
+
+/* Delinquent user alert */
+"_delinquent_user_description" = "Ваш обліковий запис має протермінований рахунок. Будь ласка, сплатіть всі неоплачені рахунки на account.protonvpn.com";
+
+/* Generic sign in error */
+"_error_sign_in_again" = "Перепрошуємо, щось пішло не так. Будь ласка, увійдіть знову.";
+
+"_p2p_detected_popup_title" = "P2P-трафік не дозволений на цьому сервері";
+
+"_p2p_detected_popup_body" = "Ваше з'єднання було вимкнено, тому що ви використовуєте сервер, який не підтримує трафік P2P (peer-to-peer). P2P не підтримується на безплатних серверах, або на серверах з номером 100 і більше.";
+
+"_p2p_forwarded_popup_title" = "З'єднання переспрямовано";
+
+/* Under maintenance alert */
+"_server_under_maintenance" = "Сервер обслуговується";
+
+/* macOS: plan upgrade required alert */
+"_upgrade_plan_to_access_server" = "Перепрошуємо, але цей сервер недоступний для вашого тарифного плану. Якщо ви бажаєте отримати доступ до інших серверів, передплатіть тарифний план вищого рівня.";
+
+/* Under maintenance alert */
+"_all_servers_in_country_under_maintenance" = "Усі сервери в цій країні на обслуговуванні. Будь ласка, оберіть іншу країну.";
+
+"_all_servers_in_city_under_maintenance" = "Усі сервери в цьому місті на обслуговуванні. Виберіть інше місто.";
+
+"_all_servers_in_state_under_maintenance" = "Усі сервери в цьому штаті на обслуговуванні. Виберіть інший штат.";
+
+"_all_servers_in_gateway_under_maintenance" = "Усі сервери цього мережевого шлюзу перебувають на обслуговуванні.";
+
+"_unsecure_wifi" = "Виявлено незахищене з'єднання WiFi";
+
+"_unsecure_wifi_learn_more" = "Докладніше";
+
+"_unsecure_wifi_title" = "Виявлено незахищену мережу WiFi";
+
+"_maintenance_on_server_detected_title" = "VPN-сервер перебуває на обслуговуванні";
+
+"_maintenance_on_server_detected_subtitle" = "Сервер, до якого ви були під'єднані, зараз обслуговується";
+
+"_maintenance_on_server_detected_description" = "Триває повторне під'єднання до найшвидшого доступного сервера.";
+
+/* MacOS: Body of alert shown when user changed some settings and connection has to be re-established */
+"_reconnect_on_settings_change_body" = "Для застосування змін необхідно перезапустити з'єднання.";
+
+/* Under maintenance alert */
+"_country_servers_under_maintenance" = "Сервери країни %@ на обслуговуванні";
+
+/* Under maintenance alert */
+"_all_servers_in_profile_under_maintenance" = "Сервер профілю на обслуговуванні";
+
+/* Under maintenance alert */
+"_all_servers_under_maintenance" = "Усі сервери на обслуговуванні. Зазвичай це означає наявність технічних проблем на стороні Proton VPN, або обмежень вашої мережі.";
+
+"_p2p_forwarded_popup_body" = "Ваше з'єднання було автоматично переспрямоване через інший сервер, оскільки деякі сервери не підтримують трафік P2P. Це може зменшити швидкість з'єднання. Будь ласка, використовуйте сервери з міткою P2P, щоб уникнути переспрямування.";
+
+"_p2p_forwarded_popup_body_p1" = "Ваше з'єднання було автоматично переспрямоване через інший сервер, оскільки певні сервери не підтримують трафік P2P. Це може зменшити швидкість з'єднання. Будь ласка, використовуйте сервери з";
+
+"_p2p_forwarded_popup_body_p2" = "піктограмою, щоб уникнути переспрямування.";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_title" = "Помилка з'єднання";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_body" = "Вашому пристрою не вдалося припинити попередній сеанс VPN. Для встановлення нового VPN-з'єднання вам необхідно перезапустити свій пристрій.";
+
+"_update_required" = "Необхідне оновлення";
+
+"_update_required_no_longer_supported" = "Ця версія Proton VPN більше не підтримується. Оновіть програму, щоб і надалі користуватися нею.";
+
+/* Secondary button title in the App update required alert  */
+"_update_required_support" = "Зв'язатися з підтримкою";
+
+/* Primary button title in the App update required alert  */
+"_update_required_update" = "Оновити";
+
+"_invalid_refresh_token_please_login" = "Ви деякий час не користувалися Proton VPN. Будь ласка, ввійдіть.";
+
+"_error_mitm_title" = "Незахищене з'єднання";
+
+"_error_mitm_description" = "Не вдалося перевірити сертифікат TLS під час спроби з'єднання з Proton VPN API. Ваше інтернет-з'єднання може відстежуватися. Для захисту ваших даних ми не дозволяємо програмі отримувати доступ до Proton VPN API.\nЩоб увійти чи отримати доступ до свого облікового запису, змініть мережу і спробуйте з'єднатися знову.";
+
+"_error_mitm_vpn_description" = "Не вдалося перевірити сертифікат TLS під час спроби з'єднання з VPN сервером. Ваше інтернет-з'єднання може відстежуватися. Для захисту ваших даних ми не дозволяємо програмі отримувати доступ до цього сервера VPN.\nБудь ласка, виберіть інший сервер.";
+
+/* Internal error message when there is a problem with initializing tls and connection cannot be established. */
+"_error_tls_initialisation" = "Помилка ініціалізації TLS";
+
+/* Internal error message when there is a problem with server certificate and connection cannot be established. */
+"_error_tls_server_verification" = "Неможливо перевірити сертифікат сервера.";
+
+/* Mac: neagent help screen. The numbers refer to a text field and button in an image displayed above this text. Final string with filled in variables looks like this: "You may be asked to provide your computer account password\nto connect to the Proton VPN service. If this request appears,\nenter your Mac password (1) and click ‘Always Allow’ (2)." */
+"_neagent_description" = "Ви можете отримати запит про надання %@\nдля з'єднання зі службою Proton VPN. Якщо запит з'явиться,\nвведіть свій %@ %@ і натисніть ‘%@’ %@.";
+
+/* Mac: neagent help screen */
+"_neagent_password" = "пароль облікового запису комп'ютера";
+
+/* Mac: neagent help screen */
+"_mac_password" = "Пароль Mac";
+
+/* Mac: neagent help screen */
+"_neagent_first_step" = "(1)";
+
+/* Mac: neagent help screen name of the Always Allow button the user needs to press in the macOS system dialog asking for account password */
+"_neagent_always_allow" = "Завжди дозволяти";
+
+/* Mac: neagent help screen */
+"_neagent_second_step" = "(2)";
+
+/* If the app cannot upgrade the user's plan and they must go to the website to upgrade it. Plan upgrade unavailable alert */
+"_upgrade_unavailable_title" = "Зміна тарифного плану недоступна в програмі";
+
+/* Plan upgrade unavailable alert */
+"_upgrade_unavailable_body" = "Вашу передплату Proton VPN неможливо змінити в програмі. Для цього перейдіть на account.protonvpn.com.";
+
+/* Plan upgrade unavailable alert, with an attached reason. */
+"_upgrade_unavailable_on_testflight" = "Вашу передплату Proton VPN неможливо змінити у версії програми TestFlight. Для цього перейдіть на account.protonvpn.com.";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_title" = "Очистити дані програми";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_body" = "Усі дані Proton VPN будуть видалені та виконається вихід із програми. Бажаєте продовжити?";
+
+/* iOS: login-screen kill-switch banner action; macOS: killswitch blocking alert button */
+"_kill_switch_disable" = "Вимкнути";
+
+/* iOS and macOS: Enable kill switch on badly-routed networks */
+"_kill_switch_enable" = "Увімкнути Kill Switch";
+
+/* MacOS: Settings screen title */
+"_preferences" = "Параметри";
+
+/* iOS: Settings screen title and tab title */
+"_settings" = "Параметри";
+
+/* Account tab button in settings window (MacOS and in several modals (both MacOS and iOS */
+"_account" = "Обліковий запис";
+
+/* Alert title for account deletion error */
+"_account_deletion_error" = "Помилка";
+
+/* iOS: Message explaining that deleting account closes the VPN connection */
+"_account_deletion_connection_warning" = "Видалення облікового запису завершить ваш сенс VPN.";
+
+/* MacOS: General tab in setting window */
+"_general" = "Загальні";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_type" = "Тип облікового запису";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_plan" = "Тарифний план";
+
+"_manage_subscription_on_web" = "Керуйте своєю передплатою на панелі керування вебсайту";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_kill_switch" = "Kill Switch";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn on */
+"_kill_switch_status_on" = "Kill Switch увімкнено";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn off */
+"_kill_switch_status_off" = "Kill Switch вимкнено";
+
+/* MacOS: Settings -> Connection. Kill switch functionality description. */
+"_kill_switch_tooltip" = "Блокування всього мережевого трафіку, якщо втрачено VPN-тунель.";
+
+/* iOS: Kill switch settings - header description above the Off/Standard/Advanced options */
+"_kill_switch_header_description" = "Захист вашої IP-адреси шляхом блокування доступу до інтернету, якщо втрачено VPN-з'єднання.";
+
+/* iOS: Kill switch settings - "Off" option title */
+"_kill_switch_mode_off" = "Вимкнено";
+
+/* iOS: Kill switch settings - "Standard" option title */
+"_kill_switch_mode_standard" = "Стандартний";
+
+/* iOS: Kill switch settings - "Advanced" option title */
+"_kill_switch_mode_advanced" = "Розширений";
+
+/* iOS: Kill switch status message when KS isn't protecting a dropped connection (Off, or Standard while disconnected) */
+"_kill_switch_status_exposed" = "У разі втрати VPN-з'єднання може розкритися ваша IP-адреса";
+
+/* iOS: Kill switch settings - status message under the options when Standard is selected and VPN is connected */
+"_kill_switch_status_standard" = "Якщо VPN-з'єднання розірветься, доступ до інтернету буде заблоковано доки не відновиться VPN.";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): blocks all non-VPN traffic */
+"_kill_switch_status_advanced_blocks_all" = "Блокування інтернету, якщо ви не під'єднані до Proton VPN.";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): applies even on intentional disconnect */
+"_kill_switch_status_advanced_applies" = "Розширений Kill Switch активується навіть у разі навмисного від'єднання від VPN.";
+
+/* iOS: Kill switch settings - Advanced status message (VPN disconnected): internet disabled to protect IP */
+"_kill_switch_status_advanced_disables_internet" = "Розширений Kill Switch вимикає інтернет-з'єднання, щоб захистити вашу IP-адресу, поки не встановлено з'єднання Proton VPN";
+
+/* iOS: Kill switch confirmation - title when enabling Standard from Off */
+"_kill_switch_enable_standard_title" = "Увімкнути Kill Switch?";
+
+/* iOS: Kill switch confirmation - title when enabling Advanced from Off */
+"_kill_switch_enable_advanced_title" = "Увімкнути розширений Kill Switch?";
+
+/* iOS: Kill switch confirmation - title when switching from Standard to Advanced */
+"_kill_switch_switch_advanced_title" = "Перейти на розширений Kill Switch?";
+
+/* macOS: Kill switch popover - "Standard" option row label */
+"_kill_switch_option_standard" = "Стандартний Kill Switch";
+
+/* macOS: Kill switch popover - "Advanced" option row label */
+"_kill_switch_option_advanced" = "Розширений Kill Switch";
+
+/* macOS: Kill switch popover - explanation shown with the disabled "Advanced" option while the selected protocol (IKEv2) cannot support it */
+"_kill_switch_advanced_unavailable_protocol_description" = "Цей параметр недоступний для вибраного протоколу. Щоб використовувати розширений Kill Switch, виберіть інший протокол.";
+
+/* macOS: Kill switch confirmation - bullet: enabling KS disables split tunneling (macOS only) */
+"_kill_switch_bullet_split_tunneling" = "Ця дія вимкне роздільне тунелювання";
+
+/* iOS: Kill switch confirmation - bullet: Advanced blocking persists */
+"_kill_switch_bullet_advanced_persists" = "Інтернет блокується між перезавантаженнями та спеціально від'єднується доки ви не вимкнете цю функцію";
+
+/* iOS: Kill switch confirmation - bullet: how to get back online with Advanced */
+"_kill_switch_bullet_advanced_recover" = "Щоб відновити доступ до інтернету, під'єднайтеся до VPN або вимкніть розширений Kill Switch";
+
+/* iOS: Kill switch confirmation - bullet: KS activates on the next connection (deferred activation, both modes) */
+"_kill_switch_bullet_deferred" = "Застосовується під час наступного під'єднання до VPN";
+
+/* iOS: Kill switch confirmation - primary button to enable */
+"_kill_switch_confirm_enable" = "Увімкнути";
+
+/* iOS: Kill switch confirmation - primary button to switch to advanced */
+"_kill_switch_confirm_switch" = "Перемкнути";
+
+/* iOS: Warning shown before disconnecting / signing out while Advanced kill switch is active */
+"_kill_switch_advanced_disconnect_warning" = "Увімкнено розширений Kill Switch. Якщо ви продовжите, інтернет-з'єднання перерветься.";
+
+/* iOS: Home map overlay title while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_title" = "Розширений Kill Switch активовано";
+
+/* iOS: Persistent home banner message while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_message" = "Під'єднайтеся до VPN, щоб відновити інтернет-з'єднання.";
+
+/* iOS: Login screen banner shown while Advanced kill switch is blocking internet */
+"_kill_switch_login_blocking" = "Розширений Kill Switch блокує ваше інтернет-з'єднання.";
+
+/* iOS: Confirmation banner shown after disabling kill switch from the login screen */
+"_kill_switch_disabled_confirmation" = "Kill Switch вимкнено.";
+
+/* iOS: Body of the alert shown when a user tries to sign in / sign up / continue as guest while Advanced kill switch is blocking */
+"_kill_switch_turn_off_to_get_online" = "Щоб відновити інтернет-з'єднання, необхідно вимкнути Kill Switch.";
+
+/* iOS: Primary button of the kill-switch-blocking alert; turns the kill switch off */
+"_kill_switch_turn_off" = "Вимкнути Kill Switch";
+
+/* iOS: Sign-out confirmation title while Advanced kill switch is active (%@ is the username) */
+"_kill_switch_logout_advanced_title" = "Вийти з %@?";
+
+/* iOS: Sign-out confirmation body while Advanced kill switch is active */
+"_kill_switch_logout_advanced_body" = "Вас буде від'єднано від VPN.\nРозширений Kill Switch увімкнено. Якщо ви продовжите, інтернет-з'єднання буде вимкнено.";
+
+/* iOS: Title of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_title" = "Не вдається залишити активним Kill Switch";
+
+/* iOS: Body of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_body" = "Ви вийшли з облікового запису, але Kill Swith не вдалося залишити активним, тому ваш пристрій може бути викрито. Щоб і надалі бути захищеними, відкрийте Proton VPN і під'єднайтеся повторно.";
+
+/* macOS: title of the confirmation shown when disconnecting with Advanced kill switch active */
+"_kill_switch_disconnect_advanced_title" = "Від'єднатися від VPN?";
+
+/* macOS: title of the quit confirmation shown while a VPN session is active */
+"_kill_switch_quit_title" = "Вийти з Proton VPN?";
+
+/* macOS: quit confirmation body (Standard / non-advanced kill switch) */
+"_kill_switch_disconnected_from_vpn" = "Ви будете від'єднані від VPN.";
+
+/* MacOS: Settings -> Port forwarding: name of field. */
+"_port_forwarding" = "Переспрямування портів";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn on */
+"_port_forwarding_status_on" = "Переспрямування портів увімкнено";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn off */
+"_port_forwarding_status_off" = "Переспрямування портів вимкнено";
+
+/* iOS Settings: toggle name */
+"_always_on_vpn" = "Постійна VPN";
+
+/* iOS Settinsg screen: always-on description under the switch */
+"_always_on_vpn_tooltip_ios" = "Постійна VPN швидко й автоматично відновлює захищене VPN-з'єднання. Для вашої безпеки ця функція завжди ввімкнена.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_auto_connect" = "Автоз'єднання";
+
+/* MacOS: Settings -> Connection: description. */
+"_auto_connect_tooltip" = "Під час запуску програми ви під'єднаєтеся до вибраного профілю";
+
+/* MacOS: Settings -> Connection: description. */
+"_quick_connect_tooltip" = "Кнопка \"Швидке з'єднання\" під'єднає вас до вибраного профілю";
+
+/* MacOS: Settings -> General: name of field. */
+"_start_minimized" = "Запускати згорнутим";
+
+/* MacOS: Settings -> General: name of field. */
+"_system_notifications" = "Системні сповіщення";
+
+/* MacOS: Settings -> General: name of field. */
+"_early_access" = "Ранній доступ";
+
+/* MacOS: Settings -> General: description. */
+"_early_access_tooltip" = "Першими отримуйте найсвіжіші оновлення. Зауважте, що ранні версії можуть бути менш стабільними.";
+
+/* MacOS: Settings -> General: name of field. */
+"_unprotected_network" = "Сповіщати про незахищені мережі";
+
+/* MacOS: Settings -> General: description */
+"_unprotected_network_tooltip" = "Отримувати сповіщення, коли Proton VPN виявляє, що ви під'єдналися до незахищеної мережі.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_dns_leak_protection" = "Захист від витоку DNS";
+
+/* MacOS: Settings -> Connection: description. */
+"_dns_leak_protection_tooltip" = "Запобігання витоку подробиць DNS-запитів третім сторонам. Завжди ввімкнено.";
+
+/* MacOS: Settings -> Port forwarding notifications */
+"_settings_port_forwarding_notifications_title" = "Сповіщення про переспрямування портів";
+
+/* MacOS: Settings -> Port forwarding notifications settings explained */
+"_settings_port_forwarding_notifications_info" = "Отримувати сповіщення, коли змінюється номер активного порту";
+
+/* iOS Settings: table section cell */
+"_security_keys" = "Ключі безпеки";
+
+/* iOS Settings: table section header */
+"_security_options" = "Налаштування безпеки";
+
+/* iOS Settings -> Connection: name of field. */
+"_subscription_plan" = "Тарифний план";
+
+/* iOS plan selection: header */
+"_choose_plan" = "Вибір передплати";
+
+"_protocol" = "Протокол";
+
+/* iOS Settings -> Protocol: screen title */
+"_vpn_protocol" = "Протокол VPN";
+
+"_openvpn" = "OpenVPN";
+
+/* iOS Settings -> Protocol: IKEv2 option */
+"_ikev2" = "IKEv2";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: TCP option */
+"_tcp" = "TCP";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: UDP option */
+"_udp" = "UDP";
+
+/* iOS Settings -> Protocol -> WireGuard: TLS option */
+"_tls" = "TLS";
+
+/* iOS Settings -> Protocol: WireGuard option */
+"_wireguard" = "WireGuard";
+
+/* Settings -> Protocol: WireGuard TLS Option called "Stealth". Should not be translated. */
+"_wireguard_tls" = "Proton Stealth";
+
+/* MacOS menu item; iOS setting screen item */
+"_view_logs" = "Переглянути журнал";
+
+/* iOS logs screen title */
+"_logs" = "Журнали";
+
+/* iOS Settings: applications logs row */
+"_application_logs" = "Журнал програми";
+
+/* iOS Settings: WireGuard logs row */
+"_wireguard_logs" = "Журнал WireGuard";
+
+/* iOS Settings: ProTUN logs row */
+"_protun_logs" = "Журнали ProTUN";
+
+/* iOS Settings: Troubleshooting logs row */
+"_create_troubleshooting_file" = "Створити файл для усунення несправностей";
+
+/* Report bug screen title; iOS settings screen: item; */
+"_report_bug" = "Повідомити про проблему";
+
+"_allow_lan_title" = "Дозволити LAN-з'єднання";
+
+/* Description of the Allow LAN connections feature */
+"_allow_lan_info" = "Можливість під'єднання до пристроїв у вашій локальній мережі (як-от принтер або NAS), якщо ввімкнено Kill Switch.";
+
+"_allow_lan_note" = "Зверніть увагу, що для застосування змін необхідно перезапустити з'єднання";
+
+/* Title of alert shown if user tries to enable KillSwitch when Allow LAN or split tunneling is on */
+"_turn_ks_on_title" = "Увімкнути Kill Switch?";
+
+/* [mac] Description text of alert shown if user tries to enable KillSwitch when split tunneling is on */
+"_turn_ks_on_description_macos_st_conflict" = "• Ця дія вимкне роздільне тунелювання";
+
+/* Title of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_title" = "Увімкнути роздільне тунелювання?";
+
+/* Description text of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_description" = "Ця дія призведе до вимкнення Kill Switch.";
+
+/* Title of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_title" = "Неможливо ввімкнути роздільне тунелювання";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_description" = "Роздільне тунелювання несумісне з протоколом IKEv2.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_profile_alert_description" = "Роздільне тунелювання несумісне з протоколом IKEv2. Щоб використовувати роздільне тунелювання, змініть протокол свого профілю або від'єднайтеся від нього.";
+
+/* Description of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_description" = "Роздільне тунелювання не сумісне з протоколом вашого профілю (IKEv2). Під'єднання вимкне роздільне тунелювання. Докладніше";
+
+/* The text inside the IKEv2 & Split Tunneling conflict alert. It will be displayed as a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_link" = "Докладніше";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_alert_title" = "Під'єднатися за протоколом IKEv2?";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_name_alert_title" = "З'єднатися з %@?";
+
+/* %@ is a plan name e.g. Get Plus Plan */
+"_get_plan" = "Отримати %@";
+
+/* Account plan description */
+"_free_countries" = "3 країни";
+
+/* Account plan description */
+"_all_countries" = "60+ країн";
+
+/* %@ is a speed description e.g. Speed: Highest */
+"_speed" = "%@ швидкість";
+
+/* Value of speed in _speed */
+"_medium" = "Середня";
+
+/* Value of speed in _speed */
+"_high" = "Висока";
+
+/* Value of speed in _speed */
+"_highest" = "Найвища";
+
+/* Features of account plan */
+"_plus_plan_features" = "Сервери Plus\nSecure Core\nСервери Tor";
+
+/* Used instead of price for free plans. */
+"_free" = "Free";
+
+/* Alert message during In App Purchase */
+"_do_you_want_to_activate_subscription_for" = "Ви хочете активувати придбану передплату для ";
+
+/* Label in Plan information */
+"_most_popular" = "Найпопулярніший";
+
+/* Button in plan selection */
+"_select_plan" = "Обрати план";
+
+/* Plan information */
+"_advanced_features" = "+ Розширені можливості";
+
+/* Plan information */
+"_adblocker_netshield_feature" = "Блокувальник реклами (NetShield)";
+
+/* Text description in plan selection screen */
+"_plans_footer" = "Одразу після підтвердження покупки тарифного плану, з вашого облікового запису iTunes буде списано вказану суму, що включає податки та додаткові платежі платформи (які не стягуються безпосередньо Proton). Після покупки вас автоматично буде переведено на вибраний тарифний план терміном на 1 рік, після чого ви можете продовжити чи скасувати передплату онлайн, або в програмі iOS.";
+
+/* Per year. Appended to plan price. */
+"_per_year" = " / рік";
+
+/* Per month. Appended to plan price. */
+"_per_month" = " / місяць";
+
+/* Text, that appears next to a subscription payment option which is only valid for web purchase. */
+"_web_only_feature" = "Тільки веб";
+
+/* %@1 is the next payment date; %@2 the price per %@3 from that date, i.e., $11.99 / mo. %@3 is either `_per_month` or `_per_year`. */
+"_introductory_price_footer" = "Пропозиція для нових користувачів. Автоматично поновлюється %1$@ за %2$@/%3$@.";
+
+/* iOS plan feature */
+"_feature_server_count" = "З'єднання із серверами в";
+
+/* iOS plan feature */
+"_feature_speed" = "Швидкість";
+
+/* iOS plan feature */
+"_feature_connections" = "Одночасні VPN-з'єднання";
+
+/* iOS plan feature */
+"_feature_secure_streaming" = "Захищена потокова трансляція";
+
+/* iOS plan feature */
+"_feature_tor" = "Tor через VPN";
+
+/* iOS plan feature */
+"_feature_secure_core" = "Secure Core";
+
+/* MacOS welcome screen: title */
+"_welcome_title" = "ЛАСКАВО ПРОСИМО!";
+
+"_no_thanks" = "Ні, дякую";
+
+"_welcome_description" = "Дякуємо, що користуєтеся Proton VPN.";
+
+/* Plus word that is put inside `enjoyForFree` translation instead of %@ */
+"_plus" = "Plus";
+
+/* MacOS: Used ir trial welcome and trial expired screens */
+"_p2p_servers" = "Сервери P2P";
+
+"_5_connections" = "5 з'єднань";
+
+/* Mac: Used in several Trial screens */
+"_multiple_countries" = "Різні країни";
+
+/* MAC: is inserted into _free_trial_expired_title insteadof %@ */
+"_expired" = "ПРОТЕРМІНОВАНО";
+
+/* %@ is always 'EXPIRED' e.g. YOUR FREE TRIAL EXPIRED */
+"_free_trial_expired_title" = "Ваш безплатний пробний період %@";
+
+/* %@ is always 'Proton VPN Plus' e.g. Your account has been downgraded to Proton VPN Free.\nHere's what you will miss from Proton VPN Plus: A list of Plus plan-only features follows this text */
+"_free_trial_expired_description" = "Ваш обліковий запис змінено на Proton VPN Free.\nОсь, що ви втратите в порівнянні з %@:";
+
+/* Cancel button in trial modals used in both iOS and MacOS */
+"_maybe_later" = "Можливо пізніше";
+
+/* Upgrade button in trial modals used in both iOS and MacOS */
+"_upgrade_now" = "Покращити";
+
+/* MacOS: Button in Upgrade screen */
+"_upgrade_my_plan" = "Покращити тарифний план";
+
+/* MacOS: \Trial about to expire\ screen title */
+"_free_trial_about_to_expire_title" = "Безплатний пробний період завершується!";
+
+/* %@ is always 'Proton VPN Plus' e.g. Upgrade to Proton VPN Plus and continue enjoying these features: I list of Plus plan-only features follows this text */
+"_free_trial_about_to_expire_description" = "Передплатіть %@ і надалі користуйтеся цими функціями:";
+
+"_5_connections_description" = "Під'єднайте до 5 пристроїв\nодночасно";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_core_description" = "Найзахищеніші сервери\nрозташовані в нас";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_title" = "Різні сервери";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_description" = "Сотні серверів\nпо всьому світу";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_title" = "Захищена потокова трансляція";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_description" = "Безпечна потокова трансляція ваших\nулюблених матеріалів";
+
+/* iOS: Table header in settings screen */
+"_extensions" = "Розширення";
+
+/* iOS: 1. Menu point in settings screen. 2. Widget description screen title. */
+"_widget" = "Віджет";
+
+/* Menu point in settings screen */
+"_usage_statistics" = "Статистика використання";
+
+/* iOS widget: text for not-logged-in user */
+"_log_in_to_use_widget" = "Увійдіть, щоб розпочати";
+
+"_vpnstatus_not_loggedin" = "Ви не ввійшли до системи. Відкрийте програму Proton VPN і виконайте вхід.";
+
+/* Bug report attachments */
+"_report_attachments" = "Вкладення";
+
+/* iOS bug report: header before logs description */
+"_report_logs" = "Журнал VPN";
+
+/* iOS bug report: description of log selection switch */
+"_report_logs_description" = "Увімкнення додасть VPN-журнали вашої клієнтської програми";
+
+/* iOS bug report: Title before report bug form */
+"_report_report" = "Коментар до звіту";
+
+/* iOS bug report: Placeholder for email form field */
+"_report_placeholder_email" = "Контактна електронна пошта";
+
+/* Bug report: Placeholder for text form field */
+"_report_placeholder_message" = "Ваше повідомлення...";
+
+/* Bug report: Send report button text */
+"_report_send" = "Надіслати звіт";
+
+/* Bug report: Success message after report was sent */
+"_report_success" = "Дякуємо за ваш звіт";
+
+/* Mac bug report: email field label */
+"_report_field_email" = "Е-пошта:";
+
+/* Mac bug report: feedback field label */
+"_report_field_feedback" = "В чому проблема?";
+
+/* Mac bug report: steps field label */
+"_report_field_steps" = "Які саме дії ви виконували?";
+
+/* Mag bug report: textfields placeholder */
+"_report_field_placeholder" = "Почніть вводити...";
+
+/* Mag bug report: attach logs checkbox */
+"_report_attachments_checkbox" = "Долучити журнали програми та системні дані";
+
+/* Main mac app menu item */
+"_menu_about" = "Про Proton VPN";
+
+/* Main mac app menu item */
+"_menu_check_updates" = "Перевірити оновлення...";
+
+/* Main mac app menu item */
+"_menu_preferences" = "Параметри";
+
+/* Main mac app menu item */
+"_menu_hide_self" = "Сховати Proton VPN";
+
+/* Main mac app menu item */
+"_menu_hide_others" = "Приховати інші";
+
+/* Main mac app menu item */
+"_menu_show_all" = "Показати всі";
+
+/* Main mac app menu item */
+"_menu_logout" = "Вийти";
+
+/* Main mac app menu item */
+"_menu_quit" = "Вийти з Proton VPN";
+
+/* Main mac app menu item */
+"_menu_window" = "Вікно";
+
+/* Main mac app menu item */
+"_menu_minimize" = "Згорнути";
+
+"_subscription_will_expire" = "Поточний тарифний план завершиться %@.";
+
+"_subscription_will_renew" = "Чинний тарифний план автоматично продовжиться %@.";
+
+"_subscription_description" = "Ви можете придбати більше кредитів, які будуть використані для автоматичного продовження вашого поточного тарифного плану після завершення чинного періоду передплати.";
+
+"_subscription_button" = "Продовжити план на 1 рік \n%@.";
+
+"_subscription_extended_success" = "Ви успішно придбали кредити для продовження вашого чинного тарифного плану.";
+
+/* Button on alert after a problem with internet connection */
+"_ne_troubleshoot" = "Усунення проблем";
+
+/* Title of connection troubleshooting screen */
+"_troubleshoot_title" = "Усунення проблем";
+
+"_troubleshooting_file" = "Файл для усунення проблем";
+
+"_troubleshoot_item_alt_title" = "Альтернативна маршрутизація";
+
+"_troubleshoot_item_alt_description" = "У випадку блокування сайтів Proton, цей параметр дозволяє програмі спробувати альтернативний мережевий маршрут для доступу до Proton, що може бути корисним для обходу мережевих екранів чи мережевих проблем. Рекомендовано увімкнути цей параметр для більшої надійності. \nДокладніше";
+
+"_troubleshoot_item_alt_link1" = "Докладніше";
+
+"_troubleshoot_item_nointernet_title" = "Немає з'єднання з інтернетом";
+
+"_troubleshoot_item_nointernet_description" = "Переконайтеся, що ваше інтернет-з'єднання працює.";
+
+"_troubleshoot_item_isp_title" = "Проблема інтернет-провайдера (ISP)";
+
+"_troubleshoot_item_isp_description" = "Спробуйте під'єднатися до Proton з іншої мережі (або Tor).";
+
+"_troubleshoot_item_isp_link1" = "Tor";
+
+"_troubleshoot_item_gov_title" = "Блокування урядом";
+
+"_troubleshoot_item_gov_description" = "Ваша країна може блокувати доступ до Proton. Спробуйте скористатися Tor для доступу до Proton.";
+
+"_troubleshoot_item_gov_link1" = "Tor";
+
+"_troubleshoot_item_antivirus_title" = "Перешкоджання антивірусу";
+
+"_troubleshoot_item_antivirus_description" = "Тимчасово вимкніть або вилучіть свою антивірусну програму.";
+
+"_troubleshoot_item_proxy_title" = "Взаємодія з проксі та мережевим екраном";
+
+"_troubleshoot_item_proxy_description" = "Вимкніть будь-які проксі чи мережеві екрани, або зверніться до свого мережевого адміністратора.";
+
+"_troubleshoot_item_proton_title" = "Proton зараз недоступний";
+
+"_troubleshoot_item_proton_description" = "Перевірте стан Proton, щоб перевірити стан нашої системи.";
+
+"_troubleshoot_item_proton_link1" = "Стан Proton";
+
+"_troubleshoot_item_other_title" = "Не вдається знайти рішення";
+
+"_troubleshoot_item_other_description" = "Зверніться до нас через форму підтримки, електронною поштою (%@) або в Twitter.";
+
+"_troubleshoot_item_other_link1" = "форма підтримки";
+
+"_troubleshoot_item_other_link2" = "електронна пошта";
+
+"_troubleshoot_item_other_link3" = "Twitter";
+
+/* Netshield statistics, the text for the count of bytes of data saved. Text appears in vertical orientation, so we need the next line symbol (\n). This can be a 3 words max text, each separated by \n. This will be preceded by the amount of data. Examples are "1 MB data saved", "56.9 GB data saved" */
+"_netshield_stats_data_saved" = "Заощаджені\nдані";
+
+/* Settings -> Netshield, Status -> NetShield: Long description of the feature, displayed below netshield levels for premium users. Contains a link to https://protonvpn.com/support/netshield */
+"_netshield_feature_description" = "Захистіться від реклами, зловмисних програм і елементів стеження на вебсайтах і в програмах. Якщо вебсайти не завантажуються, спробуйте вимкнути NetShield.\nДокладніше";
+
+/* Link with more info in the NetShield Feature description */
+"_netshield_feature_description_alt_link" = "Докладніше";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_upsell_title" = "Користуйтеся інтернетом без реклами завдяки NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_upsell_subtitle" = "Блокуйте рекламу, стеження та зловмисні програми на вебсайтах і в програмах";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_business_upsell_title" = "Блокувати рекламу за допомогою NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_business_upsell_subtitle" = "Доступно в тарифному плані VPN Business";
+
+/* Settings -> Netshield: name of field. */
+"_netshield_title" = "NetShield";
+
+"_netshield_title_tooltip" = "Блокування реклами, стеження і зловмисних програм";
+
+/* Settings -> Netshield, Status -> NetShield: Off */
+"_netshield_off" = "Вимкнено";
+
+/* Status -> Netshield: On */
+"_netshield_on" = "Увімкнено";
+
+/* Settings -> Netshield: Block malware */
+"_netshield_level1" = "Блокувати зловмисні програми";
+
+/* Settings -> Netshield: Block malware, ads, trackers */
+"_netshield_level2" = "Блокувати зловмисні програми, рекламу і стеження";
+
+/* Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_netshield_level3" = "Блокувати рекламу, стеження, зловмисні програми та вміст для дорослих";
+
+"_netshield_alert_reconnect_description_on" = "Для зміни режиму NetShield ваше з'єднання буде перезапущено.\nПримітка: якщо деякі сайти не завантажуються, спробуйте вимкнути NetShield.";
+
+"_netshield_alert_reconnect_description_off" = "Для зміни режиму NetShield ваше з'єднання буде перезапущено.";
+
+"_netshield_alert_upgrade_description" = "NetShield покращує вашу приватність, блокуючи рекламу і стеження.";
+
+/* Netshield section title in iOS connection screen */
+"_netshield_section_title" = "Блокування зловмисних програм і реклами";
+
+/* Title of the screen with news and offers. */
+"_news_title" = "Новини";
+
+/* Text appears in the welcome offer banner. Indicates the time left before offer expires. Examples: "Ending in 34 minutes", "Ending in 4 days", "Ending in 1 hour" */
+"_offer_ending_" = "Завершується %@";
+
+/* Text appears in main view with the assigned port */
+"_pf_active_port_status" = "Активний порт:";
+
+/* Text appears in port forwarding view with the assigned port */
+"_pf_active_port_number" = "Номер активного порту";
+
+/* Text appears as hint when hovering mouse over the assigned port number */
+"_pf_copy_port_number" = "Копіювати номер порту";
+
+/* Text appears as popup after copy action */
+"_pf_copied" = "Скопійовано";
+
+/* Text appears in port forwarding view during loading */
+"_pf_loading" = "Завантаження...";
+
+/* Text appears under active port number indicating relative date */
+"_pf_updated" = "Востаннє оновлено: %@";
+
+/* Text appears in port forwarding view when any error is present */
+"_pf_error" = "Недоступно";
+
+"_quick_settings_title" = "Швидкі налаштування";
+
+"_quick_settings_secureCore_description" = "Спрямовуйте свої найвразливіші дані через наші найзахищеніші сервери в країнах, що цінують приватність.";
+
+"_quick_settings_netShield_description" = "Користуйтеся інтернетом без реклами та зловмисних програм.";
+
+"_quick_settings_killSwitch_description" = "Вимкнення інтернету, якщо втрачено з'єднання з VPN, щоб запобігти випадковому витоку IP-адреси. На час перемикання серверів ваша IP-адреса може ставати видимою.";
+
+/* Text for Port forwarding quick setting in the app */
+"_quick_settings_portForwarding_description" = "Покращення швидкості торентів та ігор, дозволяючи прямі P2P-з'єднання через визначений порт.";
+
+"_quick_settings_secureCore_note" = "Secure Core може знижувати швидкість VPN";
+
+"_quick_settings_netShield_note" = "Якщо вебсайти не завантажуються, спробуйте вимкнути NetShield";
+
+"_quick_settings_killSwitch_note" = "Якщо вам не вдається під'єднатися до пристроїв у своїй локальній мережі, спробуйте дозволити LAN-з'єднання у налаштуваннях.";
+
+"_quick_settings_portForwarding_note" = "Введіть номер активного порту в програмі BitTorrent, щоб покращити швидкість P2P";
+
+"_quick_settings_portForwarding_warningNote" = "Під'єднайтесь до сервера P2P, щоб покращити швидкість торентів.";
+
+"_quick_settings_portForwarding_errorNote" = "Не вдається отримати номер активного порту. Перезапустіть з'єднання і спробуйте ще раз.";
+
+"_quick_settings_get_plus" = "Отримати Plus";
+
+"_applying_settings_" = "Застосування налаштувань";
+
+"_reestablish_vpn_connection_" = "Повторне встановлення VPN-з'єднання.";
+
+"_ip_will_not_be_exposed" = "Вашу IP-адресу не буде викрито.";
+
+"_cancel_reconnection" = "Ця дія скасує всі спроби повторного з'єднання і залишить вас від'єднаними";
+
+/* Quick Settings -> Netshield: Don't block */
+"_quick_settings_netshield_option_off" = "Не блокувати";
+
+/* Quick Settings -> Netshield: Block malware only */
+"_quick_settings_netshield_option_level1" = "Блокувати лише зловмисні програми";
+
+/* Quick Settings -> Netshield: Block malware, ads, & trackers */
+"_quick_settings_netshield_option_level2" = "Блокувати зловмисні програми, рекламу і стеження";
+
+/* Quick Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_quick_settings_netshield_option_level3" = "Блокувати рекламу, стеження, зловмисні програми та вміст для дорослих";
+
+"_upgrade_required_securecore_description" = "Функція Secure Core доступна з тарифним планом Plus. Передплатіть зараз, щоб спрямовувати трафік через наші найзахищеніші сервери в країнах, які цінують приватність.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection_header" = "Kill Switch захищає вашу IP-адресу";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection" = "Ваше з'єднання з інтернетом відновиться одразу, як Proton VPN повторно з'єднається з сервером.\nЩоб користуватися інтернетом без VPN та захисту Kill Switch, скасуйте повторне з'єднання з сервером.";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold1" = "без";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold2" = "Захист Kill Switch";
+
+/* MacOS: connection screen - cancel button */
+"_kill_switch_reconnection_cancel" = "Скасувати повторне з'єднання";
+
+/* Title for Smart Protocol in Settings */
+"_smart_protocol_title" = "Smart Protocol";
+
+/* Shortened title for Smart Protocol on Settings configuration */
+"_smart_title" = "Smart";
+
+/* Description for Smart Protocol in Settings */
+"_smart_protocol_description" = "Увімкніть протокол Smart для автоматичного застосування протоколу й порту, які забезпечують найкращу якість з'єднання.";
+
+/* Title for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_title" = "Необхідно повторно під'єднатися";
+
+/* Body for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_body" = "Для зміни режиму Smart Protocol ваше з'єднання буде перезапущено.";
+
+"_sysex_tutorial_title_setup" = "Налаштування Proton VPN";
+
+"_sysex_tutorial_title_enable" = "Увімкніть системні розширення, щоб продовжити";
+
+"_sysex_tutorial_title_enable_proton" = "Увімкнути системні розширення Proton VPN";
+
+"_sysex_tutorial_how_to_enable" = "Як увімкнути розширення";
+
+"_sysex_tutorial_subtitle_app" = "Щоб використовувати Proton VPN, потрібно ввімкнути зазначені системні розширення на вашому Mac:";
+
+"_sysex_tutorial_subtitle_st" = "Щоб використовувати роздільне тунелювання, потрібно ввімкнути зазначені системні розширення на вашому Mac:";
+
+"_sysex_tutorial_subtitle_wg" = "Щоб використовувати WireGuard, потрібно ввімкнути зазначені системні розширення на вашому Mac:";
+
+"_sysex_tutorial_subtitle_features" = "Щоб використовувати певні функції VPN (і більшість протоколів), потрібно ввімкнути системні розширення Proton VPN на вашому Mac.";
+
+"_sysex_tutorial_step_click_open" = "Натисніть **Відкрити мережеві розширення.**";
+
+"_sysex_tutorial_step_click_security" = "Натисніть **Відкрити параметри системи**, потім відкрийте розділ **Приватність і безпека → Безпека.**";
+
+"_sysex_tutorial_step_click_allow" = "Ви маєте побачити повідомлення, в якому зазначено: \"Системне програмне забезпечення з програми ProtonVPN заблоковано.\". Натисніть **Дозволити**.";
+
+"_sysex_tutorial_step_turn_on_both_done" = "Увімкніть **WireGuard** і **роздільне тунелювання**, потім натисніть **Готово**.";
+
+"_sysex_tutorial_step_turn_on_st_done" = "Увімкніть **роздільне тунелювання**, а потім натисніть **Готово**.";
+
+"_sysex_tutorial_step_turn_on_wg_done" = "Увімкніть **WireGuard**, потім натисніть **Готово**.";
+
+"_sysex_tutorial_step_turn_on_extensions_done" = "Увімкніть розширення, які вам потрібні, потім натисніть **Готово**.";
+
+"_sysex_tutorial_step_turn_on_extensions_ok" = "Увімкніть розширення, які вам потрібні, потім натисніть **OK**.";
+
+"_sysex_tutorial_step_turn_on_both_ok" = "Увімкніть **WireGuard** і **роздільне тунелювання**, потім натисніть **OK**.";
+
+"_sysex_tutorial_step_turn_on_st_ok" = "Увімкніть **роздільне тунелювання**, а потім натисніть **OK**.";
+
+"_sysex_tutorial_step_turn_on_wg_ok" = "Увімкніть **WireGuard**, потім натисніть **OK**.";
+
+"_sysex_tutorial_step_authenticate" = "У разі запиту введіть пароль або скористайтеся Touch ID.";
+
+"_sysex_tutorial_step_authenticate_details" = "У разі запиту введіть пароль або скористайтеся Touch ID. На деяких пристроях, можливо, необхідно натиснути кнопку **Подробиці**.";
+
+"_sysex_tutorial_feature_wg" = "Увімкнення протоколу WireGuard VPN. Він потрібен для з'єднання з більшістю VPN-серверів.";
+
+"_sysex_tutorial_feature_st" = "Можливість виключати довірені програми з VPN-з'єднання. Функція Plus.";
+
+"_sysex_tutorial_button_open" = "Відкрити мережеві розширення";
+
+"_sysex_open_system_settings" = "Відкрийте Параметри системи";
+
+"_sysex_tutorial_didnt_work" = "Не працює?";
+
+"_sysex_tutorial_need_help" = "Потрібна допомога?";
+
+"_sysex_settings_description" = "Proton VPN потребує завантаження системного розширення для встановлення зв'язку між Smart Protocol, OpenVPN та WireGuard.";
+
+"_sysex_enabled_title" = "Налаштування завершено";
+
+"_sysex_enabled_description" = "Налаштування завершено. Тепер ви можете користуватися інтернетом швидше за допомогою найкращих технологій VPN.";
+
+/* The app was unable to enable system extensions on the device, which are required for connecting using WireGuard. */
+"_sysex_cannot_enable" = "Не вдається увімкнути системне розширення";
+
+/* This is the main description for an error message involving system extension installation. System extensions are required for connecting using WireGuard, Stealth, and other protocols. The second half of the string is a more specific description according to the kind of error that occurred. */
+"_sysex_error_description" = "Виникла помилка під час увімкнення системних розширень: %@";
+
+/* This error subcase when installing system extensions means that the system was unable to verify the system extension code signature. Reinstalling the app is known to help resolve this problem. */
+"_sysex_error_description_subcase_code_signature_invalid" = "Перевстановіть програму і повторіть спробу.";
+
+/* This error subcase when installing system extensions means that the user tried to enable system extensions while the application was not run from a supported location. One such supported location is the /Applications folder. */
+"_sysex_error_description_subcase_bad_location" = "Переконайтеся, що програму правильно встановлено у теці /Applications.";
+
+/* This error subcase when installing system extensions means that the user's device, likely through an MDM policy, disallows installation of system extensions of this (or any) type. */
+"_sysex_error_description_subcase_forbidden_by_system_policy" = "Поточна системна політика забороняє активацію розширень на вашому пристрої.";
+
+/* This error subcase when installing system extensions means that the user was asked to allow system extension installation and either denied or ignored the prompt. */
+"_sysex_error_description_subcase_authorization_required" = "Щоб продовжити, потрібна ваша авторизація.";
+
+/* This error subcase when installing system extensions is for all other unexpected/uncommon cases. */
+"_sysex_error_description_subcase_default" = "зверніться до нашої служби підтримки.";
+
+"_vpnauth_certfail_title" = "Збій автопід'єднання";
+
+"_vpnauth_certfail_description" = "Спробуйте з'єднатися у програмі.";
+
+"_vpnauth_too_many_certs_title" = "Помилка автентифікації";
+
+"_vpnauth_too_many_certs_description" = "Ви досягли максимальної кількості змін параметрів. Спробуйте знову за кілька хвилин";
+
+"_from_server_title" = "Із сервера:";
+
+"_to_server_title" = "До сервера:";
+
+"_update_billing" = "ОНОВИТИ РАХУНОК";
+
+"_upgrade_again" = "ПЕРЕДПЛАТИТИ ЗНОВУ";
+
+"_delinquent_title" = "У вашому обліковому записі VPN є несплачені рахунки";
+
+"_delinquent_description" = "Ви зможете відновити доступ до преміальних функцій після оплати.";
+
+"_delinquent_reconnection_description" = "Ви зможете відновити доступ до преміальних функцій після оплати. А зараз ми встановлюємо з'єднання з найшвидшим сервером Free.";
+
+"_maximum_device_title" = "Ви досягли обмеження кількості пристроїв";
+
+"_maximum_device_reached_description" = "Від'єднайте інший пристрій, щоб під'єднатися до цього.";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Від'єднайте інший пристрій, щоб під'єднатися до цього, або передплатіть %@";
+
+"_reconnect_title" = "Триває повторне під'єднання до найшвидшого доступного сервера.";
+
+"_subscription_expired_title" = "Ваша передплата тарифного плану VPN завершилась";
+
+"_subscription_expired_description" = "Ви перейшли на нижчий рівень передплати.";
+
+"_subscription_expired_reconnection_description" = "Ви перейшли на нижчий рівень передплати, тому ми повторно під'єднуємось до найшвидшого доступного сервера.";
+
+"_subscription_upgrade_title" = "Передплатіть тарифний план знову, щоб користуватись усіма можливостями:";
+
+"_subscription_upgrade_option3" = "Додаткові функції: NetShield, Secure Core, Tor, P2P";
+
+"_tier_free" = "Free";
+
+"_tier_plus" = "Plus";
+
+"_tier_visionary" = "Visionary";
+
+"_information_title" = "Відомості";
+
+"_features_title" = "Функції";
+
+"_performance_title" = "Швидкодія";
+
+"_smart_routing_title" = "Smart Routing";
+
+"_streaming_title" = "Потокова трансляція";
+
+"_p2p_title" = "P2P/BitTorrent";
+
+"_tor_title" = "Tor";
+
+"_server_load_title" = "Навантаження сервера";
+
+"_streaming_servers_description" = "З'єднайтеся з сервером Plus у цій країні, щоб розпочати потокову трансляцію.";
+
+"_streaming_servers_note" = "Примітка: вимкніть службу розташування та очистьте кеш програм потокової трансляції, щоб упевнитися, що з'являються нові матеріали.";
+
+"_streaming_servers_extra" = "та інше";
+
+"_feature_free_servers" = "Сервери Free";
+
+"_feature_free_servers_description" = "Безпека та приватність для всіх. Безплатні сервери не мають обмежень за обсягом даних, і ми ніколи навмисно не знижуватимемо швидкість.";
+
+"_feature_smart_routing_description" = "Ця технологія дозволяє Proton VPN забезпечити вищу швидкість та безпеку у країнах з ускладненим обслуговуванням.";
+
+"_feature_streaming_description" = "Сервери Plus підтримують потокову трансляцію (Netflix, Disney+ та ін.) звідусіль у світі.";
+
+"_feature_p2p_description" = "Ці сервери забезпечують найкращу швидкодію для BitTorrent та обміну файлами.";
+
+"_feature_tor_description" = "Спрямовуйте свій інтернет-трафік через мережу Tor. Повільніше, але приватніше.";
+
+"_performance_load_description" = "Сервери з високим навантаженням повільніші за сервери з низьким навантаженням.";
+
+"_performance_load_low" = "Низьке";
+
+"_performance_load_medium" = "Середнє";
+
+"_performance_load_high" = "Високе";
+
+"_locations_all" = "Усі розташування (%@)";
+
+"_locations_free" = "Розташування Free";
+
+"_locations_plus" = "Розташування Plus";
+
+"_locations_gateways" = "Мережеві шлюзи";
+
+/* Header of the connections list for free users */
+"_connections_free" = "Безплатні з'єднання";
+
+/* Header of the countries list for free users */
+"_connections_free_with_count" = "Безплатні з'єднання (%@)";
+
+/* Header of the countries list for paid users */
+"_connections_paid_with_count" = "Розташування Plus (%@)";
+
+/* Gateways info modals title (both iOS and macOS) */
+"_gateways_modal_title" = "Що таке мережевий шлюз?";
+
+/* Gateways info modals text (both iOS and macOS) */
+"_gateways_modal_text" = "VPN-шлюз – це захищене з'єднання, що забезпечує контрольований доступ до даних і сервісів вашої компанії через спеціалізовані сервери";
+
+"_vpn_accelerator_title" = "VPN Accelerator";
+
+"_vpn_accelerator_change_title" = "Змінити VPN Accelerator";
+
+/* Tooltip on Connection Settings for Accelerator toggle, we temporary added a second % at the end of the string to avoid a SwiftGen error that removes single % characters, should be replaced in all languages */
+"_vpn_accelerator_description" = "VPN Accelerator пропонує набір унікальних технологій з підвищення продуктивності, які можуть пришвидшити роботу VPN до 400%%.\nДокладніше";
+
+/* Link with more info in the VPN Accelerator description */
+"_vpn_accelerator_description_alt_link" = "Докладніше";
+
+"_action_requires_reconnect" = "Для застосування змін необхідно перезапустити з'єднання";
+
+/* Settings page row title */
+"_plutonium_title" = "Роздільне тунелювання (експериментально)";
+
+/* IP entry validation error */
+"_plutonium_validation_error" = "Введіть дійсну адресу IPv4";
+
+/* IP entry validation error */
+"_plutonium_address_exists" = "Адресу вже додано";
+
+/* Button title for adding IP to the list */
+"_plutonium_add_button" = "Додати";
+
+/* Header title of all available apps section */
+"_plutonium_all_apps" = "Усі програми";
+
+/* Empty list title, appears when no elements are present */
+"_plutonium_none" = "Немає";
+
+/* Description when user didn't include any apps in the list */
+"_plutonium_no_apps" = "Не вибрано жодної програми";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_exclude_mode" = "Режим винятків";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_include_mode" = "Режим включення";
+
+/* Header of the excluded apps list */
+"_plutonium_exclusion_list_apps" = "Винятки програм";
+
+/* Header of the excluded apps list */
+"_plutonium_inclusion_list_apps" = "Захищені програми";
+
+/* Text appears when user makes any configuration changes that require reconnection */
+"_plutonium_reconnection_notice" = "Зміни застосуються після повторного з'єднання";
+
+/* Title of a button that opens a panel for file selection */
+"_plutonium_import_apps_title" = "Імпортувати програми";
+
+/* Subtitle of a button that opens a panel for file selection. Part 1 of 2. The whole string reads: "Drag and drop here or browse apps". Remember to leave an space at the end of string */
+"_plutonium_import_apps_subtitle_1" = "Перетягніть сюди або ";
+
+/* Subtitle of a button that opens a panel for file selection. Part 2 of 2. The whole string reads: "Drag and drop here or browse apps" */
+"_plutonium_import_apps_subtitle_2" = "перегляньте програми";
+
+/* Split tunneling upsell view title */
+"_plutonium_upsell_title" = "Відчуйте переваги повного контролю VPN-з'єднання";
+
+/* Description of an empty list of IPs */
+"_plutonium_empty_ip_list_content" = "Ще немає IP-адрес";
+
+/* Split tunneling upsell view subtitle */
+"_plutonium_upsell_subtitle" = "Розділіть свій трафік – з VPN і без VPN – за допомогою роздільного тунелювання.";
+
+/* Split tunneling feature description */
+"_plutonium_customize_connection" = "Виключення вибраних програм з VPN-з'єднання.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_exclude_mode_description" = "Дозволяти вибраним програмам під'єднуватися без захисту VPN.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_include_mode_description" = "Лише вибрані програми під'єднуються із захистом VPN. Весь інший трафік не захищається.";
+
+/* Description of the included apps list */
+"_plutonium_exclude_mode_apps" = "These apps connect without VPN protection.";
+
+/* Description of the included apps list */
+"_plutonium_include_mode_apps" = "Only these apps are protected by VPN.";
+
+/* Header of the excluded ips list */
+"_plutonium_exclude_mode_ips" = "Винятки IP-адрес";
+
+/* Header of the included ips list */
+"_plutonium_include_mode_ips" = "Захищені IP-адреси";
+
+/* macOS main menu: Help -> Split tunneling logs row */
+"_plutonium_logs" = "Журнали роздільного тунелювання";
+
+"_local_agent_server_error_title" = "Помилка сервера";
+
+"_local_agent_server_error_message" = "На сервері сталася помилка. Будь ласка, з'єднайтеся з іншим сервером.";
+
+"_local_agent_policy_violation_error_title" = "Порушення політики";
+
+"_local_agent_policy_violation_error_message" = "Вам не дозволено з'єднання з цим сервером. Оберіть інший сервер або передплатіть тарифний план вищого рівня.";
+
+/* Shown on the Welcome screen as the screen headline */
+"_welcome_headline" = "Захистіть себе в мережі";
+
+/* Shown on the Welcome screen as the longer screen text */
+"_welcome_body" = "Високошвидкісна швейцарська VPN, що захищає вашу приватність, шифруючи інтернет-з'єднання.";
+
+"_force_upgrade_title" = "Необхідно покращити програму";
+
+"_force_upgrade_message" = "Версія програми Proton VPN, якою ви зараз користуєтесь, більше не підтримується. Будь ласка, оновіть її до останньої версії.";
+
+"login_fetch_vpn_data" = "Налаштування доступу до VPN";
+
+"login_summary_button" = "Почати користуватися Proton VPN";
+
+/* Also used for disabling kill switch in the 'NetworkExtension + KillSwitch on T2 Macs' case below */
+"_wgks_ks_off" = "Вимкнути Kill Switch";
+
+/* NetworkExtension + KillSwitch on T2 Macs */
+"_neks_t2_title" = "Попередження про стабільність Kill Switch";
+
+/* Hyperlink to the "T2 Security Chip" page on Apple's website. String must also appear in the `_neks_t2_description' localized string. */
+"_neks_t2_hyperlink" = "Чип безпеки T2";
+
+"_neks_t2_description" = "Робота Kill Switch нестабільна на цьому пристрої.\n\nВаш пристрій має чип безпеки T2, що може призвести до проблем зі стабільністю системи, якщо Proton VPN використовує можливості Kill Switch у macOS.";
+
+"_neks_t2_connect" = "Усе одно увімкнути";
+
+"_subuser_alert_description" = "Щоб почати свою подорож з Proton VPN, увімкніть VPN-з'єднання для свого чи будь-якого іншого підлеглого облікового запису.";
+
+/* Button title in a modal informing the user that he needs to log in again */
+"_subuser_alert_login_button" = "Увійдіть знову";
+
+/* Modal title */
+"no_connections_available" = "Немає доступних з'єднань VPN";
+
+/* Modal subtitle */
+"no_servers_subtitle" = "Попросіть свого адміністратора ввімкнути доступ до VPN для вашого облікового запису.";
+
+/* Modal subtitle */
+"servers_loading_error_subtitle" = "Не вдалося завантажити список серверів.";
+
+/* Modal help text */
+"no_servers_help_string" = "Якщо ваш адміністратор потребує допомоги з увімкненням доступу до VPN, надішліть йому **[ці інструкції.](%@)**";
+
+/* Modal help text */
+"no_servers_contact_us" = "Потрібна допомога? **[Зв'яжіться з нами](%@)**";
+
+/* Moderate NAT feature title in Settings */
+"_moderate_nat_title" = "Помірне NAT";
+
+/* Explanation for the Moderate NAT feature shown next to the feature in Settings */
+"_moderate_nat_explanation" = "Помірна NAT вимикає рандомізацію мапінгу локальних адрес. Це може дещо знизити рівень вашої безпеки, але дає змогу користуватися одноранговими програмами, як-от онлайн-ігри, для встановлення прямих з'єднань.\nДокладніше";
+
+/* Link at the end of Moderate NAT feature explanation. Must match the explanation value */
+"_moderate_nat_explanation_link" = "Докладніше";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_enable_title" = "Увімкнути помірне NAT";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_change_title" = "Увімкнути помірне NAT";
+
+/* Clickable label title in the onboarding screen for mac */
+"_settings_mac_telemetry_learn_more" = "Докладніше";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_usage_stats" = "Діліться анонімною статистикою використання. Це допомагає нам обходити блокування VPN і вдосконалювати швидкодію програми.";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_crash_reports" = "Надсилайте анонімні звіти про збої. Це допомагає нам виправляти помилки, виявляти мережеві екрани та уникати блокування VPN.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_usage_stats_title" = "Анонімна статистика використання";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_usage_stats_tooltip" = "Дані про використання допомагають нам обходити блокування VPN і вдосконалювати швидкодію програми.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_crash_reports_title" = "Анонімні звіти про збої";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_crash_reports_tooltip" = "Звіти про збої допомагають нам виправляти помилки, виявляти мережеві екрани та уникати блокування VPN.";
+
+/* Section title in Settings */
+"_advanced" = "Додатково";
+
+/* Error message shown when the user clicks Create Account in the macOS app but the Proton website is not reachable */
+"proton_website_unreachable" = "Вебсайт Proton VPN може бути тимчасово недоступний через мережеві обмеження. Скористайтеся програмою для мобільних пристроїв, щоб створити новий обліковий запис Proton.";
+
+/* Title for the Two-factor authentication screen */
+"two_factor_authentication" = "Двоетапна перевірка";
+
+/* Placeholder for the Two Factor text field */
+"two_factor_code" = "Код двоетапної перевірки";
+
+/* Title for the button to switch to entering two-factor code */
+"use_two_factor_code" = "Використати код двоетапної перевірки";
+
+/* Placeholder for the Recovery code text field */
+"recovery_code" = "Код відновлення";
+
+/* Title for the button to switch to entering recovery code */
+"use_recovery_code" = "Використати код відновлення";
+
+/* Button to confirm two-factor or recovery code in login */
+"authenticate" = "Автентифікація";
+
+/* Error message shown when tryng to log in with an unsupported method */
+"login_unsupported_state" = "Неправильний метод входу. Зв'яжіться з підтримкою.";
+
+/* Error message shown when setting a VPN feature like VPN Accelerator is not possible at the moment */
+"vpn_feature_cannot_be_set_error" = "Не можна змінити налаштування %@. Повторіть спробу пізніше або під'єднайтеся до іншого сервера";
+
+/* Home tab in bottom menu */
+/* Home tab in bottom menu [Redesign_2023] */
+"_home_tab" = "Домівка";
+
+/* Countries tab in bottom menu [Redesign_2023] */
+"_countries_tab" = "Країни";
+
+/* Settings tab in bottom menu [Redesign_2023] */
+"_settings_tab" = "Параметри";
+
+/* The header shown at the top of the application in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_header" = "Ви не захищені";
+
+/* The accessibility label given for the header at the top of the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_label" = "Ви користуєтеся інтернетом без захисту із %@.";
+
+/* The hint that the screen reader will provide to voiceover users for the header in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_hint" = "VPN від'єднано. Під'єднайтеся до сервера, щоб безпечно користуватися інтернетом.";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents */
+"_connection_card_accessibility_fastest" = "Найшвидша доступна країна";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents when secure core is enabled */
+"_connection_card_accessibility_fastest_sc" = "Найшвидша доступна країна Secure Core";
+
+/* The hint that the screen reader will provide to voiceover users for the random connection item in recents */
+"_connection_card_accessibility_random" = "Випадковий сервер";
+
+/* The hint that the screen reader will provide to voiceover users for a random connection item in recents when secure core is enabled */
+"_connection_card_accessibility_random_sc" = "Випадкова країна Захищеного ядра";
+
+/* The hint that the screen reader will provide to voiceover users for showing the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_showAddress" = "Торкніться двічі, щоб показати свою IP-адресу";
+
+/* The hint that the screen reader will provide to voiceover users for hiding the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_hideAddress" = "Торкніться двічі, щоб сховати свою IP-адресу";
+
+/* The hint that the screen reader will provide to voiceover users for closing the Connection Details screen */
+"_connection_details_accessibility_close" = "Закрити екран з подробицями з'єднання";
+
+/* Connection card in home tab: Interactive title for paid users - when tapped, expands the bottom sheet allowing the default connection to be customised. */
+"_connection_card_default_connection" = "Типове з'єднання";
+
+/* Connection card in home tab: "Safely browsing from... <country name>" [Redesign_2023] */
+"_connection_card_safely_browsing_from" = "Безпечний перегляд з";
+
+/* Connection card in home tab: "Last connected to... <country name>" [Redesign_2023] */
+"_connection_card_last_connected_to" = "Востаннє під'єднано до";
+
+/* Connection card in home tab: Connection card in home tab: shown while the app determines what state the VPN is in. */
+"_connection_card_loading" = "Завантаження...";
+
+/* Connection card in home tab: "Connecting to <country name>" [Redesign_2023] */
+"_connection_card_connecting_to" = "З'єднання з...";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_connecting_to" = "З'єднання з %@.";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_last_connected_to" = "Востаннє ви були під'єднані до %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from" = "Ви безпечно користуєтеся інтернетом із %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. 1st %@ is a country name, second %@ is Server Number and last %@ is used protocol. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from_fullDetails" = "Ваше з'єднання захищене сервером %2$@ (%1$@) за протоколом %3$@.";
+
+/* Connection card in home tab. VoiceOver connection label for accessibility users. Shown while the app determines what state the VPN is in. */
+"_connection_card_accessibility_loading" = "Завантаження";
+
+/* Title of the bottom sheet on the home screen, which contains choices for selecting your default connection (fastest, most recent, or specific recent connection) */
+"home_default_connection_title" = "Виберіть типове з'єднання";
+
+/* Name of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_name" = "Найшвидша країна";
+
+/* Description of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_description" = "Найкращий сервер на основі вашого розташування";
+
+/* Name of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_name" = "Останнє";
+
+/* Description of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_description" = "Ваше нещодавно використане з'єднання";
+
+/* The section of upsell carousel in the Home tab. [Redesign_2023] */
+"_home_recents_upsell_section" = "Ознайомтеся з VPN Plus";
+
+/* The section of recent connections in the Home tab. [Redesign_2023] */
+"_home_recents_recent_section" = "Нещодавні";
+
+/* Tooltip text for the pin/unpin/remove actions in the recents list. [Redesign_2023] */
+"_home_recents_options_button_help" = "Дії";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_plus_server" = "Сервер доступний з VPN Plus";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_server_under_maintenance" = "Сервер обслуговується";
+
+/* Title of the "Random" recent connection item */
+"home_recents_random_server_title" = "Випадкова країна";
+
+/* For buttons / navigation links which open a help menu or tooltip. [Redesign_2023] */
+"_action_help" = "Допомога";
+
+/* For buttons which have an action that connects to a server. [Redesign_2023] */
+"_action_connect" = "З'єднатися";
+
+/* For buttons which have an action that removes an item. [Redesign_2023] */
+"_action_remove" = "Вилучити";
+
+/* For buttons which have an action that disconnects from a server. [Redesign_2023] */
+"_action_disconnect" = "Від'єднатися";
+
+/* For buttons which have an action that cancels connecting to a server. [Redesign_2023] */
+"_connection_card_action_cancel" = "Скасувати";
+
+/* Home screen: Connection card hint on hover (macOS) [Redesign_2023] */
+"_show_connection_details_button_hint" = "Подробиці з'єднання";
+
+/* Home screen: pin this connection in the recents view. [Redesign_2023] */
+"_action_home_pin" = "Прикріпити";
+
+/* Home screen: unpin this connection from the recents view. [Redesign_2023] */
+"_action_home_unpin" = "Відкріпити";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. Followed by images of flags representing some of the countries free users can connect to, and the count of additional countries beyond those. [Redesign_2023] */
+"home_fastest_connection_selection_description" = "Автоматично вибрано з";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. %@ represents the number of countries free users can be connected to, in addition the ones represented by the flags preceding this number. [Redesign_2023] */
+"home_fastest_connection_additional_country_count" = "+%@";
+
+/* Secure core: connected to a country via another country. %@ is the country through which we are transiting to get to the final destination. [Redesign_2023] */
+"_secure_core_via_country" = "через %@";
+
+/* Secure core: connected to a country via the fastest hop. */
+"_secure_core_via_fastest" = "через найшвидшу країну";
+
+/* Connection status title when user is not connected to a VPN [Redesign_2023] */
+"connection_status_unprotected" = "Ви не захищені";
+
+/* Connection status when zero peer killswitch is enabled */
+"connection_status_disconnectedByKillswitch" = "Від'єднано через Kill Switch";
+
+/* Connection status title when user is initiating connection to a VPN [Redesign_2023] */
+"connection_status_protecting" = "Захист ваших цифрових особистих даних";
+
+/* Connection status title when user is connected to a VPN [Redesign_2023] */
+"connection_status_protected" = "Захищено";
+
+/* Connection status title while VPN status is unknown */
+"connection_status_loading" = "Завантаження";
+
+/* Button title when user is on lower tier than the server requires [Redesign_2023] */
+"upsell_get_plus" = "Отримати Plus";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - advertisements blocked */
+"netshield_stats_hint_ads" = "Рекламні вебсайти використовують файли cookie та елементи стеження, щоб персоналізувати вас.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - trackers stopped */
+"netshield_stats_hint_trackers" = "Елементи стеження – це сторонні вебсайти, які збирають, зберігають і продають дані про вашу діяльність в інтернеті.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - data saved */
+"netshield_stats_hint_data" = "Орієнтовний розмір рекламних оголошень, елементів стеження та зловмисних програм, заблокованих NetShield.";
+
+"_netshield_stats_data_saved" = "Заощаджені\nдані";
+
+/* The count of trackers/ads blocked in thousands */
+"_netshield_stats_blocked_K" = "%@ K";
+
+/* The count of trackers/ads blocked in millions */
+"_netshield_stats_blocked_M" = "%@ M";
+
+/* The count of trackers/ads blocked in billions */
+"_netshield_stats_blocked_G" = "%@ G";
+
+/* The count of trackers/ads blocked in trillions */
+"_netshield_stats_blocked_T" = "%@ T";
+
+/* The count of trackers/ads blocked in quadrillions */
+"_netshield_stats_blocked_P" = "%@ P";
+
+/* The count of trackers/ads blocked in sextillions */
+"_netshield_stats_blocked_E" = "%@ E";
+
+/* Connection details screen: Title before connection details table (macOS and iOS) [Redesign_2023] */
+"_connection_details_title" = "Подробиці з'єднання";
+
+/* Connection details screen: Connected for (macOS and iOS) [Redesign_2023] */
+"_connection_details_connected_for" = "Тривалість з'єднання";
+
+/* Connection details screen: Country (macOS and iOS) [Redesign_2023] */
+"_connection_details_country" = "Країна";
+
+/* Connection details screen: City (macOS and iOS) [Redesign_2023] */
+"_connection_details_city" = "Місто";
+
+/* Connection details screen: Server (macOS and iOS) [Redesign_2023] */
+"_connection_details_server" = "Сервер";
+
+/* Connection details screen: Server load (macOS and iOS) [Redesign_2023] */
+"_connection_details_server_load" = "Навантаження сервера";
+
+/* Connection details screen: Protocol (macOS and iOS) [Redesign_2023] */
+"_connection_details_protocol" = "Протокол";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_my" = "Моя IP-адреса";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_vpn" = "IP-адреса VPN";
+
+/* Connection details screen: IP view - text shown instead of IP when app can't determine the IP address (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_unavailable" = "Недоступно";
+
+/* Connection details screen: Tor feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_tor" = "Tor";
+
+/* Connection details screen: Tor feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_tor" = "Ви можете під'єднуватися до сайтів .onion за допомогою свого звичайного браузера.";
+
+/* Connection details screen: P2P feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_p2p" = "P2P";
+
+/* Connection details screen: P2P feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_p2p" = "На цьому сервері увімкнено піринговий обмін файлами.";
+
+/* Connection details screen: Smart Routing title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_smart_routing" = "Smart Routing";
+
+/* Connection details screen: Smart routing description (macOS and iOS). %@1 is the hosting country of the server, and %@2 is where the traffic will appear to be originating from. */
+"_connection_details_feature_description_smart_routing" = "Сервери фізично розташовані в %1$@, але вам буде здаватися, що ви користуєтеся інтернетом з %2$@.";
+
+/* Connection details screen: Secure core title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_secure_core" = "Secure Core";
+
+/* Connection details screen: Secure core description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_secure_core" = "Ваші дії шифруються за допомогою двох VPN-серверів з високим рівнем безпеки.";
+
+/* Connection details screen: Streaming feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_streaming" = "Потокова трансляція";
+
+/* Connection details screen: Streaming feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_streaming" = "Цей сервер оптимізовано для відтворення телебачення та фільмів.";
+
+/* Connection details screen: Title of the section that lists VPN connection features (like P2P, Tor, etc.) (macOS and iOS) [Redesign_2023] */
+"_connection_details_features_title" = "Функції";
+
+/* Connection details screen: Info button text, that show more info about given VPN feature (macOS and iOS) [Redesign_2023] */
+"_connection_details_info_button" = "Інформація";
+
+/* Title of the deprecated protocol alert. Shown when the user attempts to connect to a profile with OpenVPN */
+"_alert_protocol_deprecated_title" = "Протокол недоступний";
+
+/* Body of the deprecated protocol alert on MacOS. Shown when the user attempts to connect to a profile with OpenVPN. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). The 'Learn More' text is a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple */
+"_alert_protocol_deprecated_body_macos" = "Цей профіль використовує застарілий протокол, який більше не підтримується. Натисніть \"Оновити\", щоб перемикнутися на використання типового протоколу Smart. Докладніше";
+
+/* The text inside the deprecated protocol alert that should be displayed as a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple (MacOS only) */
+"_alert_protocol_deprecated_link_text" = "Докладніше";
+
+/* Body of the deprecated protocol alert on iOS. Shown when the user attempts to connect to a profile with OpenVPN or IKEv2. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). */
+"_alert_protocol_deprecated_body_ios" = "Цей профіль використовує застарілий протокол, який більше не підтримується. Натисніть \"Оновити\", щоб перемикнутися на використання типового протоколу Smart.";
+
+/* Text for the 'Enable Smart protocol' action of the deprecated protocol alert. The alert is shown when the user attempts to quick connect, or connect to a profile that uses a deprecated protocol. This action enables Smart protocol, but does not continue the connection. */
+"_alert_protocol_deprecated_enable_smart" = "Оновити";
+
+/* Text for the 'Learn more' action of the deprecated protocol alert on iOS. When tapped, opens https://protonvpn.com/blog/remove-vpn-protocols-apple in the device browser */
+"_alert_protocol_deprecated_learn_more" = "Докладніше";
+
+/* Text for the 'Close' action of the deprecated protocol alert. */
+"_alert_protocol_deprecated_close" = "Закрити";
+
+/* Title at the top of the Settings tab [Redesign_2023] */
+"_settings_title" = "Параметри";
+
+/* Title of the 'Account' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_account" = "Обліковий запис";
+
+/* Title of the 'Features' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_features" = "Функції";
+
+/* Title of the 'Connection' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_connection" = "З'єднання";
+
+/* Title of the 'General' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_general" = "Загальні";
+
+/* Title of the 'Support' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_support" = "Підтримка";
+
+/* Title of the 'Improve Proton' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_improve_proton" = "Покращити Proton";
+
+/* Title of the NetShield cell in the Settings tab [Redesign_2023] */
+"_settings_title_netshield" = "NetShield";
+
+/* Title of the KillSwitch cell in the Settings tab [Redesign_2023] */
+"_settings_title_kill_switch" = "Kill Switch";
+
+/* Title of the Protocol cell in the Settings tab [Redesign_2023] */
+"_settings_title_protocol" = "Протокол";
+
+/* Title of the VPN Accelerator cell in the Settings tab [Redesign_2023] */
+"_settings_title_vpn_accelerator" = "VPN Accelerator";
+
+/* Title of the Advanced Settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_advanced" = "Додаткові налаштування";
+
+/* Title of the Theme cell in the Settings tab [Redesign_2023] */
+"_settings_title_theme" = "Тема";
+
+/* Title of the Beta Access cell in the Settings tab [Redesign_2023] */
+"_settings_title_beta_access" = "Бета доступ";
+
+/* Title of the Widget cell in the Settings tab [Redesign_2023] */
+"_settings_title_widget" = "Віджет";
+
+/* Title of the Support Center cell in the Settings tab [Redesign_2023] */
+"_settings_title_support_center" = "Центр підтримки";
+
+/* Title of the Report an Issue cell in the Settings tab [Redesign_2023] */
+"_settings_title_report_issue" = "Повідомити про проблему";
+
+/* Title of the Debug Logs cell in the Settings tab [Redesign_2023] */
+"_settings_title_debug_logs" = "Журнали налагодження";
+
+/* Title of the Help us fight censorship cell in the Settings tab [Redesign_2023] */
+"_settings_title_censorship" = "Допоможіть нам протистояти цензурі";
+
+/* Title of the Rate Proton VPN cell in the Settings tab [Redesign_2023] */
+"_settings_title_rate" = "Оцінити Proton VPN";
+
+/* Title of the Restore default settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_restore_default_settings" = "Відновити типові налаштування";
+
+/* Title of the Sign Out cell in the Settings tab [Redesign_2023] */
+"_settings_title_sign_out" = "Вийти";
+
+/* Text describing the app version in the footer of the Settings tab. %@ will be replaced by a version number in the form of 5.0.0 (1234567890) [Redesign_2023] */
+"_settings_app_version" = "Версія програми: %@";
+
+/* Title of the "Sign in to another device" cell in the Settings tab */
+"_settings_title_qr_code_sign_in" = "Вхід на іншому пристрої";
+
+/* Represents the ON state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_on" = "Увімк";
+
+/* Represents the OFF state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_off" = "Вимк";
+
+/* Represents the ON state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_on" = "Увімк";
+
+/* Represents the OFF state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_off" = "Вимк";
+
+/* Represents a value of Auto for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_auto" = "Авто";
+
+/* Represents a value of dark mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_dark" = "Темна";
+
+/* Represents a value of light mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_light" = "Світла";
+
+/* Represents a value of Auto for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view. An asterisk is appended to this string to point to a disclaimer below, clarifying that the app theme will be based on the system theme [Redesign_2023] */
+"_settings_theme_label_auto" = "Авто*";
+
+/* Represents a value of dark mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_dark" = "Темна";
+
+/* Represents a value of light mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_light" = "Світла";
+
+/* UDP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_udp" = "Швидкість (UDP)";
+
+/* TCP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_tcp" = "Надійність (TCP)";
+
+/* Description of the smart protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_smart" = "Автоматичний вибір найкращого протоколу для вашого з'єднання.";
+
+/* Description of the WireGuard (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_udp" = "Швидкий, безпечний та ефективний. WireGuard є більш енергоефективним, ніж інші протоколи.";
+
+/* Description of the WireGuard (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tcp" = "Швидкий, безпечний та ефективний. WireGuard важко виявити й блокувати.";
+
+/* Description of the Stealth (WireGuard TLS) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tls" = "Обходить блокування VPN, приховуючи ваше VPN-з'єднання від цензури. Цей протокол стійкий до DPI (глибока перевірка пакетів), але може бути не таким швидким, як інші протоколи. Stealth – ексклюзивний протокол, доступний лише з Proton VPN.";
+
+/* Description of the OpenVPN (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_udp" = "Налагоджений, перевірений і безпечний. OpenVPN менш енергоефективний, ніж деякі інші протоколи.";
+
+/* Description of the OpenVPN (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_tcp" = "Налагоджений, перевірений і безпечний. OpenVPN надійний в поганих умовах мережі, але може бути не таким швидким, як інші протоколи.";
+
+/* Description of the IKEv2 protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_ikev2" = "Швидкий, безпечний і стабільний, але його простіше виявляти й блокувати.";
+
+/* Text displayed next to the title of the cell of the recommended protocol in Protocol Settings. Displayed in uppercase, with a border around it. [Redesign_2023] */
+"_settings_protocol_tag_recommended" = "РЕКОМЕНДОВАНО";
+
+/* Text displayed next to the titles of cells of any new protocols in Protocol Settings. Displayed in uppercase, with a border around it.  [Redesign_2023] */
+"_settings_protocol_tag_new" = "НОВИЙ";
+
+/* Footer at the bottom of the Protocol Settings screen. Formatted with markdown, to embed a hyperlink to https://protonvpn.com/blog/whats-the-best-vpn-protocol/ [Redesign_2023] */
+"_settings_protocol_footer" = "Протокол VPN визначає спосіб обміну даними між VPN-сервером і вашим пристроєм. **[Докладніше](https://protonvpn.com/blog/whats-the-best-vpn-protocol/)**";
+
+/* Title of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_title" = "VPN-з'єднання активне";
+
+/* Body of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_body" = "Зміна протоколів завершить ваш поточний сеанс VPN.";
+
+/* Cancel button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_cancel" = "Скасувати";
+
+/* Confirmation button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_continue" = "Продовжити";
+
+/* Error title warning the user that one of the device's interfaces has a badly-configured local network. This can result in traffic leaks if the user is not careful. */
+"_bad_interface_ip_range_alert_title" = "Поганий мережевий інтерфейс";
+
+/* Error message indicating that one of the device's interfaces to the local network is poorly configured, which can result in traffic leaks if Kill Switch is not enabled. %@1 is the name of the bad network interface, %@2 is the IP and network prefix assigned to that interface in CIDR notation (an example would be 10.0.1.3/24). */
+"_prompt_kill_switch_due_to_bad_interface_ip_range" = "Ваша локальна мережа може бути небезпечною (інтерфейс \"%@\" має IP і префікс \"%@\"). Ваші дані можуть надсилатися незашифрованими через локальну мережу. Ввімкнення Kill Switch заблокує цей трафік. З'єднання з локальними периферійними пристроями буде перервано.";
+
+/* Section header with count */
+"cities_section_title" = "Міста (%@)";
+
+/* Section header with count */
+"states_section_title" = "Штати (%@)";
+
+/* Title of the search screen */
+"search_title" = "Пошук";
+
+/* Title of the Search screen infographic */
+"search_subtitle" = "Шукайте будь-яке розташування";
+
+/* Section header in search */
+"search_countries" = "Країни";
+
+/* Sample countries the user can search for */
+"search_countries_sample" = "Швейцарія, США, Італія...";
+
+/* Section header in search */
+"search_cities" = "Міста";
+
+/* Section header in search */
+"search_states" = "Штати";
+
+/* Sample cities the user can search for */
+"search_cities_sample" = "Нью-Йорк, Лондон, Токіо...";
+
+/* Section header in Search */
+"search_servers" = "Сервери";
+
+/* Sample servers the user can search for */
+"search_servers_sample" = "JP#50, CA#3, IT#14...";
+
+/* Section header in search */
+"search_us_regions" = "Регіони США";
+
+/* Sample US regions the user can search for */
+"search_us_regions_sample" = "Каліфорнія, Флорида, Колорадо...";
+
+/* Title shown when nothing is found in search */
+"search_no_results_title" = "Результатів не знайдено";
+
+/* Subtitle shown when nothing is found in search */
+"search_no_results_subtitle" = "Спробуйте інше ключове слово";
+
+/* Header for the recent searches section in search */
+"search_recent_header" = "Недавно переглянуті";
+
+/* Button to clear recent searches history */
+"search_recent_clear" = "Очистити";
+
+/* Title for the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_title" = "Вашу історію пошуку буде втрачено. Продовжити?";
+
+/* Cancel button title in the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_cancel" = "Скасувати";
+
+/* Confirmation button title in alert asking for confirmation before deleting recent searches */
+"search_recent_clear_continue" = "Продовжити";
+
+/* Placeholder text showing in the search bar on the search screen */
+"search_bar_placeholder" = "Країна, місто або сервер";
+
+/* Subtitle for the upsell banner shown to free users in search */
+"search_upsell_subtitle" = "Більше розташувань = більше розблокованого вмісту + додаткова безпека + вища швидкість";
+
+/* Section header in search */
+"search_secure_core_countries" = "Країни Secure Core";
+
+/* Section header in search */
+"search_results_countries" = "Країни";
+
+/* Section header in search */
+"search_results_cities" = "Міста";
+
+/* Section header in search */
+"_free_servers" = "Сервери Free";
+
+/* Section header in search */
+"_plus_servers" = "Сервери Plus";
+
+/* Section header in search (RTL/LTR) */
+"search_results_countries_count" = "Країни (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_cities_count" = "Міста (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_secure_core_countries_count" = "Країни Secure Core (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_free_servers_count" = "Сервери Free (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_plus_servers_count" = "Сервери Plus (%d)";
+
+/* Upgrade plan button title */
+"modals_get_plus" = "Покращити";
+
+/* Dismiss upsell screen button title */
+"modals_upsell_stay_free" = "Не зараз";
+
+/* Subtitle of All Countries, NetShield and Secure Core upsell screens */
+"modals_upsell_features_subtitle" = "Доступно в тарифному плані Plus";
+
+/* Title of the Moderate NAT upsell screen */
+"modals_upsell_moderate_nat_title" = "Перейдіть на новий ігровий рівень";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle" = "Отримайте доступ до NAT Type 2 з VPN Plus";
+
+/* Bold part of the subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle_bold" = "NAT Type 2";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_gaming" = "Вдоскональте режим гри онлайн та якість відеовикликів";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_direct_connections" = "NAT Type 2 (помірний) оптимізує швидкість і стабільність, дозволяючи прямі з'єднання між пристроями";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_streaming" = "Дивіться трансляції улюблених фільмів";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_highSpeed" = "Користуйтеся інтернетом із найвищою швидкістю (10 Гбіт/с)";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_netshield" = "Блокуйте рекламу та зловмисні програми за допомогою NetShield";
+
+/* Title of the NetShield upsell screen */
+"modals_upsell_net_shield_title" = "Насолоджуйтесь інтернетом без реклами завдяки NetShield";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_ads" = "Блокування реклами та стеження";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_malware" = "Захистіть свій пристрій від зловмисних програм";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_highSpeed" = "Користуйтеся інтернетом із найвищою швидкістю";
+
+/* Title of the Secure Core upsell screen */
+"modals_upsell_secure_core_title" = "Подвійне шифрування за допомогою Secure Core";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_route" = "Спрямовуйте передачу даних через найзахищеніші сервери у Швейцарії, Швеції та Ісландії";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_layer" = "Додайте ще один рівень шифрування до свого VPN-з'єднання";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_attacks" = "Захистіться від мережевих атак";
+
+/* Title of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_title" = "Користуйтеся інтернетом з більшою швидкістю";
+
+/* Subtitle of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_subtitle" = "Розблокуйте швидші, менш навантажені сервери зі швидкістю до 10 Гбіт/с.";
+
+/* Subtitle of the Customization scren */
+"modals_new_upsell_customization_subtitle" = "Отримайте доступ до пристроїв у своїй локальній мережі (LAN) з VPN Plus.";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_new_upsell_moderate_nat_subtitle" = "Покращте швидкодію онлайн ігор та відеовикликів з допомогою NAT type 2.";
+
+/* Title of Netshield upsell screen */
+"modals_new_upsell_netshield_title" = "Насолоджуйтеся відсутністю реклами";
+
+/* Subtitle of Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle" = "Блокуйте рекламу, стеження і зловмисні програми з NetShield.";
+
+/* The bold portion of the subtitle of the Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle_bold" = "NetShield";
+
+/* Title of Secure Core upsell screen */
+"modals_new_upsell_secure_core_title" = "Подвійний захист";
+
+/* Subtitle of Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle" = "Додайте ще один рівень шифрування вашого VPN-з'єднання з Secure Core.";
+
+/* The bold portion of the subtitle of the Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle_bold" = "Secure Core";
+
+/* Title of All Countries upsell screen */
+"modals_new_upsell_all_countries_title" = "Доступ до всіх країн";
+
+/* The bold portion of the subtitle of All Countries upsell screen */
+"modals_new_upsell_all_countries_subtitle_bold" = "VPN Plus";
+
+/* Title of Country upsell screen */
+"modals_new_upsell_country_title" = "Хочете під'єднатися до певної країни?";
+
+/* Subtitle of Country upsell screen */
+"modals_new_upsell_country_subtitle" = "Розблокуйте вибір країни, передплативши VPN Plus.";
+
+/* Subtitle of Profiles upsell screen */
+"modals_new_upsell_profiles_subtitle" = "Розблокуйте профілі, передплативши VPN Plus.";
+
+/* Title of the Secure Core discouragement screen */
+"modals_discourage_secure_core_title" = "Примітка про швидкість...";
+
+/* Subtitle of the Secure Core discouragement screen */
+"modals_discourage_secure_core_subtitle" = "Secure Core пропонує найвищий рівень безпеки та приватності, але це може знизити швидкість роботи інтернету. Якщо вам потрібна додаткова швидкодія, ви можете вимкнути Secure Core.";
+
+/* Turn off Secure Core discouragement screen */
+"modals_discourage_secure_core_dont_show" = "Не показувати знову";
+
+/* Positive user action on Secure Core discouragement screen */
+"modals_discourage_secure_core_activate" = "Активувати Secure Core";
+
+/* Title of the New Brand screen */
+"new_plans_brand_title" = "Оновлений Proton, єдиний захист";
+
+/* Subtitle of the New Brand screen */
+"new_plans_brand_subtitle" = "Представляємо оновлений вигляд Proton.\nБагато служб – одна місія. Ласкаво просимо до інтернету, де приватність – це стандарт.";
+
+/* Title of "done" button in New Brand screen */
+"new_plans_brand_got_it" = "Зрозуміло";
+
+/* Common button title */
+"modals_common_cancel" = "Скасувати";
+
+/* Common button title */
+"modals_common_learn_more" = "Докладніше";
+
+/* Common button title */
+"modals_common_next" = "Далі";
+
+/* Common button title */
+"modals_common_get_started" = "Розпочати";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Від'єднайте інший пристрій, щоб під'єднатися до цього, або передплатіть %@";
+
+/* Description of user account update screen */
+"maximum_device_limit" = "Від'єднайте інший пристрій, щоб під'єднатися до цього.";
+
+/* Title of streaming upsell modal */
+"upsell_streaming_title" = "Трансляція 4K";
+
+/* Subtitle of streaming upsell modal */
+"upsell_streaming_subtitle" = "Дивіться улюблені фільми й телешоу з усього світу.";
+
+/* Title of p2p support upsell modal */
+"upsell_p2pSupport_title" = "Завантаження peer-to-peer (P2P) та обмін файлами";
+
+/* Subtitle of p2p support upsell modal */
+"upsell_p2pSupport_subtitle" = "Вдоскональте швидкість завантаження, водночас приховуючи свою IP-адресу.";
+
+/* Title of port forwarding upsell modal */
+"upsell_pfSupport_title" = "Покращення швидкості P2P";
+
+/* Subtitle of port forwarding support upsell modal */
+"upsell_pfSupport_subtitle" = "Підвищте продуктивність обміну файлами peer-to-peer (P2P) з VPN Plus.";
+
+/* Title of devices upsell modal */
+"upsell_devices_title" = "Захист 10 пристроїв одночасно";
+
+/* Subtitle of devices upsell modal */
+"upsell_devices_subtitle" = "Proton VPN можна використовувати на 8 різних платформах.";
+
+/* Title of torOverVPN upsell modal */
+"upsell_torOverVPN_title" = "Доступ до мережі Tor одним дотиком";
+
+/* Subtitle of torOverVPN upsell modal */
+"upsell_torOverVPN_subtitle" = "Під'єднуйтеся до прихованих сервісів та сайтів onion у звичайному браузері.";
+
+/* Title of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_title" = "Користуйтеся інтернетом із ще вищою швидкістю (10 Гбіт/с)";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_faster_servers" = "Користуйтеся швидшими, менш навантаженими серверами";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds" = "Збільште швидкість з'єднання до 400%% завдяки VPN Accelerator.";
+
+/* Bold part of the feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds_bold" = "VPN Accelerator.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_distant_servers" = "Вдосконалена швидкість і стабільність під час з'єднання з віддаленими серверами.";
+
+/* Title of Customization upsell modal */
+"upsell_customization_title" = "Отримайте доступ до розширених налаштувань VPN";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_access_LAN" = "Отримуйте доступ до пристроїв у своїй локальній мережі (LAN)";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_access_LAN_bold" = "локальна мережа (LAN)";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_profiles" = "Зберігайте профілі для з'єднань, якими ви часто користуєтесь";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_profiles_bold" = "профілі";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_quick_connect" = "Використовуйте свій профіль для швидкого з'єднання";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_quick_connect_bold" = "Швидке з'єднання";
+
+/* Title of Profiles upsell modal */
+"upsell_profiles_title" = "Отримуйте швидкий доступ до з'єднань, якими ви часто користуєтесь";
+
+/* Subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle" = "Розблокуйте профілі з тарифним планом VPN Plus";
+
+/* First bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_1" = "профілі";
+
+/* Second bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_2" = "VPN Plus";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_location" = "Збережіть бажаний сервер, місто або країну.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_protocols" = "Налаштуйте бажані протоколи та преміумфункції VPN.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_auto_connect" = "Налаштуйте автоматичне з'єднання для ще швидшого доступу.";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_any_location" = "Обирайте будь-яке розташування";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_even_higher_speed" = "Ще вища швидкість VPN";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_geoblocked_content" = "Отримуйте доступ до географічно заблокованих матеріалів";
+
+/* Feature of Country upsell modal */
+"upsell_countries_higher_speeds" = "Ще вища швидкість VPN";
+
+/* Feature of Country upsell modal */
+"upsell_countries_money_back" = "Гарантія повернення коштів протягом 30 днів";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_title" = "Хочете вибрати певну країну?";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_subtitle" = "Розблокуйте вибір країни, передплативши VPN Plus";
+
+/* Bold part of the feature of Country upsell modal */
+"upsell_country_feature_subtitle_bold" = "вибір країни";
+
+/* Title of the "What's new" screen */
+"modals_whats_new" = "Що нового";
+
+/* Button Title of the "What's new" screen */
+"modals_whats_new_button_title" = "Ознайомитись";
+
+/* Title of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_title" = "Новий вигляд, той самий захист";
+
+/* Subtitle of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_subtitle" = "Ми оновили дизайн і змінили положення елементів для простішого користування програмою.";
+
+/* Title of recents related content of the "What's new" screen */
+"modals_whats_new_recents_title" = "Представляємо Останні з'єднання";
+
+/* Subtitle of recents related content of the "What's new" screen */
+"modals_whats_new_recents_subtitle" = "Відтепер ще простіше повторно з'єднатися з вашими улюбленими серверами. Переглядайте свої останні з'єднання на головному екрані, або прикріпіть їх для швидкого доступу.";
+
+/* Title of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_title" = "Мережеві шлюзи переміщено";
+
+/* Subtitle of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_subtitle" = "Тепер ви можете отримати доступ до виділених серверів вашої організації з головної панелі.";
+
+/* Displayed when the user clicks "Connect to Random Server" after they've just clicked it. */
+"upsell_specific_location_subtitle" = "Змінюйте сервери без обмежень з VPN Plus";
+
+/* Displayed when the user clicks "Change server" after they've just changed it. */
+"upsell_specific_location_subtitle2" = "З Proton Free ви можете змінювати сервери кілька разів на годину. Передплатіть VPN Plus, щоб змінювати сервери без обмежень.";
+
+/* Displayed when the user clicks "Connect to Random Server" too many times in a given time interval. */
+"upsell_specific_location_title" = "Ви досягли максимальної кількості змін серверів Free.";
+
+/* The button text that will appear when the user has waited for the countdown and can proceed without upgrading. */
+"upsell_specific_location_change_server_button_title" = "Змінити сервер";
+
+/* The name of one of the features in the Welcome screen that the user sees after upgrading */
+"welcome_upgrade_advanced_features" = "Розширені функції безпеки";
+
+/* The title of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_title_plus" = "Вітаємо у VPN Plus";
+
+/* The title of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_title_unlimited" = "Вітаємо у Proton Unlimited";
+
+/* The title of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_title_fallback" = "Вітаємо!";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_subtitle_plus" = "Оцініть додаткові функції приватності, вдосконалену продуктивність і налаштування VPN нового рівня.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited" = "Ви розблокували всі преміальні функції Proton VPN, Mail, Календаря, Диска та Pass, а також сховище обсягом 500 ГБ.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited with markdown */
+"welcome_upgrade_subtitle_Unlimited_markdown" = "Ви розблокували всі преміальні функції Proton VPN, Mail, Календаря, Диска та Pass, а також сховище обсягом **500 ГБ**.";
+
+/* The bold portion of the subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited_bold" = "500 ГБ";
+
+/* The subtitle of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_subtitle_fallback" = "Ви оновили свій тарифний план. Оцініть переваги розширених функцій безпеки й продуктивності нового рівня.";
+
+/* Welcome to Proton screen shown during onboarding. Title label. */
+"welcome_to_proton_title" = "Вітаємо у Proton VPN";
+
+/* Welcome to Proton screen shown during onboarding. Subtitle label. */
+"welcome_to_proton_subtitle" = "Приватний перегляд, доступ до заблокованого вмісту і задоволення від цифрової свободи.";
+
+/* Welcome to Proton screen shown during onboarding. Banner title label. */
+"welcome_to_proton_banner_title" = "Сертифікована VPN без журналювання";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle" = "Ваша діяльність у мережі VPN захищається швейцарським законодавством щодо приватності. Ми ніколи не стежитимемо за вашими діями й не передаватимемо дані про вас третім сторонам.";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle_redesign" = "Ми ніколи не будемо записувати вашу активність в інтернеті й не поширюватимемо вашу інформацію третім сторонам.";
+
+/* Onboarding Get Started screen. Statistics Toggle title. */
+"onboarding_get_started_statistics_toggle_title" = "Ділитися анонімною статистикою використання";
+
+/* Onboarding Get Started screen. Statistics Toggle subtitle. */
+"onboarding_get_started_statistics_toggle_subtitle" = "Дані про використання допомагають нам обходити блокування VPN і вдосконалювати швидкодію програми.";
+
+/* Onboarding Get Started screen. Crashes Toggle title. */
+"onboarding_get_started_crashes_toggle_title" = "Ділитися анонімними звітами про збої";
+
+/* Onboarding Get Started screen. Crashes Toggle subtitle. */
+"onboarding_get_started_crashes_toggle_subtitle" = "Звіти про збої допомагають нам виправляти помилки, виявляти мережеві екрани та уникати блокування VPN.";
+
+/* Title of paid plans list. */
+"upsell_plans_list_title" = "Вдоскональте свою приватність";
+
+/* Subtitle of paid plans list. */
+"upsell_plans_list_subtitle" = "Отримайте розширені функції приватності та вищу швидкість з VPN Plus.";
+
+/* Header of paid plans list where there are more than 1 plan option to pick from. */
+"upsell_plans_list_section_header" = "Оберіть тарифний план";
+
+/* Main Button of paid plans list allowing user to start payments process. */
+"upsell_plans_list_validate_button" = "Отримати VPN Plus";
+
+"onboarding_usage_stats_title" = "Анонімна статистика використання";
+
+"onboarding_usage_stats_description" = "Дані про використання допомагають нам обходити блокування VPN і вдосконалювати швидкодію програми.";
+
+"onboarding_crash_reports_title" = "Анонімні звіти про збої";
+
+"onboarding_crash_reports_description" = "Звіти про збої допомагають нам виправляти помилки, виявляти мережеві екрани та уникати блокування VPN.";
+
+"onboarding_footer" = "Ця статистика не містить вашої IP-адреси та не може бути використана для вашої ідентифікації. Ми ніколи не передаємо ці дані третім сторонам.";
+
+"onboarding_footer_learn_more" = "Докладніше";
+
+/* Modal that lists countries in which servers are available to free users: Title */
+"free_connections_modal_title" = "Безплатні з'єднання";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_description" = "Proton Free автоматично під'єднається до найшвидшого доступного сервера. Зазвичай – найближчий до вашого розташування.";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_servers_description" = "Proton Free автоматично під'єднує вас до найшвидшого доступного безплатного сервера з %@ країн. Зазвичай це буде найближчий до вас сервер.";
+
+/* Modal that lists countries in which servers are available to free users: banner with CTA */
+"free_connections_modal_banner" = "Користуйтеся світовим покриттям з VPN Plus";
+
+/* Text on upsell banner in country list */
+"_free_banner_text" = "Користуйтеся світовим покриттям з VPN Plus";
+
+/* Title of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_title" = "Не та країна яку хотіли?";
+
+/* Subtitle of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_subtitle" = "Покращте, щоб обирати будь-який сервер";
+
+/* Text of banner shown on macOS apps to upsell users who want to select a country */
+"_wrong_country_banner_text" = "Хочете під'єднатися до іншої країни? Передплатіть тарифний план, щоб вибирати будь-який сервер";
+
+/* ReportBugwindow title */
+"_br_window_title" = "Повідомити про проблему";
+
+/* ReportBug 1st step title */
+"_br_1_title" = "Що сталося?";
+
+/* ReportBug 2nd step (Quick fixes) title */
+"_br_2_title" = "Швидкі виправлення";
+
+/* ReportBug 2nd step (Quick fixes) subtitle */
+"_br_2_subtitle" = "Ці поради можуть допомогти швидше розвʼязати вашу проблему.";
+
+/* ReportBug 2nd step (Quick fixes) text under the list of suggestions */
+"_br_2_footer" = "Не працює?";
+
+/* ReportBug 2nd step (Quick fixes) button to go to the next step */
+"_br_2_button_next" = "Зв'язок з нами";
+
+/* ReportBug 2nd step (Quick fixes) cancel button */
+"_br_2_button_cancel" = "Скасувати";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_send" = "Надіслати звіт";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_sending" = "Надсилання";
+
+/* ReportBug 3rd step (form) email field name */
+"_br_3_email" = "Е-пошта";
+
+/* ReportBug 3rd step (form) username field name */
+"_br_3_username" = "Ім'я користувача";
+
+/* ReportBug 3rd step (form) field to ask for includeing logs */
+"_br_3_logs_field" = "Надіслати журнали помилок";
+
+/* ReportBug 3rd step (form) logs description */
+"_br_3_logs_description" = "Журнал — це тип файлу, який показує виконані дії, після яких сталася помилка. Ми використовуємо його лише щоб допомогти нашим інженерам виправити помилки.";
+
+/* ReportBug 3rd step (form): message shown if user disabled logs */
+"_br_3_logs_disabled" = "Журнали помилок допомагають нам виявити причину вашої проблеми. Якщо ви не додасте їх, ми не зможемо якісно дослідити проблему.";
+
+/* ReportBug success window: title text */
+"_br_success_title" = "Дякуємо за відгук";
+
+/* ReportBug success window: subtitle text */
+"_br_success_subtitle" = "Ми зв'яжемося з вами, як тільки зможемо.";
+
+/* ReportBug success window: button */
+"_br_success_button" = "Зрозуміло";
+
+/* ReportBug success window: title text */
+"_br_failure_title" = "Ваш звіт не надіслано";
+
+/* ReportBug success window: retry button */
+"_br_failure_button_retry" = "Повторити спробу";
+
+/* ReportBug success window: troubleshoot button */
+"_br_failure_button_troubleshoot" = "Усунення проблем";
+
+/* Title of the view nudging users to update before filling Bug Report */
+"_update_view_title" = "Оновити Proton VPN";
+
+/* Description text of the view nudging users to update before filling Bug Report */
+"_update_view_description" = "Швидше за все у вас виникли проблеми з застарілою версією Proton VPN.";
+
+/* Action button of the view nudging users to update before filling Bug Report */
+"_update_view_button" = "Оновити";
+
+/* Change mailbox password cell title */
+"_change_mailbox_password" = "Змінити пароль поштової скриньки";
+
+/* Change password cell title */
+"_change_password" = "Змінити пароль";
+
+/* Change password alert message */
+"_password_changed_successfully" = "Пароль успішно змінено";
+
+/* Title of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. */
+"_ike_deprecation_alert_title" = "Увімкнути IKEv2?";
+
+/* Body of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message" = "Цей протокол буде невдовзі вилучено. Рекомендуємо перейти на протокол Smart. Докладніше";
+
+/* Message added to the IKEv2 deprecation alert when Advanced kill switch is enabled: continuing with IKEv2 changes the setting to Standard */
+"_ike_deprecation_alert_kill_switch_downgrade_message" = "Налаштування Kill Switch буде змінено на стандартне.";
+
+/* Message added to the IKEv2 deprecation alert when split tunneling is switched on */
+"_disable_plutonium_message" = "Увімкнення цієї функції деактивує роздільне тунелювання.";
+
+/* Link text for the hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message_link_text" = "Докладніше";
+
+/* Button title for 'Continue with IKEv2' */
+"_ike_deprecation_alert_continue_button_title" = "Продовжити з IKEv2";
+
+/* Button title for 'Enable Smart protocol' */
+"_ike_deprecation_alert_enable_smart_button_title" = "Увімкнути протокол Smart";
+
+/* User is trying to connect to a server that is currently unavailable. (title) */
+"_location_not_available_title" = "Сервер недоступний";
+
+/* User is trying to connect to a server that is currently unavailable. (text) */
+"_location_not_available_text" = "Цей сервер вилучено. Під'єднайтеся до іншого сервера.";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. (title) */
+"_location_not_available_for_profile_title" = "Помилка з'єднання";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. %@ is the profile name (text) */
+"_location_not_available_for_profile_text" = "Сервер, який ви вибрали для \"%@\", наразі недоступний. Під'єднайтеся до іншого сервера або повторіть спробу пізніше.";
+
+/* User's OS version is no longer actively supported by Proton VPN (alert title) */
+"_operating_system_out_of_date_alert_title" = "Оновіть своє програмне забезпечення";
+
+/* Users' OS version is no longer actively supported by Proton VPN (alert text). %@1 is the name of the platform, like iOS or macOS. %@2 is the minimum version string that supports the next update. */
+"_operating_system_out_of_date_alert_description" = "Доступна нова версія Proton VPN. Щоб встановити її, вам спершу необхідно оновити свій пристрій до %1$@ %2$@ або новішої версії.";
+
+/* Home upsell carousel card title */
+"upsell_carousel_worldwide_title" = "Світове покриття";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_worldwide_subtitle" = "Більш як 1700 розташувань серверів у понад 63 країнах";
+
+/* Home upsell carousel card title */
+"upsell_carousel_faster_browsing_title" = "Швидший інтернет";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_faster_browsing_subtitle" = "Користуйтеся інтернетом з більшою швидкістю (10 Гбіт/с)";
+
+/* Home upsell carousel card title */
+"upsell_carousel_streaming_title" = "Потокова трансляція";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_streaming_subtitle" = "Дивіться улюблені фільми й телешоу";
+
+/* Home upsell carousel card title */
+"upsell_carousel_netshield_title" = "NetShield";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_netshield_subtitle" = "Блокуйте зловмисні програми, рекламу і стеження";
+
+/* Home upsell carousel card title */
+"upsell_carousel_secure_core_title" = "Secure Core";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_secure_core_subtitle" = "Додайте ще один рівень шифрування до свого VPN-з'єднання";
+
+/* Home upsell carousel card title */
+"upsell_carousel_p2p_title" = "Підтримка P2P";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_p2p_subtitle" = "Завантажуйте файли через BitTorrent й інші протоколи обміну файлами";
+
+/* Home upsell carousel card title */
+"upsell_carousel_devices_title" = "Захистіть 10 пристроїв";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_devices_subtitle" = "Безпека і приватність на всіх ваших пристроях";
+
+/* Home upsell carousel card title */
+"upsell_carousel_tor_title" = "Tor через VPN";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_tor_subtitle" = "Користуйтеся мережею Tor через VPN-з'єднання для додаткової приватності";
+
+/* Home upsell carousel card title */
+"upsell_carousel_more_title" = "І багато інших можливостей...";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_more_subtitle" = "Отримайте доступ до розширених функцій швидкодії та приватності";
+
+/* Error message: Catch-all error alert title. */
+"_generic_error_title" = "Помилка";
+
+/* %@1 is description of the error, %@2 is an error code in the format "0x1234ABCD". */
+"_error_code_and_description" = "%1$@\n(Помилка %2$@)";
+
+/* Error message: Catch-all error description. */
+"_generic_error_description" = "Не вдалося завершити операцію.";
+
+/* Error alert title: a connection error has occurred. */
+"_connection_error_title" = "Помилка з'єднання";
+
+/* Error message: the user chose a server using a protocol that we no longer support, for example, by using an old connection profile. */
+"_connection_error_unexpected_protocol" = "Для вибраного з'єднання використовується протокол (%@), який більше не підтримується цією програмою. Виберіть інше з'єднання.";
+
+/* Error message: a problem occurred with certificate authentication, with a number of sub-errors that can occur. */
+"_connection_error_certificate_authentication" = "Виникла проблема під час автентифікації на сервері.";
+
+/* Error message: a problem occurred while starting the VPN connection, with a number of sub-errors that can occur. */
+"_connection_error_tunnel_connection" = "Виникла проблема із запуском VPN.";
+
+/* Error message: a problem occurred after the VPN connection was established, but before the authentication step with the connection agent completed. */
+"_connection_error_local_agent" = "Під час з'єднання сталася неочікувана помилка.";
+
+/* Error message: the connection might have been established at one point, but the data is missing in order to display the proper connection state and/or maintain the connection. */
+"_connection_error_intent_missing" = "Не вдалося з'єднатися із сервером.";
+
+/* Error message: a problem occurred while building the VPN configuration, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration" = "Виникла проблема під час налаштування з'єднання VPN.";
+
+/* Error message: the VPN configuration is missing something it needs, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration_invalid" = "Виникла проблема з конфігурацією VPN.";
+
+/* Error message: a problem occurred while setting up the VPN connection, with a number of sub-errors that can occur. They're included in the second part of the string. */
+"_connection_error_preparation" = "Виникла проблема під час підготовки з'єднання.";
+
+/* Error message: the chosen server isn't available anymore. It could have been deleted from the list or gone into maintenance. */
+"_connection_error_server_missing" = "Вибраний сервер більше не доступний. Виберіть інший сервер.";
+
+/* Error message: we tried to connect, but something took too long. */
+"_connection_error_timeout" = "Під час спроби з'єднатися сталася помилка: сервер не відповів вчасно. Повторіть спробу.";
+
+/* Error message: we tried sending a message to the connection provider, but it responded with an error. */
+"_provider_message_error" = "Виникла проблема зі з'єднанням.";
+
+/* The connection status text for widget when unprotected. */
+"widget_unprotected_header" = "Незахищено";
+
+/* Text that appears as subtitle to the widget when user is creating it */
+"widget_tray_description" = "Перевірте стан з'єднання з VPN та отримайте швидкий доступ до улюблених з'єднань.";
+
+/* Recents section title */
+"widget_recents_title" = "Нещодавні";
+
+/* Recents section description */
+"widget_recents_description" = "Тут можна переглянути історію з'єднань.";
+
+/* What's new screen section title */
+"widget_whats_new_title" = "Віджети знову доступні";
+
+/* What's new screen section subtitle */
+"widget_whats_new_subtitle" = "Тепер ви можете переглядати й керувати VPN-з'єднанням безпосередньо з головного екрана.";
+
+/* Widget adoption modal title. */
+"_widgetAdoption_modal_title" = "Спробуйте віджет Proton VPN";
+
+/* Widget adoption modal subtitle. */
+"_widgetAdoption_modal_subtitle" = "Перевірте стан з'єднання з VPN та отримайте доступ до типових і улюблених з'єднань з головного екрана.";
+
+/* Widget adoption modal instructions header. */
+"_widgetAdoption_modal_instructions_header" = "Як додати віджет Proton VPN";
+
+/* Widget adoption modal 1st instruction content. */
+"_widgetAdoption_modal_instruction_1" = "Натисніть і утримуйте будь-де на головному екрані";
+
+/* Widget adoption modal 2nd instruction content. */
+"_widgetAdoption_modal_instruction_2" = "Натисніть кнопку **Змінити**, а потім виберіть **Додати віджет**.";
+
+/* Widget adoption modal 3rd instruction content. */
+"_widgetAdoption_modal_instruction_3" = "Виберіть або знайдіть **Proton VPN**";
+
+/* Widget adoption modal 4th instruction content. */
+"_widgetAdoption_modal_instruction_4" = "Виберіть свій улюблений віджет з каруселі, а потім підтвердьте, натиснувши **Додати віджет**";
+
+/* Widget adoption modal CTA. */
+"_widgetAdoption_modal_instruction_button" = "Зрозуміло";
+
+/* iOS: Settings account section card title for guest mode */
+"_make_the_move_to_privacy" = "Зробіть крок назустріч приватності";
+
+/* iOS: Settings account section card description for guest mode */
+"_settings_new_account_card_description" = "Отримайте менеджер паролів, зашифровані пошту і календар, а також 1 ГБ хмарного сховища безплатно з обліковим записом Proton.";
+
+/* iOS: Action account button on settings account section in guest mode */
+"_create_account_settings_title" = "Зареєструватися";
+
+/* iOS: Alert title for purchase attempt in guest mode */
+"_create_account_first_before_upgrade" = "Щоб покращити, вам потрібно створити обліковий запис";
+
+/* iOS: Alert title for closing account creation flow */
+"_create_account_if_close_no_upgrade" = "Не створивши обліковий запис, ви не зможете покращити до VPN Plus.";
+
+/* iOS: Cancel button on account creation flow */
+"_create_account_cancel_upgrade" = "Скасувати покращення";
+
+/* iOS: Continue button on account creation flow */
+"_create_account_continue_creating" = "Зареєструватися";
+
+/* iOS: Alert message after account creation in guest mode */
+"_account_created_title" = "Обліковий запис створено";
+
+/* iOS: Alert title for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode" = "Щоб продовжити, створіть обліковий запис";
+
+/* iOS: Alert create account button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_create_account_button" = "Зареєструватися";
+
+/* iOS: Alert sign in button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_sign_in_button" = "Увійти";
+
+/* iOS: Alert cancel button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_cancel_button" = "Скасувати";
+
+/* Hermes Feature Upsell title within dedicated upsell screen */
+"_hermes_upsell_title" = "Розширені налаштування VPN";
+
+/* Hermes Feature Upsell description within dedicated upsell screen */
+"_hermes_upsell_description" = "Під'єднуйтеся з використанням власного DNS-сервера з VPN Plus.";
+
+/* Hermes Feature Upsell button content within dedicated upsell screen */
+"_hermes_upsell_button" = "Покращити";
+
+/* Hermes Feature Title within app settings screens */
+"_hermes_feature_title" = "Власна DNS";
+
+/* Hermes Feature Window Title within dedicated Hermes Settings view */
+"_hermes_feature_windowTitle" = "Налаштування";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Власна DNS";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Під'єднання до VPN з використанням власної або сторонньої системи доменних імен (DNS). Докладніше";
+
+/* Hermes entities header within dedicated Hermes Settings view */
+"_hermes_entities_header" = "Сервери (%@)";
+
+/* Hermes entities Form header within dedicated Hermes Settings view */
+"_hermes_entities_form_header" = "Додати новий DNS-сервер";
+
+/* Hermes entities Form placeholder within dedicated Hermes Settings view */
+"_hermes_entities_form_placeholder" = "192.0.2.0";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on macOS */
+"_hermes_entities_form_addButton" = "Додати";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on iOS */
+"_hermes_entities_form_addButton_full" = "Додати новий DNS-сервер";
+
+/* Hermes entities Form description within dedicated Hermes Settings view */
+"_hermes_entities_form_description" = "Введіть адресу IPv4 сервера";
+
+/* Hermes entities Form validation "Enter Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterAddress" = "Введіть адресу IPv4";
+
+/* Hermes entities Form validation "Enter Valid Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterValidAddress" = "Введіть дійсну адресу IPv4";
+
+/* Hermes entities Form validation "Duplicate" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_duplicate" = "Сервер уже додано";
+
+/* Hermes entities Form validation "Unexpected Error" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_unexpectedError" = "Сталася неочікувана помилка.";
+
+/* Hermes entities double click to copy within dedicated Hermes Settings view */
+"_hermes_entities_copyAction" = "Натисніть двічі, щоб скопіювати";
+
+/* Hermes entities footnote with single entity within dedicated Hermes Settings view */
+"_hermes_entities_footnote_single" = "Якщо ваш власний DNS-сервер не працює, використовуватиметься типовий VPN DNS.";
+
+/* Hermes entities footnote with multiple entities within dedicated Hermes Settings view */
+"_hermes_entities_footnote_multiple" = "Ми спробуємо з'єднатися з цими серверами у вказаному порядку. Якщо жоден з них не працюватиме, використовуватиметься VPN DNS.";
+
+/* Hermes conflict notification title within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_title" = "Увімкнути власну DNS?";
+
+/* Hermes conflict notification description within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_description" = "Ця дія призведе до вимкнення NetShield.";
+
+/* Hermes conflict notification title within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_title" = "Увімкнути NetShield?";
+
+/* Hermes conflict notification description within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_description" = "Ця дія вимкне власну DNS.";
+
+/* Hermes conflict notification description within alert when enabling NetShield and should reconnect */
+"_hermes_conflict_netshieldOnAndShouldReconnect_description" = "Це призведе до вимкнення власної DNS. Щоб застосувати зміни, необхідно повторно під'єднатися.";
+
+/* Hermes conflict notification 'enable and reconnect' action within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_enableAndReconnect" = "Увімкнути й під'єднатися повторно";
+
+/* Hermes apply changes notification window title on macOS */
+"_hermes_applyChanges_windowTitle" = "Змінити налаштування";
+
+/* Hermes apply changes notification alert title on iOS */
+"_hermes_applyChanges_alertTitle" = "Змінити налаштування";
+
+/* Hermes settings cell client status is on */
+"_hermes_settings_isOn" = "Увімкнено";
+
+/* Hermes settings cell client status is off */
+"_hermes_settings_isOff" = "Вимкнено";
+
+/* Hermes apply changes notification window title */
+"_hermes_applyChanges_description" = "Для застосування змін необхідно перезапустити з'єднання.";
+
+/* This leads to a menu where you can restore previous purchases. */
+"_payments_options" = "Варіанти оплати";
+
+/* iOS: restore purchase in account view */
+"_restore_purchase" = "Відновити покупку";
+
+/* The detail text dispalyed in the payments options settings menu. */
+"_restore_purchase_detail" = "Якщо ви не можете знайти або використовувати активний тарифний план, який ви раніше придбали в програмі, скористайтеся функцією \"Відновити покупку\", щоб повторно активувати попередні передплати.";
+
+/* Purchase was successfully restored in account settings */
+"_purchase_restored" = "Покупку відновлено. (Тарифний план: %@)";
+
+/* Purchase was successfully restored in account settings */
+"_transaction_recovered" = "Транзакції відновлено.";
+
+/* No purchases were found or transactions recovered */
+"_payment_restoration_error" = "Наразі не вдається знайти покупки, які можна відновити.";
+
+/* Current transaction is pending and may need approval from the account managing this one, i.e. from a parent or guardian. */
+"_payment_pending_error" = "Платіж очікує на розгляд і стане доступним після схвалення.";
+
+/* There is no transaction log present */
+"_transaction_log_not_available_" = "Журнал транзакції недоступний.";
+
+/* Transaction log entry in logs */
+"_transaction_log_" = "Журнал транзакції";
+
+/* Footer note that is visible across the whole flow of the PCAP session */
+"_pcap_capture_file_storage" = "Файл для усунення несправностей збережено на вашому пристрої. Його не буде надіслано до Proton доки ви не поділитеся ним. У цьому файлі записано дані про ваш трафік VPN, які можуть містити інформацію про відвідані вебсайти. [Докладніше](%@)";
+
+/* Description of the PCAP feature presented to the user before they start the PCAP session */
+"_pcap_capture_feature_description" = "Відтворіть проблему, з якою ви зіткнулися під час використання Proton VPN, щоб отримати допомогу від нашої команди підтримки.\n\nПрограма створить файл, який міститиме технічні подробиці про ваше з'єднання VPN.";
+
+/* Directions to the user shown on the active PCAP session view */
+"_pcap_capture_session_directions" = "Відтворіть проблему, а потім зупиніть запис.";
+
+/* Format: mm:ss / mm:ss. Left hand side is the counter, right hand side is the maximum allowed time */
+"_pcap_capture_session_duration" = "%@ / %@";
+
+/* Header of the active PCAP session view */
+"_pcap_capture_session_capturing" = "Запис";
+
+/* Header of the pending PCAP session view */
+"_pcap_capture_session_pending" = "Очікується з'єднання";
+
+/* Button title on the PCAP export view. Presents a share sheet to save the file outside of the app */
+"_pcap_capture_session_export" = "Зберегти файл";
+
+/* Header of the PCAP export view */
+"_pcap_capture_session_captured" = "Сеанс VPN записано";
+
+/* `it` refers to the exportable `<date>.pcap` file that is available while user sees this text */
+"_pcap_capture_file_sharing" = "Тепер ви можете поділитися ним з нашими фахівцями, додавши його до розмови або надійно зберегти на [Proton Drive](%@) і поділитися загальнодоступним посиланням.";
+
+/* Button title in the PCAP view. Starts the PCAP session */
+"_pcap_capture_session_start" = "Почати";
+
+/* Button title in the PCAP view. Stops the PCAP session */
+"_pcap_capture_session_stop" = "Зупинити";
+
+/* Title of an alert when user starts the PCAP session */
+"_pcap_capture_session_should_start_session" = "Почати запис сеансу VPN?";
+
+/* Description of an alert when user starts the PCAP session */
+"_pcap_capture_session_issue_reproduction" = "Якщо можливо, застосуйте такі ж параметри й тип з'єднання, під час яких ви вперше зіткнулися з цією проблемою.\n\nНамагайтеся відтворити проблему так само, як вона сталася вперше (під час користування інтернетом, програмою тощо)\n\nПісля успішного відтворення проблеми ви можете зупинити запис і поділитися створеним файлом з командою підтримки.";
+
+/* Description of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_description" = "Файл не зберігатиметься у програмі. Обов'язково експортуйте його, перш ніж відхилити.";
+
+/* Title of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_title" = "Відхилити файл?";
+
+/* Button title in an alert */
+"_pcap_capture_discard_button" = "Відхилити файл";
+
+/* Commonly used title of a button */
+"_got_it" = "Зрозуміло";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage" = "Недостатньо місця у сховищі";
+
+/* Description of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage_action_description" = "Вам знадобиться щонайменше 200 Мб доступного місця, щоб почати запис";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_failed" = "Збій запису";
+
+/* Title of the alert shown when the VPN server refuses one of the user's requested settings */
+"_local_agent_setting_refused_title" = "Параметр не застосовано";
+
+/* Alert body shown when the server refuses a named setting. %@ is the setting name, e.g. NetShield */
+"_local_agent_setting_refused_message" = "Параметр %@ недоступний для цього з'єднання.";
+
+/* Alert body shown when the server refuses a setting the app doesn't surface as a named control */
+"_local_agent_setting_refused_message_generic" = "Один з параметрів недоступний для цього з'єднання, тому його вимкнено.";
+
+/* Question asked by the Net Promoter Score survey modal */
+"nps_modal_title" = "Наскільки ймовірно, що ви порекомендуєте Proton VPN друзям?";
+
+/* Title label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_for_sharing" = "Дякуємо, що поділилися";
+
+/* Subtitle label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_subtitle" = "Ваш відгук допомагає нам удосконалити Proton VPN.";
+
+/* Caption under the low end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_lower_bound" = "0 – дуже малоймовірно";
+
+/* Caption under the high end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_upper_bound" = "10 – цілком ймовірно";
+
+/* Label above the optional free-form field of the Net Promoter Score survey */
+"nps_modal_comment_title" = "Повідомте, чому ви поставили таку оцінку";
+
+/* Caption marking the Net Promoter Score comment field as not required */
+"nps_modal_comment_optional" = "Необов'язково";
+
+/* Button that submits the Net Promoter Score survey answer */
+"nps_modal_submit" = "Поділитись анонімно";

@@ -1,0 +1,141 @@
+//
+//  ServerIp.swift
+//  vpncore - Created on 26.06.19.
+//
+//  Copyright (c) 2019 Proton Technologies AG
+//
+//  This file is part of LegacyCommon.
+//
+//  vpncore is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  vpncore is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with LegacyCommon.  If not, see <https://www.gnu.org/licenses/>.
+
+import Ergonomics
+import Foundation
+
+/// Legacy model: prefer using `ServerEndpoint` where available
+public struct ServerIp: Codable {
+    public let id: String // "ID": "l8vWAXHBQNSQjPrxAr-D_BCxj1X0nW70HQRmAa-rIvzmKUA=="
+    public let entryIp: String? // "EntryIP": "95.215.61.163"
+    public let exitIp: String // "ExitIP": "95.215.61.164"
+    public let domain: String // "Domain": "es-04.protonvpn.com"
+    public let status: Int // "Status": 1  (1 - OK, 0 - under maintenance)
+    public let label: String?
+    public let x25519PublicKey: String?
+    public let protocolEntries: PerProtocolEntries?
+
+    public var description: String {
+        let entryOverrides = protocolEntries?.description.prepending(", with overrides for:\n") ?? "\n"
+
+        return "ID      = \(id)\n" +
+            "EntryIP = \(entryIp ?? "(nil)")\(entryOverrides)" +
+            "ExitIP  = \(exitIp)\n" +
+            "Domain  = \(domain)\n" +
+            "Status  = \(status)\n" +
+            "Label = \(label ?? "")\n" +
+            "X25519PublicKey = \(x25519PublicKey ?? "")\n"
+    }
+
+    public init(
+        id: String,
+        entryIp: String?,
+        exitIp: String,
+        domain: String,
+        status: Int,
+        label: String? = nil,
+        x25519PublicKey: String? = nil,
+        protocolEntries: PerProtocolEntries? = nil
+    ) {
+        self.id = id
+        self.entryIp = entryIp
+        self.exitIp = exitIp
+        self.domain = domain
+        self.status = status
+        self.label = label
+        self.x25519PublicKey = x25519PublicKey
+        self.protocolEntries = protocolEntries
+    }
+
+    public func entryIp(using vpnProtocol: VpnProtocol) -> String? {
+        guard let protocolEntries else {
+            return entryIp
+        }
+
+        return protocolEntries.overrides(vpnProtocol: vpnProtocol, defaultIp: entryIp)
+    }
+
+    public func supports(vpnProtocol: VpnProtocol) -> Bool {
+        entryIp(using: vpnProtocol) != nil
+    }
+
+    /// Depending on the smart protocol config, we might only support a subset of the protocols.
+    /// If the connection protocol is smart protocol, this function returns true if any of the
+    /// protocols in the smart config are supported by this server ip.
+    public func supports(connectionProtocol: ConnectionProtocol, smartProtocolConfig: SmartProtocolConfig) -> Bool {
+        if let vpnProtocol = connectionProtocol.vpnProtocol {
+            return supports(vpnProtocol: vpnProtocol)
+        }
+
+        return smartProtocolConfig.supportedProtocols.contains { supports(vpnProtocol: $0) }
+    }
+
+    #if DEBUG
+        public var asDict: [String: Any] {
+            var result: [String: Any] = [
+                "ID": id,
+                "ExitIP": exitIp,
+                "Domain": domain,
+                "Status": status,
+            ]
+
+            if let x25519PublicKey {
+                result["X25519PublicKey"] = x25519PublicKey
+            }
+            if let label {
+                result["Label"] = label
+            }
+            if let entryIp {
+                result["EntryIP"] = entryIp
+            }
+            if let protocolEntries {
+                result["EntryPerProtocol"] = protocolEntries.asDict
+            }
+
+            return result
+        }
+    #endif
+}
+
+#if DEBUG
+    public extension PerProtocolEntries {
+        var asDict: [String: Any] {
+            rawValue.reduce(into: [:]) { partialResult, keyPair in
+                partialResult[keyPair.key] = keyPair.value?.asDict as? AnyObject
+            }
+        }
+    }
+
+    public extension ServerProtocolEntry {
+        var asDict: [String: Any] {
+            var result: [String: Any] = [:]
+            if let ipv4 {
+                result["IPv4"] = ipv4 as AnyObject
+            }
+
+            if let ports {
+                result["Ports"] = ports as AnyObject
+            }
+
+            return result
+        }
+    }
+#endif

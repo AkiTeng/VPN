@@ -1,0 +1,7 @@
+xcassets:
+  inputs: Sources/ModalsShared/Resources/Media.xcassets
+  outputs:
+    templateName: swift5
+    output: Sources/ModalsShared/Assets/Assets.swift
+    params:
+      publicAccess: true
