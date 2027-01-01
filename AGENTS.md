@@ -26,11 +26,15 @@
 | Testing | 04_Testing/ | 测试用例和验证记录 |
 | Archived | 05_Archived/ | 已验收的历史资料 |
 
-在仓库根目录验证 iOS 模拟器构建。
+## iOS 验收
+
+项目以 **iOS 27.x** 为验收环境。构建前核对目标设备的系统版本，安装本次构建后，在 iOS 27 上实测受影响的交互并记录机型、系统版本和结果。其他版本的测试只作兼容性参考。验收版本与应用最低支持版本分别管理。
+
+在仓库根目录构建，例如使用 iPhone 17 Pro 的 iOS 27.0 模拟器。
 
 ```sh
 xcodebuild -project 03_InDevelopment/VPN.xcodeproj -scheme VPN \
-  -configuration Debug -destination 'generic/platform=iOS Simulator' \
+  -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=27.0' \
   CODE_SIGNING_ALLOWED=NO build
 ```
 

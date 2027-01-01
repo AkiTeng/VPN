@@ -27,24 +27,19 @@ extension Home {
         }
     }
 
-    func dock(_ proxy: ScrollViewProxy) -> some View {
-        HStack(spacing:0) {
-            ForEach(0..<5) { i in
-                Button {
-                    withAnimation(.easeInOut(duration:0.28)) {
-                        selected = i
-                        if i == 4 { panel = .settings }
-                        else { proxy.scrollTo(i,anchor:.top) }
-                    }
-                } label: {
-                    Image(systemName:["globe","bolt.shield","scope","square.grid.2x2","person.crop.circle"][i])
-                        .font(.system(size:21,weight:.medium)).frame(maxWidth:.infinity,minHeight:54)
-                        .background(selected == i ? Color.gray.opacity(0.14) : .clear,in:Capsule())
-                }.accessibilityLabel(["首页","连接","统计","工具","我的"][i])
-            }
-        }.padding(4).background(.regularMaterial,in:Capsule())
-            .overlay(Capsule().stroke(.white,lineWidth:1.5))
-            .shadow(color:.black.opacity(0.1),radius:20,y:6).padding(.horizontal,21)
+    var sessionStatistics: some View {
+        VStack(spacing: 12) {
+            Statistics(seconds: used)
+            Text("仅统计本次打开应用后的模拟连接时间。").font(.footnote).foregroundStyle(.secondary)
+        }
+    }
+
+    var settingsForm: some View {
+        Form {
+            Toggle("切换位置前确认", isOn: $confirm)
+            LabeledContent("当前方案", value: pro ? "体验会员" : "免费")
+            Text("VPN 首页演示版。所有连接均为模拟，不会改变设备的网络或提供 VPN 保护。").foregroundStyle(.secondary)
+        }
     }
 
     func detail(_ page: Panel) -> some View {
@@ -75,10 +70,7 @@ extension Home {
                         Text(place.city + " · 双指缩放").padding().background(.regularMaterial,in:Capsule()).padding()
                     }
                 case .stats:
-                    VStack {
-                        Statistics(seconds:used)
-                        Text("仅统计本次打开应用后的模拟连接时间。").font(.footnote).foregroundStyle(.secondary)
-                    }.padding().frame(maxHeight:.infinity).background(paper)
+                    sessionStatistics.padding().frame(maxHeight:.infinity).background(paper)
                 case .plan:
                     Form {
                         Section("VPN") {
@@ -91,11 +83,7 @@ extension Home {
                 case .mesh:
                     Form { Toggle("模拟网状网络",isOn:$mesh); Text("演示模式下不会访问其他设备。") }
                 case .settings:
-                    Form {
-                        Toggle("切换位置前确认",isOn:$confirm)
-                        LabeledContent("当前方案",value:pro ? "体验会员" : "免费")
-                        Text("VPN 首页演示版。所有连接均为模拟，不会改变设备的网络或提供 VPN 保护。").foregroundStyle(.secondary)
-                    }
+                    settingsForm
                 }
             }.navigationTitle(page.rawValue).navigationBarTitleDisplayMode(.inline)
                 .toolbar { ToolbarItem(placement:.confirmationAction) { Button("完成") { panel = nil } } }

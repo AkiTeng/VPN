@@ -1,3 +1,4 @@
+import Combine
 import SwiftUI
 
 let blue = Color(red:0.255,green:0.365,blue:1)
@@ -16,6 +17,24 @@ enum Panel: String, Identifiable {
 }
 enum Phase { case idle, pending, active }
 
+private enum AppTab: String, CaseIterable {
+    case home = "首页", connection = "连接", stats = "统计", tools = "工具", profile = "我的"
+
+    var symbol: String {
+        switch self {
+        case .home: "globe"
+        case .connection: "bolt.shield"
+        case .stats: "scope"
+        case .tools: "square.grid.2x2"
+        case .profile: "person.crop.circle"
+        }
+    }
+
+    var icon: some View {
+        Image(systemName: symbol).accessibilityLabel(rawValue)
+    }
+}
+
 struct Home: View {
     @State var place = Place.all[0]
     @State var recent = Array(Place.all[1...3])
@@ -28,7 +47,12 @@ struct Home: View {
     @State var pro = false
     @State var mesh = false
     @AppStorage("confirm") var confirm = true
-    @State var selected = 0
+    @State private var selected: AppTab = {
+        #if DEBUG
+        if CommandLine.arguments.contains("-showTools") { return .tools }
+        #endif
+        return .home
+    }()
     let timer = Timer.publish(every:1,on:.main,in:.common).autoconnect()
     var remaining: String {
         let seconds = max(0,1800-used)
@@ -52,93 +76,147 @@ struct Home: View {
         recent.insert(item, at:0)
         if phase == .active { phase = .pending }
     }
+
     var body: some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                VStack(spacing:0) {
-                    Button { panel = .places } label: {
-                        HStack {
-                            Image(systemName:"magnifyingglass").font(.system(size:16))
-                            Text("搜索所有位置")
-                            Spacer()
-                        }.foregroundStyle(.secondary).padding(.horizontal,16).frame(height:48)
-                            .background(.white,in:Capsule()).overlay(Capsule().stroke(.gray.opacity(0.2)))
-                    }.id(0)
-                    Button { panel = .plan } label: {
-                        HStack(spacing:12) {
-                            Image(systemName:"sailboat.fill").font(.title3).foregroundStyle(.white)
-                                .frame(width:40,height:40).background(blue,in:RoundedRectangle(cornerRadius:10))
-                                .shadow(color:.black.opacity(0.16),radius:4,y:2)
-                            VStack(alignment:.leading,spacing:5) {
-                                Text(pro ? "VPN 会员" : "订阅 VPN").font(.system(size:16,weight:.medium))
-                                Text(pro ? "管理方案" : "选择套餐").foregroundStyle(blue).font(.system(size:12))
-                            }
-                            Spacer()
-                            Text(pro ? "无限时长" : "免费剩余 " + remaining).monospacedDigit().font(.system(size:12)).foregroundStyle(.secondary)
-                        }.padding(16).background(.white,in:RoundedRectangle(cornerRadius:21))
-                    }.padding(.top,20)
-                    hero.padding(.top,24).id(1)
-                    HStack {
-                        Text("近期").foregroundStyle(.secondary)
-                        Spacer()
-                        Button { panel = .places } label: {
-                            HStack(spacing:12) { Text("所有位置"); Image(systemName:"chevron.right").font(.caption2) }
-                        }
-                    }.padding(.horizontal,16).frame(height:44).padding(.top,24)
-                    ScrollView(.horizontal,showsIndicators:false) {
-                        HStack(spacing:8) {
-                            ForEach(recent) { item in
-                                Button { choose(item) } label: {
-                                    VStack(alignment:.leading,spacing:5) {
-                                        Flag(item:item)
-                                        Text(item.name).padding(.top,2)
-                                        Text(item == place ? "当前选择" : "最快的").font(.system(size:12)).foregroundStyle(item == place ? blue : .secondary)
-                                    }.padding(.leading,16).frame(width:144,height:96,alignment:.leading)
-                                        .background(.white,in:RoundedRectangle(cornerRadius:21))
-                                }.disabled(phase == .pending)
-                            }
-                        }.padding(.horizontal,16)
-                    }.padding(.horizontal,-16)
-                    Button { panel = .stats } label: {
-                        Label { Image(systemName:"info.circle") } icon: { Text("统计数据") }
-                            .foregroundStyle(.secondary).padding(.leading,16).frame(maxWidth:.infinity,minHeight:44,alignment:.leading)
-                    }.padding(.top,20).id(2)
-                    Statistics(seconds:used)
-                    Text("连接工具").foregroundStyle(.secondary).padding(.leading,16)
-                        .frame(maxWidth:.infinity,minHeight:44,alignment:.leading).padding(.top,20).id(3)
-                    tools
-                }.padding(.horizontal,16).padding(.top,16).padding(.bottom,70)
+        tabs
+            .sheet(item: $panel, onDismiss: { query = "" }) { page in detail(page) }
+            .alert("切换到" + (pendingSwitch?.name ?? "") + "？", isPresented: Binding(get:{ pendingSwitch != nil },set:{ if !$0 { pendingSwitch = nil } })) {
+                Button("切换") { if let item = pendingSwitch { change(item) } }
+                Button("取消",role:.cancel) {}
+            } message: { Text("切换位置会中断当前模拟连接。") }
+            .task(id:phase) {
+                guard phase == .pending else { return }
+                do { try await Task.sleep(for:.seconds(1.5)) } catch { return }
+                start = Date()
+                phase = .active
             }
-             .overlay(alignment:.bottom) { dock(proxy).offset(y:10) }
-            #if DEBUG
-            .task {
-                if CommandLine.arguments.contains("-showTools") {
-                    try? await Task.sleep(for:.milliseconds(300))
-                    proxy.scrollTo(3,anchor:.top)
+            .onReceive(timer) { date in
+                guard phase == .active else { return }
+                let elapsed = max(0,Int(date.timeIntervalSince(start)))
+                used += elapsed
+                start.addTimeInterval(Double(elapsed))
+                if !pro && used >= 1800 { used = 1800; phase = .idle; panel = .plan }
+            }
+    }
+
+    @ViewBuilder
+    private var tabs: some View {
+        if #available(iOS 18, *) {
+            TabView(selection: $selected) {
+                ForEach(AppTab.allCases, id: \.self) { tab in
+                    Tab(value: tab) { page(for: tab) } label: { tab.icon }
                 }
             }
-            #endif
-            .background(paper.ignoresSafeArea())
+        } else {
+            TabView(selection: $selected) {
+                ForEach(AppTab.allCases, id: \.self) { tab in
+                    page(for: tab).tabItem { tab.icon }.tag(tab)
+                }
+            }
         }
-        .font(.system(size:14)).foregroundStyle(ink).buttonStyle(.plain)
-        .sheet(item:$panel,onDismiss:{ query = ""; selected = 0 }) { page in detail(page) }
-        .alert("切换到" + (pendingSwitch?.name ?? "") + "？", isPresented: Binding(get:{ pendingSwitch != nil },set:{ if !$0 { pendingSwitch = nil } })) {
-            Button("切换") { if let item = pendingSwitch { change(item) } }
-            Button("取消",role:.cancel) {}
-        } message: { Text("切换位置会中断当前模拟连接。") }
-        .task(id:phase) {
-            guard phase == .pending else { return }
-            do { try await Task.sleep(for:.seconds(1.5)) } catch { return }
-            start = Date()
-            phase = .active
+    }
+
+    @ViewBuilder
+    private func page(for tab: AppTab) -> some View {
+        switch tab {
+        case .home:
+            dashboard
+        case .connection:
+            titled(tab) {
+                cards {
+                    searchButton
+                    hero.padding(.top, 24)
+                    recentPlaces
+                }
+            }
+        case .stats:
+            titled(tab) { cards { sessionStatistics } }
+        case .tools:
+            titled(tab) { cards { tools } }
+        case .profile:
+            titled(tab) { settingsForm }
         }
-        .onReceive(timer) { date in
-            guard phase == .active else { return }
-            let elapsed = max(0,Int(date.timeIntervalSince(start)))
-            used += elapsed
-            start.addTimeInterval(Double(elapsed))
-            if !pro && used >= 1800 { used = 1800; phase = .idle; panel = .plan }
+    }
+
+    private func titled<Content: View>(_ tab: AppTab, @ViewBuilder content: () -> Content) -> some View {
+        NavigationStack { content().navigationTitle(tab.rawValue) }
+    }
+
+    private func cards<Content: View>(@ViewBuilder content: () -> Content) -> some View {
+        ScrollView {
+            VStack(spacing: 0, content: content).padding(16)
         }
+        .background(paper.ignoresSafeArea())
+        .font(.system(size: 14)).foregroundStyle(ink).buttonStyle(.plain)
+    }
+
+    private var dashboard: some View {
+        cards {
+            searchButton
+            planButton.padding(.top, 20)
+            hero.padding(.top, 24)
+            recentPlaces
+            Button { panel = .stats } label: {
+                Label { Image(systemName:"info.circle") } icon: { Text("统计数据") }
+                    .foregroundStyle(.secondary).padding(.leading,16).frame(maxWidth:.infinity,minHeight:44,alignment:.leading)
+            }.padding(.top,20)
+            Statistics(seconds:used)
+            Text("连接工具").foregroundStyle(.secondary).padding(.leading,16)
+                .frame(maxWidth:.infinity,minHeight:44,alignment:.leading).padding(.top,20)
+            tools
+        }
+    }
+
+    private var searchButton: some View {
+        Button { panel = .places } label: {
+            HStack {
+                Image(systemName:"magnifyingglass").font(.system(size:16))
+                Text("搜索所有位置")
+                Spacer()
+            }.foregroundStyle(.secondary).padding(.horizontal,16).frame(height:48)
+                .background(.white,in:Capsule()).overlay(Capsule().stroke(.gray.opacity(0.2)))
+        }
+    }
+
+    private var planButton: some View {
+        Button { panel = .plan } label: {
+            HStack(spacing:12) {
+                Image(systemName:"sailboat.fill").font(.title3).foregroundStyle(.white)
+                    .frame(width:40,height:40).background(blue,in:RoundedRectangle(cornerRadius:10))
+                    .shadow(color:.black.opacity(0.16),radius:4,y:2)
+                VStack(alignment:.leading,spacing:5) {
+                    Text(pro ? "VPN 会员" : "订阅 VPN").font(.system(size:16,weight:.medium))
+                    Text(pro ? "管理方案" : "选择套餐").foregroundStyle(blue).font(.system(size:12))
+                }
+                Spacer()
+                Text(pro ? "无限时长" : "免费剩余 " + remaining).monospacedDigit().font(.system(size:12)).foregroundStyle(.secondary)
+            }.padding(16).background(.white,in:RoundedRectangle(cornerRadius:21))
+        }
+    }
+
+    @ViewBuilder
+    private var recentPlaces: some View {
+        HStack {
+            Text("近期").foregroundStyle(.secondary)
+            Spacer()
+            Button { panel = .places } label: {
+                HStack(spacing:12) { Text("所有位置"); Image(systemName:"chevron.right").font(.caption2) }
+            }
+        }.padding(.horizontal,16).frame(height:44).padding(.top,24)
+        ScrollView(.horizontal,showsIndicators:false) {
+            HStack(spacing:8) {
+                ForEach(recent) { item in
+                    Button { choose(item) } label: {
+                        VStack(alignment:.leading,spacing:5) {
+                            Flag(item:item)
+                            Text(item.name).padding(.top,2)
+                            Text(item == place ? "当前选择" : "最快的").font(.system(size:12)).foregroundStyle(item == place ? blue : .secondary)
+                        }.padding(.leading,16).frame(width:144,height:96,alignment:.leading)
+                            .background(.white,in:RoundedRectangle(cornerRadius:21))
+                    }.disabled(phase == .pending)
+                }
+            }.padding(.horizontal,16)
+        }.padding(.horizontal,-16)
     }
 
     var hero: some View {
