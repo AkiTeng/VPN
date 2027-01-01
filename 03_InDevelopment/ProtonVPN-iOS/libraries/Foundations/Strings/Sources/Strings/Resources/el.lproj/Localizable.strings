@@ -1,0 +1,3486 @@
+/* Common word */
+"_cancel" = "Ακύρωση";
+
+/* Common word */
+"_connect" = "Σύνδεση";
+
+/* Common word */
+"_connected" = "Συνδεδεμένο";
+
+/* Common word */
+"_delete" = "Διαγραφή";
+
+/* Common word */
+"_disconnect" = "Αποσύνδεση";
+
+/* Common word */
+"_disconnected" = "Αποσυνδεδεμένο";
+
+/* Status of VPN connection reported by Siri */
+"_disconnecting" = "Γίνεται Αποσύνδεση";
+
+/* Common word */
+"_done" = "Έτοιμο";
+
+/* Common word */
+"_edit" = "Επεξεργασία";
+
+/* Common word */
+"_ok" = "ΟΚ";
+
+/* Common word */
+"_save" = "Αποθήκευση";
+
+/* Common word */
+"_unavailable" = "Μη διαθέσιμο";
+
+/* Common word */
+"_success" = "Επιτυχία";
+
+/* Common word */
+"_not_found" = "Δε βρέθηκε";
+
+/* Proton VPN Connected - used in Notifications */
+"_proton_vpn_connected" = "Proton VPN Συνδεδεμένο";
+
+/* Description of the expand/collapse button used by accessibility Voice Over */
+"_expand_list_of_servers" = "Ανάπτυξη λίστας διακομιστών";
+
+"_collapse_list_of_servers" = "Σύμπτυξη λίστας διακομιστών";
+
+/* Description of the upsell icon button for VoiceOver */
+"_vpnPlus_upsell_accessibility" = "VPN Plus";
+
+/* Used as a title in alerts/modals */
+"_warning" = "Προειδοποίηση";
+
+/* Button in many places in both iOS and MacOS apps */
+"_upgrade" = "Αναβάθμιση";
+
+/* iOS: Plan selection during plan upgarde, button insettings screen */
+"_upgrade_subscription" = "Αναβάθμιση Συνδρομής";
+
+/* MacOS: Settings -> Account. Button leading to web interface. */
+"_manage_subscription" = "Διαχείριση Συνδρομής";
+
+/* iOS & MacOS: text near country or server; MacOS: title of several alerts */
+"_upgrade_required" = "Απαιτείται Αναβάθμιση";
+
+/* MacOS: voice over indication for a country or server on maintenance */
+"_on_maintenance" = "Υπό συντήρηση";
+
+/* iOS & MacOS: text that requires restart connection */
+"_reconnection_required" = "Απαιτείται επανασύνδεση";
+
+/* Users must be disconnected to switch accounts. This is the title of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_required" = "Αποσυνδεθείτε για να συνεχίσετε";
+
+/* Users must be disconnected to switch accounts. This is the description of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_to_sign_in_description" = "Για είσοδο ή δημιουργία λογαριασμού, πρέπει να αποσυνδεθείτε από το VPN.";
+
+/* Server status in many places in iOS and MacOS apps */
+"_maintenance" = "Συντήρηση";
+
+/* MacOS: quit application button in custom status menu */
+"_quit" = "Έξοδος";
+
+/* MacOS: alert show before quitting app if VPN is connected */
+"_quit_warning" = "Η έξοδος από την εφαρμογή θα αποσυνδέσει την ενεργή συνεδρία VPN. Θέλετε να συνεχίσετε;";
+
+/* Common word */
+"_enabled" = "Ενεργοποιημένο";
+
+/* Common word */
+"_enable" = "Ενεργοποίηση";
+
+/* Common word */
+"_disabled" = "Απενεργοποιημένο";
+
+/* Button in some alerts */
+"_disable" = "Απενεργοποίηση";
+
+/* Button in Kill switch error alert */
+"_report" = "Αναφορά";
+
+/* Button in Kill switch error alert */
+"_ignore" = "Αγνόηση";
+
+"_continue" = "Συνέχεια";
+
+/* Button in some alerts */
+"_show_instructions" = "Εμφάνιση Οδηγιών";
+
+/* iOS: quick connect widget */
+"_network_unreachable" = "Απρόσιτο Δίκτυο";
+
+/* Title in no internet alert */
+"_not_connected_to_the_internet" = "Δεν είναι δυνατή η δημιουργία σύνδεσης VPN. Δεν είστε συνδεδεμένοι στο Διαδίκτυο.";
+
+/* MacOS: alert before disconnection on protocol and/or SecureCore state change */
+"_vpn_connection_active" = "Ενεργή Σύνδεση VPN";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (title) */
+"_vpn_protocol_not_supported_title" = "Το πρωτόκολλο VPN δεν υποστηρίζεται";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (text) */
+"_vpn_protocol_not_supported_text" = "Το πρωτόκολλο VPN δεν είναι διαθέσιμο για τη σύνδεση που έχετε επιλέξει. Για να συνδεθείτε, δοκιμάστε να αλλάξετε το πρωτόκολλο ή το διακομιστή.";
+
+/* iOS: button in settings screen */
+"_log_out" = "Αποσύνδεση";
+
+/* iOS: Logout alert */
+"_log_out_warning" = "Κάνοντας αποσύνδεση θα τερματιστεί η συνεδρία σύνδεσης VPN.";
+
+/* MacOS: Logout alert */
+"_log_out_warning_long" = "Η έξοδος από την εφαρμογή θα αποσυνδέσει την ενεργή συνεδρία VPN. Θέλετε να συνεχίσετε;";
+
+/* Warning text that changing the VPN protocol will require the current VPN session to be disconnected */
+"_change_protocol_disconnect_warning" = "Αλλάζοντας πρωτόκολλα θα τερματιστεί η τρέχουσα σύνδεση σας στο VPN.";
+
+/* Slogan text under the logo in may places in iOS and MacOS apps */
+"_loading_screen_slogan" = "Ασφαλές Διαδίκτυο Οπουδήποτε";
+
+/* Main mac app menu item */
+"_report_an_issue" = "Αναφορά προβλήματος...";
+
+/* Main app menu; User with \Proton VPN\ inside the same main menu as a name for item that opens help page. */
+"_help" = "Βοήθεια";
+
+/* MacOS: link in login screen */
+"_learn_more" = "Μάθετε περισσότερα";
+
+/* iOS: Status view */
+"_ip" = "IP";
+
+/* Common word */
+"_close" = "Κλείσιμο";
+
+/* Changing settings title */
+"_change_settings" = "Αλλαγή ρυθμίσεων";
+
+/* Suggest the user to upgrade account for new features */
+"_get_plus_for_feature" = "Αποκτήστε το Proton VPN Plus για να ξεκλειδώσετε αυτό και άλλες δυνατότητες.";
+
+/* Display more information */
+"_more_info" = "Μάθετε περισσότερα";
+
+/* Display less information */
+"_less_info" = "Λιγότερες Πληροφορίες";
+
+/* Text addressing to contact costumer support on several sites of the app */
+"_contact_our_support" = "Επικοινωνήστε με την υποστήριξη";
+
+"_turn_on" = "Ενεργοποίηση";
+
+"_not_now" = "Όχι τώρα";
+
+"_allow" = "Να επιτραπεί";
+
+/* %@ is an IP address e.g. IP: 123.45.67.890 */
+"_ip_value" = "IP: %@";
+
+/* %@ is an IP address e.g. Public IP: 123.45.67.890 */
+"_public_ip" = "Δημόσια IP: %@";
+
+/* Several places in both iOS and Mac apps */
+"_quick_connect" = "Γρήγορη Σύνδεση";
+
+/* Title of the change server button */
+"_change_server" = "Αλλαγή διακομιστή";
+
+/* Used in many places in MacOS app */
+"_secure_core" = "Secure Core";
+
+/* Used in MacOS app for Secure core button in quick settings to turn on */
+"_secure_core_status_on" = "Secure Core ενεργοποιημένο";
+
+/* Used in MacOS app for Secure core button in quick settings to turn off */
+"_secure_core_status_off" = "Secure Core απενεργοποιημένο";
+
+/* %@ is a country e.g. Secure Core Switzerland */
+"_secure_core_country" = "Secure Core %@";
+
+/* Profile create/edit menu */
+"_country" = "Χώρα";
+
+"_show_protonvpn" = "Εμφάνιση Proton VPN";
+
+/* Main mac app menu item */
+"_clear_application_data" = "Εκκαθάριση Δεδομένων Εφαρμογής";
+
+/* Main mac app menu item */
+"_system_extension_tutorial_menu_item" = "Εκμάθηση Συστήματος Προέκτασης";
+
+/* MacOS: connecting overlay */
+"_preparing_connection" = "Έλεγχος διαθεσιμότητας διακομιστή";
+
+/* iOS: main button in tabbar during connecting to vpn phase */
+"_connecting" = "Γίνεται σύνδεση";
+
+"_connectingDotDotDot" = "Γίνεται σύνδεση...";
+
+/* iOS: countries list section header */
+"_countries_free" = "Δωρεάν χώρες";
+
+/* iOS: countries list section header */
+"_countries_premium" = "Χώρες προνομίων";
+
+/* MacOS: connecting overlay. %@ is a failure or timeout e.g. Connecting failed */
+"_connecting_vpn" = "Γίνεται σύνδεση %@";
+
+/* MacOS: connecting overlay. %@ is a country followed by a server e.g. Connecting to Switzerland CH#1. iOS: String in connection status screen. %@ is a country followed by `>> second country` in case it is a connection with SecureCore */
+"_connecting_to" = "Σύνδεση σε %@";
+
+"_reconnecting_to" = "Επανασύνδεση σε %@";
+
+/* iOS status view */
+"_connected_to" = "Συνδεδεμένο με";
+
+/* macOS: Text on connection overlay shown after connection timed out */
+"_connection_timed_out" = "Λήξη χρονικού ορίου σύνδεσης";
+
+/* Text that should be bold in _connection_timed_out string */
+"_connection_timed_out_bold" = "λήξη χρόνου";
+
+/* %@ is a country followed by a server e.g. Connected to Switzerland CH#1 */
+"_connected_to_vpn" = "Συνδεδεμένο σε %@";
+
+/* iOS: connection bar; Main mac app menu item; */
+"_not_connected" = "Μη Συνδεδεμένο";
+
+/* macOS overlay when reconnecting & text in main window */
+"_you_are_not_protected" = "Δεν είστε προστατευμένοι";
+
+/* macos header title when authentication is needed */
+"_header_auth_required" = "Απαιτείται ταυτοποίηση";
+
+/* macos header subtitle when authentication is needed */
+"_header_vpn_traffic_blocked" = "Η κίνηση VPN αποκλείεται μέχρι να ταυτοποιηθήτε.";
+
+/* MacOS: button in connecting overlay */
+"_try_again" = "Δοκιμάστε ξανά";
+
+"_try_again_without_killswitch" = "Απενεργοποιήστε τη λειτουργία kill switch και προσπαθήστε ξανά";
+
+/* Button in some alerts */
+"_retry" = "Επανάληψη";
+
+/* iOS: section header in countries list */
+"_free_servers" = "Δωρεάν διακομιστές";
+
+/* iOS: section header in countries list */
+"_plus_servers" = "Διακομιστές Plus";
+
+/* iOS: section header in countries list */
+"_test_servers" = "Διακομιστές TEST";
+
+/* MacOS: connecting overlay */
+"_initializing_connection" = "Εκκίνηση Σύνδεσης...";
+
+/* MacOS: connecting overlay */
+"_successfully_connected" = "Συνδέθηκε με Επιτυχία";
+
+/* MacOS: connecting overlay */
+"_failed" = "απέτυχε";
+
+/* Connection error translation. iOS quick connect widget: text shown on error. */
+"_connection_failed" = "Η Σύνδεση Απέτυχε";
+
+/* iOS status view */
+"_security" = "Ασφάλεια";
+
+/* iOS status view */
+"_session_time" = "Διάρκεια Συνεδρίας";
+
+/* iOS status view */
+"_location" = "Τοποθεσία";
+
+/* iOS status view */
+"_city" = "Πόλη";
+
+/* iOS status view */
+"_technical_details" = "Τεχνικές Λεπτομέρειες";
+
+/* Main mac app menu item */
+"_open_app_to_log_in" = "Εμφάνιση του Proton VPN για σύνδεση...";
+
+/* Main mac app menu item */
+"_upgrade_to_plus" = "Αναβάθμιση σε Plus";
+
+/* Main mac app menu item */
+"_upgrade_for_secure_core" = "για χρήση Secure Core";
+
+"_switch_side_button_on" = "ΑΝΟΙΚΤΟ";
+
+"_switch_side_button_off" = "ΚΛΕΙΣΤΟ";
+
+/* MacOS: shown when connection timed out and user has problematic setup involving ikev2 and kill switch on */
+"_timeout_ks_ike_descritpion" = "Μια άλλη εφαρμογή ενδέχεται να παρεμβαίνει στη λειτουργία kill switch. Για να διορθώσετε αυτό το πρόβλημα, μεταβείτε στο πρωτόκολλο OpenVPN ή απενεργοποιήστε τη λειτουργία kill switch και προσπαθήστε ξανά.";
+
+/* Free tier plan title */
+"free_tier_plan_title" = "Proton VPN Δωρεάν";
+
+/* Disconnect notification */
+"_kill_switch_blocking_connection" = "Το Kill switch μπλοκάρει όλες τις συνδέσεις";
+
+/* Disconnect notification */
+"_always_on_will_reconnect" = "Το Πάντα-ενεργό VPN θα σας επανασυνδέσει αυτόματα";
+
+/* Subtitle of the Notification shown with the port number */
+"_port_forwarding_info_subtitle" = "Ενεργός αριθμός θύρας: %@";
+
+/* Explanation of the Notification about port forwarding */
+"_port_forwarding_info_body" = "Πηγαίνετε στον πελάτη torrent ή την εφαρμογή P2P και εισαγάγετε αυτόν τον αριθμό.";
+
+/* Copy button in the Notification about port forwarding */
+"_port_forwarding_info_copy_button" = "Αντιγραφή";
+
+/* Subtitle of the Notification shown when a port mapping request failed */
+"_port_forwarding_error_subtitle" = "Δεν είναι δυνατή η ανάκτηση ενεργού αριθμού θύρας";
+
+/* Explanation of the Notification about a failed port mapping request */
+"_port_forwarding_error_body" = "Κάντε επανεκκίνηση της σύνδεσής σας και δοκιμάστε ξανά. Εάν αυτό δεν λειτουργεί, δοκιμάστε έναν διαφορετικό διακομιστή.";
+
+/* MacOS: About window title */
+"_about" = "Σχετικά";
+
+/* iOS setting: after this word actual version and build number are appended */
+"_version" = "Έκδοση";
+
+/* MacOS: About window */
+"_version_current" = "Τρέχουσα έκδοση:";
+
+/* MacOS: About window */
+"_release_date" = "Ημερομηνία κυκλοφορίας:";
+
+/* MacOS: About window */
+"_changelog" = "Αρχείο αλλαγών";
+
+/* MacOS: About window */
+"_acknowledgements" = "Ευχαριστίες";
+
+/* Used in sign-in, sign-up and in settings */
+"_username" = "Όνομα χρήστη";
+
+/* Used in sign-in, sign-up */
+"_password" = "Κωδικός";
+
+/* Sign-up form */
+"_password_confirm" = "Επιβεβαίωση κωδικού πρόσβασης";
+
+/* Show/hide password switch */
+"_show" = "ΕΜΦΑΝΙΣΗ";
+
+/* Show/hide password switch */
+"_hide" = "ΑΠΟΚΡΥΨΗ";
+
+/* MacOS: Login button */
+"_login" = "Σύνδεση";
+
+/* iOS: Login button in several places */
+"_log_in" = "Είσοδος";
+
+/* MacOS: label in login and settings screens */
+"_remember_login" = "Απομνημόνευση Εισόδου";
+
+/* MacOS: label in login and settings screens */
+"_start_on_boot" = "Έναρξη κατά την εκκίνηση";
+
+/* MacOS: button in login screen */
+"_create_account" = "Δημιουργία Λογαριασμού";
+
+/* MacOS: button in login screen */
+"_need_help" = "Χρειάζεστε Βοήθεια;";
+
+/* MacOS: button in login screen */
+"_reset_password" = "Επαναφορά Κωδικού";
+
+/* MacOS: button in login screen */
+"_common_issues" = "Συνήθη προβλήματα εισόδου";
+
+/* MacOS: button in login screen */
+"_forgot_username" = "Ξέχασα το Όνομα Χρήστη";
+
+/* MacOS: generic failure message for SSO login */
+"_sso_login_failure" = "Αποτυχία σύνδεσης με SSO. Παρακαλούμε προσπαθήστε ξανά.";
+
+/* iOS: button in login screen */
+"_forgot_password" = "Ξεχάσατε τον Κωδικό;";
+
+/* iOS: button in login and onboarding screens */
+"_sign_up" = "Εγγραφή";
+
+/* MacOS: alert shown during login if already connected to VPN */
+"_warning_vpn_session_is_active" = "Η συνεδρία ενός άλλου χρήστη Proton VPN, είναι ενεργή σε αυτήν τη συσκευή. Η συνέχιση της διαδικασίας σύνδεσης θα προκαλέσει τη λήξη της τρέχουσας συνεδρίας. Θέλετε να συνεχίσετε;";
+
+/* iOS: placeholder for email field in signup and email verification screens */
+"_enter_email_address" = "Εισάγετε την διεύθυνση email σας";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_country_code_placeholder" = "Κωδικός";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_number_placeholder" = "Εισάγετε αριθμό τηλεφώνου";
+
+/* iOS: title of phone country code selection screen */
+"_select_phone_country_code" = "Επιλέξτε Κωδικό Χώρας";
+
+/* iOS: placeholder in phone country code selection screen */
+"_search_phone_country_code_placeholder" = "Αναζήτηση χώρας";
+
+/* iOS: button for switching from sign-up to sign-in screen */
+"_already_have_account" = "Έχω ήδη ένα λογαριασμό";
+
+/* iOS: Button in email verification screen */
+"_get_verification_email" = "Λάβετε email επαλήθευσης";
+
+/* iOS: Button in SMS verification screen */
+"_get_verification_sms" = "Λάβετε SMS επαλήθευσης";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option" = "Επιλέξτε μια επιλογή επαλήθευσης για να προχωρήσετε:";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option_top_message" = "Για να αποτρέψουμε την κατάχρηση, θα πρέπει να επαληθεύσετε ότι είστε άνθρωπος.";
+
+/* iOS: human verification option select button */
+"_use_captcha_verification" = "Επαλήθευση με CAPTCHA";
+
+/* iOS: human verification option select button */
+"_use_other_email_address" = "Επαλήθευση με email";
+
+"_use_sms_verification" = "Επαλήθευση με SMS";
+
+/* iOS: human verification option select button */
+"_request_invitation" = "Ζητήστε χειροκίνητη ενεργοποίηση";
+
+/* iOS: placeholder for code in human verification code form */
+"_enter_verification_code" = "123 456";
+
+/* iOS: button in human verification code form */
+"_submit_verification_code" = "Υποβολή";
+
+/* iOS: button in human verification code form */
+"_resend_no_code" = "Δεν λάβατε τον κωδικό;";
+
+/* iOS: button in human verification code form */
+"_resend_code" = "Ζητήστε νέο κωδικό";
+
+/* iOS: message after human verification code resending */
+"_resend_success" = "Ζητήθηκε νέος κωδικός";
+
+/* iOS: link inside text under sign-up form */
+"_terms_and_conditions" = "Όροι και Προϋποθέσεις";
+
+/* iOS: text under sign-up form. %@1 is a link with a title of 'Terms and Conditions'; %@2 is a link with a title of 'Privacy Policy' */
+"_terms_and_conditions_disclaimer" = "Χρησιμοποιώντας το Proton VPN, συμφωνείτε με\n%1$@ και %2$@";
+
+/* iOS: link inside text under sign-up form */
+"_privacy_policy" = "Πολιτική Απορρήτου";
+
+/* iOS: text in human verification code form */
+"_verification_instructions" = "Σας έχει σταλεί ένας κωδικός επαλήθευσης, παρακαλώ πληκτρολογήστε τον παρακάτω.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete" = "Η Εγκατάσταση Ολοκληρώθηκε";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_free" = "Τώρα έχετε εγγραφεί για ένα δωρεάν πρόγραμμα Proton VPN. Για να ξεκινήσετε, απολαύστε δωρεάν τις επτά ημέρες του πακέτου Proton VPN Plus.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_plus" = "Η αγορά σας ήταν επιτυχής. Το πλάνο σας Proton VPN Plus είναι τώρα ενεργό.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_title" = "Προστατεύστε τον εαυτό σας online";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_text" = "Το Proton VPN είναι αφοσιωμένο στην προστασία και το σεβασμό του απορρήτου σας. Είναι η κυρίαρχη πολιτική μας να συλλέγουμε όσο το δυνατόν λιγότερα δεδομένα χρήστη για να εξασφαλίσουμε μια ιδιωτική και ανώνυμη εμπειρία χρήστη κατά τη χρήση της Εφαρμογής, συγκεκριμένα:\n\n%@ - για να συνδεθείτε, να σας βοηθήσουμε να ανακτήσετε έναν χαμένο κωδικό πρόσβασης και να στείλουμε σημαντικές ενημερώσεις υπηρεσιών.\n\n%@ - μόνο για αναφορές σφαλμάτων.\n\nΗ Εφαρμογή Proton VPN δεν επεξεργάζεται άλλες πληροφορίες χρήστη εκτός από αυτά τα δεδομένα. Δεν καταγράφουμε τη διαδικτυακή σας δραστηριότητα ούτε οποιαδήποτε προσωπική πληροφορία που μπορεί να αναγνωριστεί. Όλα τα δεδομένα που αναφέρονται παραπάνω αποθηκεύονται και επεξεργάζονται στο σύστημα της Proton VPN, χωρίς να έχει ποτέ πρόσβαση σε αυτά κανένας τρίτος.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_user_details" = "Όνομα χρήστη, διεύθυνση email";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_device_details" = "Μοντέλο και έκδοση λειτουργικού συστήματος της συσκευής σας";
+
+/* iOS: data disclaimer screen button */
+"_data_disclaimer_agree" = "Αποδοχή & Συνέχεια";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_show" = "Εμφάνιση χάρτη";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_hide" = "Απόκρυψη χάρτη";
+
+/* Description shown together with server info icon */
+"_tor_description" = "Συνδέεται με το δίκτυο TOR";
+
+/* Description shown together with server info icon */
+"_p2p_description" = "Υποστηρίζει κίνηση P2P";
+
+/* Description shown together with server info icon */
+"_premium_description" = "Διακομιστής προνομίων";
+
+/* Used for SecureCore connection labels. %@ is a country e.g. via Switzerland */
+"_via_country" = "μέσω %@";
+
+/* Used for SecureCore connection labels when connecting to the fastest country. */
+"_via_secure_core" = "μέσω Secure Core";
+
+/* Used for SecureCore connection labels when connecting to a random country. */
+"_random_via_secure_core" = "Τυχαία μέσω Secure Core";
+
+/* Used in several places in iOS to make SecureCore server description, similar to 'viaCountry' translation */
+"_via" = "μέσω";
+
+/* Server load percentage, shown in the sidebar header when connected to a server. Also shown in the tooltip when hovering over a server load icon in the sidebar country list. %@ is a placeholder for the numeric percentage value. */
+"_server_load_percentage" = "%@%% Φορτίο";
+
+/* iOS: Home screen title, tab bar item title; MacOS: TabBar tab title; */
+"_home" = "Αρχική";
+
+/* iOS: Countries screen title, tab bar item title; MacOS: TabBar tab title; */
+"_countries" = "Χώρες";
+
+"_no_servers_to_show" = "Αυτήν τη στιγμή δεν υπάρχουν διακομιστές που να εμφανίζονται εδώ.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_plan_does_not_include_secure_core" = "Το πακέτο σας δεν περιλαμβάνει τη λειτουργία Secure Core.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_learn_more_about_secure_core" = "Μάθετε περισσότερα για το Secure Core";
+
+/* MacOS: placeholder for country search */
+"_search_for_country" = "Αναζήτηση για χώρα";
+
+/* MacOS: secure core tooltip */
+"_secure_core_info" = "Παρέχει επιπρόσθετη προστασία ενάντια στην έκθεση του διακομιστή VPN, δρομολογώντας την κίνηση μέσω του Δικτύου Secure Core";
+
+/* Text in warning screen before actions that will disconnect VPN */
+"_view_toggle_will_cause_disconnect" = "Η εναλλαγή του Secure Core θα τερματίσει την τρέχουσα σύνδεσή σας.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and a Secure Core server exists in the currently-connected country */
+"_view_toggle_on_reconnect_same_country" = "Ενεργοποιώντας το Secure Core θα τερματιστεί η τρέχουσα σύνδεσή σας και θα γίνει προσπάθεια επανασύνδεσης στην ίδια χώρα.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and no Secure Core server exists in the currently-connected country (fallback). %@ is the localized country name. */
+"_view_toggle_on_reconnect_fastest_fallback" = "Το Secure Core δεν είναι διαθέσιμο σε %@. Το VPN σας θα επανασυνδεθεί διαμέσου του ταχύτερου διαθέσιμου διακομιστή Secure Core.";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_load" = "Φορτίο Διακομιστή:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_ip" = "IP Διακομιστή:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_auto_assigned" = "Εκχωρήθηκε αυτόματα";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_premium_server" = "Διακομιστής προνομίων";
+
+/* MacOS profile form: feature selection value */
+"_standard" = "Τυπικό";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_p2p" = "P2P";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_tor" = "TOR";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_p2p_server" = "Διακομιστής P2P";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_tor_server" = "Διακομιστής Tor";
+
+/* MacOS Profiles Overview: Table column header */
+"_profile" = "Προφίλ";
+
+/* MacOS: menu item, profiles window main header, sidebar tab title; iOS: Profiles screen title and tabbar item title; */
+"_profiles" = "Προφίλ";
+
+/* iOS: table header section in profiles screen */
+"_recommended" = "Προτεινόμενο";
+
+/* iOS: table header section in profiles screen */
+"_my_profiles" = "Το προφίλ μου";
+
+/* Button */
+"_save_as_profile" = "Αποθήκευση ως προφίλ";
+
+/* Button */
+"_delete_profile" = "Διαγραφή προφίλ";
+
+/* iOS: Success message on profile deletion */
+"_profile_deleted_successfully" = "Το προφίλ έχει διαγραφεί";
+
+/* iOS: Error message if profile can't be deleted */
+"_profile_deletion_failed" = "Το προφίλ δε μπόρεσε να διαγραφεί";
+
+/* MacOS: Buttons in several places; iOS: profile creation screen title */
+"_create_new_profile" = "Δημιουργία Προφίλ";
+
+/* MacOS: button in profiles tab in main window */
+"_manage_profiles" = "Διαχείριση Προφίλ";
+
+/* MacOS: profiles window title */
+"_profiles_overview" = "Επισκόπηση προφίλ";
+
+/* iOS: success message after profile is saved */
+"_profile_created_successfully" = "Αποθηκεύτηκε νέο Προφίλ";
+
+/* iOS: failure message after profile is saved */
+"_profile_creation_failed" = "Το προφίλ δε μπόρεσε να δημιουργηθεί";
+
+/* iOS: success message after profile is saved */
+"_profile_edited_successfully" = "Το προφίλ ενημερώθηκε";
+
+/* MacOS menu item; MacOS Edit tab title; */
+"edit_menu_title" = "Επεξεργασία";
+
+/* MacOS menu item; MacOS cut item title; */
+"cut_menu_title" = "Αποκοπή";
+
+/* MacOS menu item; MacOS copy item title; */
+"copy_menu_title" = "Αντιγραφή";
+
+/* MacOS menu item; MacOS paste item title; */
+"paste_menu_title" = "Επικόλληση";
+
+/* MacOS menu item; MacOS delete item title; */
+"delete_menu_title" = "Διαγραφή";
+
+/* MacOS menu item; MacOS select item title; */
+"select_all_menu_title" = "Επιλογή όλων";
+
+/* MacOS menu item; MacOS Profiles tab title; */
+"_overview" = "Επισκόπηση";
+
+/* MacOS Profiles Overview: Table column header; MacOS Settings Tab title; */
+"_connection" = "Σύνδεση";
+
+/* MacOS Profiles Overview: Table header for buttons column */
+"_action" = "Ενέργεια";
+
+/* Used for both profile description when fastest server option is selected and Plan speed description */
+"_fastest" = "Γρηγορότερο";
+
+/* Profile create/change form */
+"_fastest_available_server" = "Ο Γρηγορότερος διαθέσιμος διακομιστής";
+
+/* iOS: Predefined profile with fastest connection */
+"_fastest_connection" = "Γρηγορότερο";
+
+/* Profile create/change form and other places describing profile */
+"_random" = "Τυχαίο";
+
+/* Profile create/change form */
+"_random_available_server" = "Τυχαίος διαθέσιμος διακομιστής";
+
+/* iOS: Predefined profile with random server */
+"_random_connection" = "Τυχαίο";
+
+/* Profile create/change form */
+"_different_server_each_time" = "Διαφορετικός διακομιστής κάθε φορά";
+
+/* Text used when no active server information is available */
+"_no_description_available" = "Δεν υπάρχει διαθέσιμη περιγραφή";
+
+"_create_profile" = "Δημιουργία Προφίλ";
+
+/* Profile create/change form */
+"_profile_settings" = "Ρυθμίσεις προφίλ";
+
+/* Profile create/change form */
+"_connection_settings" = "Ρυθμίσεις σύνδεσης";
+
+/* Profile create/change form */
+"_name" = "Όνομα";
+
+/* Profile create/change form */
+"_enter_profile_name" = "Εισάγετε Όνομα Προφίλ";
+
+/* Profile create/change form */
+"_color" = "Χρώμα";
+
+"_feature" = "Χαρακτηριστικό";
+
+/* Profile create/change form */
+"_use_secure_core" = "Secure Core";
+
+/* Profile create/change form */
+"_select_country" = "Επιλογή Χώρας";
+
+/* Profile create/change form */
+"_server" = "Διακομιστής";
+
+/* Profile create/change form */
+"_select_server" = "Επιλογή Διακομιστή";
+
+/* Error in profile create/change form */
+"_profile_name_is_required" = "Παρακαλώ εισάγετε ένα όνομα";
+
+/* Error in profile create/change form */
+"_profile_name_is_too_long" = "Το μέγιστο μήκος, ονόματος προφίλ, είναι 25 χαρακτήρες";
+
+/* Error when user hasn't selected profile country */
+"_country_selection_is_required" = "Παρακαλούμε επιλέξτε μια χώρα";
+
+/* Error when user hasn't selected profile server */
+"_server_selection_is_required" = "Παρακαλώ επιλέξτε ένα διακομιστή";
+
+"_profile_name_needs_to_be_unique" = "Υπάρχει ήδη προφίλ με αυτό το όνομα";
+
+/* MacOS: profile creation cancel alert text */
+"_current_selection_will_be_lost" = "Συνεχίζοντας, η τρέχουσα επιλογή θα χαθεί. Θέλετε να συνεχίσετε;";
+
+/* iOS: new profkle can't be created because not all required fields are filled */
+"_check_if_fields_present" = "Παρακαλώ ελέγξτε εάν έχουν συμπληρωθεί όλα τα πεδία";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_header" = "Διαγραφή Προφίλ";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_warning" = "Το προφίλ θα διαγραφεί οριστικά. Θέλετε να συνεχίσετε;";
+
+/* iOS: new profile screen */
+"_select_profile_color" = "Επιλογή χρώματος προφίλ";
+
+/* Plan speed */
+"_plan_speed_medium" = "Μέτρια ταχύτητα";
+
+/* Plan speed */
+"_plan_speed_high" = "Υψηλή ταχύτητα";
+
+"_plan_speed_fastest" = "Μεγαλύτερη δυνατή ταχύτητα";
+
+/* Unknown error that has no better description */
+"_error_internal_error" = "Εσωτερικό σφάλμα API";
+
+/* VPN session is active error */
+"_error_vpn_session_is_active" = "Η συνεδρία Proton VPN είναι ενεργή";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_missing" = "Δεν υπάρχουν διαπιστευτήρια χρήστη. Δεν είναι δυνατή η πρόσβαση";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_expired" = "Τα διαπιστευτήρια χρήστη έχουν λήξει. Παρακαλούμε συνδεθείτε";
+
+/* VPN credentials can't be loaded error */
+"_error_vpn_credentials_missing" = "Τα διαπιστευτήρια VPN λείπουν από την κλειδοθήκη (keychain)";
+
+/* Human validation failed */
+"_error_user_failed_human_validation" = "Δεν μπορέσαμε να επαληθεύσουμε ότι είστε άνθρωπος. Δοκιμάστε ξανά ή αγοράστε ένα πακέτο premium.";
+
+/* Error decoding an object */
+"_error_decode" = "Απέτυχε η αποκωδικοποίηση αρχειοθετημένων δεδομένων στην κλάση: %@";
+
+/* Internal application error */
+"_error_email_verification_disabled" = "Η επαλήθευση E-mail έχει τεθεί προσωρινά εκτός λειτουργίας";
+
+/* Error writing to system keychain */
+"_error_keychain_write" = "Το Proton δεν μπόρεσε να επικοινωνήσει με τη συσκευή σας. Παρακαλούμε δοκιμάστε ξανά αργότερα.";
+
+/* Error try to restore user from the session */
+"_error_fetch_session" = "Δεν είναι δυνατή η εύρεση του χρήστη από τη συνεδρία";
+
+/* Network error */
+"_ne_request_timed_out" = "Η Αίτηση δικτύου έληξε";
+
+/* Network error */
+"_ne_unable_to_connect_to_host" = "Η υπηρεσία δεν είναι προσβάσιμη";
+
+/* Network error */
+"_ne_network_connection_lost" = "Η Σύνδεση δικτύου χάθηκε";
+
+/* Network error */
+"_ne_not_connected_to_the_internet" = "Δεν είναι συνδεδεμένο στο Διαδίκτυο";
+
+/* Network error */
+"_ne_couldnt_reach_server" = "Δεν ήταν δυνατή η πρόσβαση στους διακομιστές Proton";
+
+/* General title for several error alerts */
+"_error_unknown_title" = "Άγνωστο σφάλμα";
+
+/* Delinquent user alert */
+"_delinquent_user_title" = "Ανεξόφλητο υπόλοιπο";
+
+/* Delinquent user alert */
+"_delinquent_user_description" = "Ο λογαριασμός σας έχει μια εκπρόθεσμη πληρωμή. Παρακαλώ πληρώστε όλα τα εκπρόθεσμα ποσά στο account.protonvpn.com";
+
+/* Generic sign in error */
+"_error_sign_in_again" = "Λυπούμαστε, κάτι πήγε στραβά. Παρακαλούμε συνδεθείτε ξανά.";
+
+"_p2p_detected_popup_title" = "Η κίνηση P2P δεν επιτρέπεται σε αυτόν τον διακομιστή";
+
+"_p2p_detected_popup_body" = "Η σύνδεση σας έχει απενεργοποιηθεί επειδή χρησιμοποιείτε διακομιστές που δεν υποστηρίζουν κίνηση από χρήστες P2P. Το P2P δεν υποστηρίζεται σε δωρεάν διακομιστές ή διακομιστές με αριθμό 100 ή μεγαλύτερο αυτού.";
+
+"_p2p_forwarded_popup_title" = "Η σύνδεση επαναδρομολογήθηκε";
+
+/* Under maintenance alert */
+"_server_under_maintenance" = "Διακομιστής υπό συντήρηση";
+
+/* macOS: plan upgrade required alert */
+"_upgrade_plan_to_access_server" = "Λυπούμαστε, αυτός ο διακομιστής δεν είναι διαθέσιμος για το πακέτο συνδρομής σας. Εάν θέλετε να αποκτήσετε πρόσβαση σε περισσότερους διακομιστές, εξετάστε την αναβάθμιση της συνδρομής σας.";
+
+/* Under maintenance alert */
+"_all_servers_in_country_under_maintenance" = "Όλοι οι διακομιστές σε αυτήν τη χώρα βρίσκονται υπό συντήρηση. Παρακαλώ συνδεθείτε σε άλλη χώρα.";
+
+"_all_servers_in_city_under_maintenance" = "Όλοι οι διακομιστές αυτής της πόλης βρίσκονται υπό συντήρηση. Παρακαλούμε συνδεθείτε σε άλλη πόλη.";
+
+"_all_servers_in_state_under_maintenance" = "Όλοι οι διακομιστές αυτής της πολιτείας βρίσκονται υπό συντήρηση. Παρακαλούμε συνδεθείτε σε άλλη πολιτεία.";
+
+"_all_servers_in_gateway_under_maintenance" = "Όλοι οι διακομιστές σε αυτήν την πύλη βρίσκονται υπό συντήρηση.";
+
+"_unsecure_wifi" = "Εντοπίστηκε μη ασφαλής σύνδεση WiFi";
+
+"_unsecure_wifi_learn_more" = "Μάθετε Περισσότερα";
+
+"_unsecure_wifi_title" = "Εντοπίστηκε μη ασφαλές WiFi";
+
+"_maintenance_on_server_detected_title" = "Ο διακομιστής VPN βρίσκεται σε συντήρηση";
+
+"_maintenance_on_server_detected_subtitle" = "Ο διακομιστής στον οποίο συνδεθήκατε βρίσκεται σε συντήρηση";
+
+"_maintenance_on_server_detected_description" = "Σας επανασυνδέουμε στον ταχύτερο διαθέσιμο διακομιστή.";
+
+/* MacOS: Body of alert shown when user changed some settings and connection has to be re-established */
+"_reconnect_on_settings_change_body" = "Πρέπει να γίνει επανεκκίνηση της σύνδεσης σας για να εφαρμόσετε αυτή την αλλαγή.";
+
+/* Under maintenance alert */
+"_country_servers_under_maintenance" = "%@ διακομιστές υπό συντήρηση";
+
+/* Under maintenance alert */
+"_all_servers_in_profile_under_maintenance" = "Ο/Οι διακομιστής/ές του προφίλ βρίσκονται υπό συντήρηση";
+
+/* Under maintenance alert */
+"_all_servers_under_maintenance" = "Όλοι οι διακομιστές βρίσκονται υπό συντήρηση. Αυτό συνήθως σημαίνει πως είτε υπάρχουν τεχνικές δυσκολίες από την πλευρά του Proton VPN, είτε το δίκτυό σας είναι περιορισμένο.";
+
+"_p2p_forwarded_popup_body" = "Η σύνδεση σας έχει επαναδρομολογηθεί αυτόματα μέσω άλλου διακομιστή, επειδή ορισμένοι διακομιστές δεν υποστηρίζουν κυκλοφορία P2P. Αυτό μπορεί να μειώσει την ταχύτητα σύνδεσης. Χρησιμοποιήστε διακομιστές με την ετικέτα P2P για να αποφύγετε την επαναδρομολόγηση.";
+
+"_p2p_forwarded_popup_body_p1" = "Η σύνδεσή σας έχει επαναδρομολογηθεί αυτόματα μέσω άλλου διακομιστή, επειδή ορισμένοι διακομιστές δεν υποστηρίζουν κυκλοφορία P2P. Αυτό μπορεί να μειώσει την ταχύτητα σύνδεσης. Χρησιμοποιήστε διακομιστές με το";
+
+"_p2p_forwarded_popup_body_p2" = "εικονίδιο για να αποφύγετε την επαναδρομολόγηση της κίνησης.";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_title" = "Σφάλμα σύνδεσης";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_body" = "Η συσκευή σας απέτυχε να τερματίσει μια προηγούμενη συνεδρία VPN. Θα χρειαστεί να κάνετε επανεκκίνηση της συσκευής προκειμένου να μπορέσετε να δημιουργήσετε μια νέα σύνδεση VPN.";
+
+"_update_required" = "Απαιτείται ενημέρωση";
+
+"_update_required_no_longer_supported" = "Αυτή η έκδοση του Proton VPN δεν υποστηρίζεται πλέον, ενημερώστε την εφαρμογή για να συνεχίσετε να τη χρησιμοποιείτε.";
+
+/* Secondary button title in the App update required alert  */
+"_update_required_support" = "Επικοινωνήστε με την υποστήριξη";
+
+/* Primary button title in the App update required alert  */
+"_update_required_update" = "Ενημέρωση";
+
+"_invalid_refresh_token_please_login" = "Πάει καιρός από την τελευταία φορά που χρησιμοποιήσατε την εφαρμογή Proton VPN. Παρακαλούμε εισέλθετε ξανά.";
+
+"_error_mitm_title" = "Μη διασφαλισμένη σύνδεση";
+
+"_error_mitm_description" = "Η επαλήθευση του πιστοποιητικού TLS απέτυχε όταν προσπαθήσατε να συνδεθείτε στο API του Proton VPN. Η τρέχουσα σύνδεση στο Internet μπορεί να παρακολουθείται. Για να διατηρήσουμε τα δεδομένα σας ασφαλή, αποτρέπουμε την πρόσβαση της εφαρμογής στο Proton VPN API.\nΓια να συνδεθείτε ή να αποκτήσετε πρόσβαση στο λογαριασμό σας, μεταβείτε σε ένα νέο δίκτυο και προσπαθήστε να συνδεθείτε ξανά.";
+
+"_error_mitm_vpn_description" = "Η επαλήθευση πιστοποιητικού TLS απέτυχε κατά την προσπάθεια σύνδεσης με το διακομιστή VPN. Η τρέχουσα σύνδεση σας στο διαδίκτυο μπορεί να παρακολουθείται. Για να διατηρήσουμε τα δεδομένα σας ασφαλή, εμποδίζουμε την εφαρμογή να αποκτήσει πρόσβαση σε αυτόν τον διακομιστή VPN.\nΕπιλέξτε άλλο διακομιστή.";
+
+/* Internal error message when there is a problem with initializing tls and connection cannot be established. */
+"_error_tls_initialisation" = "Σφάλμα προετοιμασίας TLS";
+
+/* Internal error message when there is a problem with server certificate and connection cannot be established. */
+"_error_tls_server_verification" = "Δεν είναι δυνατή η επαλήθευση του πιστοποιητικού διακομιστή.";
+
+/* Mac: neagent help screen. The numbers refer to a text field and button in an image displayed above this text. Final string with filled in variables looks like this: "You may be asked to provide your computer account password\nto connect to the Proton VPN service. If this request appears,\nenter your Mac password (1) and click ‘Always Allow’ (2)." */
+"_neagent_description" = "Ενδέχεται να σας ζητηθεί να δώσετε το δικό σας %@\nγια να συνδεθείτε με την υπηρεσία Proton VPN. Εάν εμφανιστεί αυτό το αίτημα,\nΕισάγετε το %@ %@ και κάντε κλίκ %@ ’ %@.";
+
+/* Mac: neagent help screen */
+"_neagent_password" = "κωδικό πρόσβασης λογαριασμού υπολογιστή";
+
+/* Mac: neagent help screen */
+"_mac_password" = "Κωδικός Mac";
+
+/* Mac: neagent help screen */
+"_neagent_first_step" = "(1)";
+
+/* Mac: neagent help screen name of the Always Allow button the user needs to press in the macOS system dialog asking for account password */
+"_neagent_always_allow" = "Να Επιτρέπεται Πάντα";
+
+/* Mac: neagent help screen */
+"_neagent_second_step" = "(2)";
+
+/* If the app cannot upgrade the user's plan and they must go to the website to upgrade it. Plan upgrade unavailable alert */
+"_upgrade_unavailable_title" = "Αναβάθμιση μη διαθέσιμη στην εφαρμογή";
+
+/* Plan upgrade unavailable alert */
+"_upgrade_unavailable_body" = "Η συνδρομή σας Proton VPN δεν μπορεί να αναβαθμιστεί μέσα από την εφαρμογή, επισκεφθείτε το account.protonvpn.com για αναβάθμιση.";
+
+/* Plan upgrade unavailable alert, with an attached reason. */
+"_upgrade_unavailable_on_testflight" = "Η συνδρομή σας στο Proton VPN δεν μπορεί να αναβαθμιστεί από την έκδοση TestFlight της εφαρμογής, παρακαλούμε επισκεφθείτε το account.protonvpn.com για αναβάθμιση.";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_title" = "Εκκαθάριση δεδομένων εφαρμογής";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_body" = "Όλα τα δεδομένα του Proton VPN θα διαγραφούν και η εφαρμογή θα τερματιστεί. Επιθυμείτε να συνεχίσετε;";
+
+/* iOS: login-screen kill-switch banner action; macOS: killswitch blocking alert button */
+"_kill_switch_disable" = "Απενεργοποίηση";
+
+/* iOS and macOS: Enable kill switch on badly-routed networks */
+"_kill_switch_enable" = "Ενεργοποίηση Kill Switch";
+
+/* MacOS: Settings screen title */
+"_preferences" = "Προτιμήσεις";
+
+/* iOS: Settings screen title and tab title */
+"_settings" = "Ρυθμίσεις";
+
+/* Account tab button in settings window (MacOS and in several modals (both MacOS and iOS */
+"_account" = "Λογαριασμός";
+
+/* Alert title for account deletion error */
+"_account_deletion_error" = "Σφάλμα";
+
+/* iOS: Message explaining that deleting account closes the VPN connection */
+"_account_deletion_connection_warning" = "Η διαγραφή του λογαριασμού σας θα τερματίσει τη συνεδρία σας VPN.";
+
+/* MacOS: General tab in setting window */
+"_general" = "Γενικά";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_type" = "Τύπος λογαριασμού";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_plan" = "Πακέτο Λογαριασμού";
+
+"_manage_subscription_on_web" = "Διαχειριστείτε τη συνδρομή σας στον πίνακα ελέγχου web";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_kill_switch" = "Kill switch";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn on */
+"_kill_switch_status_on" = "Kill switch ενεργοποιημένο";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn off */
+"_kill_switch_status_off" = "Kill switch απενεργοποιημένο";
+
+/* MacOS: Settings -> Connection. Kill switch functionality description. */
+"_kill_switch_tooltip" = "Αποκλείει όλη την κίνηση δικτύου όταν χαθεί η σήραγγα VPN.";
+
+/* iOS: Kill switch settings - header description above the Off/Standard/Advanced options */
+"_kill_switch_header_description" = "Προστατεύει τη διεύθυνση IP σας αποσυνδέοντάς σας από το διαδίκτυο εάν χάσετε τη σύνδεσή σας VPN.";
+
+/* iOS: Kill switch settings - "Off" option title */
+"_kill_switch_mode_off" = "Ανενεργό";
+
+/* iOS: Kill switch settings - "Standard" option title */
+"_kill_switch_mode_standard" = "Τυπικό";
+
+/* iOS: Kill switch settings - "Advanced" option title */
+"_kill_switch_mode_advanced" = "Προχωρημένα";
+
+/* iOS: Kill switch status message when KS isn't protecting a dropped connection (Off, or Standard while disconnected) */
+"_kill_switch_status_exposed" = "Η διεύθυνση IP σας θα μπορεί να εκτεθεί εάν διακοπεί η VPN σύνδεσή σας";
+
+/* iOS: Kill switch settings - status message under the options when Standard is selected and VPN is connected */
+"_kill_switch_status_standard" = "Αν διακοπεί η VPN σύνδεσή σας, θα αποσυνδεθείτε από το διαδίκτυο μέχρι να αποκατασταθεί το VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): blocks all non-VPN traffic */
+"_kill_switch_status_advanced_blocks_all" = "Αποκλείει κάθε πρόσβαση στο διαδίκτυο όταν δεν είστε συνδεδεμένοι στο Proton VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): applies even on intentional disconnect */
+"_kill_switch_status_advanced_applies" = "Η προηγμένη λειτουργία kill switch ισχύει ακόμα και αν αποσυνδεθείτε σκόπιμα από το VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN disconnected): internet disabled to protect IP */
+"_kill_switch_status_advanced_disables_internet" = "Προηγμένο kill switch απενεργοποιεί το διαδίκτυο σας για να προστατεύσει τη διεύθυνση IP σας όταν δεν είστε συνδεδεμένοι στο Proton VPN";
+
+/* iOS: Kill switch confirmation - title when enabling Standard from Off */
+"_kill_switch_enable_standard_title" = "Ενεργοποίηση kill switch;";
+
+/* iOS: Kill switch confirmation - title when enabling Advanced from Off */
+"_kill_switch_enable_advanced_title" = "Ενεργοποίηση μόνιμης λειτουργίας kill switch;";
+
+/* iOS: Kill switch confirmation - title when switching from Standard to Advanced */
+"_kill_switch_switch_advanced_title" = "Μετάβαση σε προηγμένο kill switch?";
+
+/* macOS: Kill switch popover - "Standard" option row label */
+"_kill_switch_option_standard" = "Kill switch Standard";
+
+/* macOS: Kill switch popover - "Advanced" option row label */
+"_kill_switch_option_advanced" = "Kill switch Προηγμένο";
+
+/* macOS: Kill switch popover - explanation shown with the disabled "Advanced" option while the selected protocol (IKEv2) cannot support it */
+"_kill_switch_advanced_unavailable_protocol_description" = "Αυτή η ρύθμιση δεν είναι διαθέσιμη για το πρωτόκολλο που έχετε επιλέξει. Επιλέξτε ένα άλλο πρωτόκολλο για να χρησιμοποιήσετε το Προηγμένο Kill Switch.";
+
+/* macOS: Kill switch confirmation - bullet: enabling KS disables split tunneling (macOS only) */
+"_kill_switch_bullet_split_tunneling" = "Αυτό θα απενεργοποιήσει τη διαίρεση σήραγγας";
+
+/* iOS: Kill switch confirmation - bullet: Advanced blocking persists */
+"_kill_switch_bullet_advanced_persists" = "Το Διαδίκτυο παραμένει μπλοκαρισμένο σε επανεκκινήσεις και σκόπιμες αποσυνδέσεις μέχρι να το απενεργοποιήσετε";
+
+/* iOS: Kill switch confirmation - bullet: how to get back online with Advanced */
+"_kill_switch_bullet_advanced_recover" = "Για να συνδεθείτε ξανά, συνδεθείτε στο VPN ή απενεργοποιήστε τη σύνθετη λειτουργία kill switch";
+
+/* iOS: Kill switch confirmation - bullet: KS activates on the next connection (deferred activation, both modes) */
+"_kill_switch_bullet_deferred" = "Ισχύει την επόμενη φορά που θα συνδεθείτε σε VPN";
+
+/* iOS: Kill switch confirmation - primary button to enable */
+"_kill_switch_confirm_enable" = "Ενεργοποίηση";
+
+/* iOS: Kill switch confirmation - primary button to switch to advanced */
+"_kill_switch_confirm_switch" = "Αλλαγή";
+
+/* iOS: Warning shown before disconnecting / signing out while Advanced kill switch is active */
+"_kill_switch_advanced_disconnect_warning" = "Η προηγμένη λειτουργία kill switch είναι ενεργοποιημένη. Εάν συνεχίσετε, θα αποσυνδεθείτε από το διαδίκτυο.";
+
+/* iOS: Home map overlay title while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_title" = "Ενεργοποιήθηκε η προηγμένη λειτουργία kill switch";
+
+/* iOS: Persistent home banner message while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_message" = "Συνδεθείτε στο VPN για να αποκαταστήσετε την σύνδεσή σας στο διαδίκτυο.";
+
+/* iOS: Login screen banner shown while Advanced kill switch is blocking internet */
+"_kill_switch_login_blocking" = "Η προηγμένη λειτουργία kill switch μπλοκάρει τη σύνδεσή σας στο διαδίκτυο.";
+
+/* iOS: Confirmation banner shown after disabling kill switch from the login screen */
+"_kill_switch_disabled_confirmation" = "Η λειτουργία kill switch είναι απενεργοποιημένη.";
+
+/* iOS: Body of the alert shown when a user tries to sign in / sign up / continue as guest while Advanced kill switch is blocking */
+"_kill_switch_turn_off_to_get_online" = "Για να συνδεθείτε ξανά στο διαδίκτυο, πρέπει να απενεργοποιήσετε το kill switch.";
+
+/* iOS: Primary button of the kill-switch-blocking alert; turns the kill switch off */
+"_kill_switch_turn_off" = "Απενεργοποίηση του kill switch";
+
+/* iOS: Sign-out confirmation title while Advanced kill switch is active (%@ is the username) */
+"_kill_switch_logout_advanced_title" = "Αποσύνδεση από %@;";
+
+/* iOS: Sign-out confirmation body while Advanced kill switch is active */
+"_kill_switch_logout_advanced_body" = "Θα αποσυνδεθείτε από το VPN.\nΗ προηγμένη λειτουργία kill switch είναι ενεργοποιημένη. Εάν συνεχίσετε, θα αποσυνδεθείτε από το διαδίκτυο.";
+
+/* iOS: Title of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_title" = "Το kill switch δεν μπόρεσε να παραμείνει ενεργό";
+
+/* iOS: Body of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_body" = "Έχετε αποσυνδεθεί, αλλά το kill switch δεν μπόρεσε να διατηρηθεί ενεργό, επομένως η συσκευή σας ενδέχεται να είναι εκτεθειμένη. Ανοίξτε το Proton VPN και συνδεθείτε ξανά για να παραμείνετε προστατευμένοι.";
+
+/* macOS: title of the confirmation shown when disconnecting with Advanced kill switch active */
+"_kill_switch_disconnect_advanced_title" = "Αποσύνδεση από το VPN?";
+
+/* macOS: title of the quit confirmation shown while a VPN session is active */
+"_kill_switch_quit_title" = "Έξοδος απο το Proton VPN?";
+
+/* macOS: quit confirmation body (Standard / non-advanced kill switch) */
+"_kill_switch_disconnected_from_vpn" = "Θα αποσυνδεθείτε από το VPN.";
+
+/* MacOS: Settings -> Port forwarding: name of field. */
+"_port_forwarding" = "Άνοιγμα θυρών";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn on */
+"_port_forwarding_status_on" = "Προώθηση θυρών ενεργοποιημένη";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn off */
+"_port_forwarding_status_off" = "Προώθηση θυρών απενεργοποιημένη";
+
+/* iOS Settings: toggle name */
+"_always_on_vpn" = "Πάντα-ενεργό VPN";
+
+/* iOS Settinsg screen: always-on description under the switch */
+"_always_on_vpn_tooltip_ios" = "Το Πάντα-ενεργό VPN, επανεκκινεί μια ασφαλή σύνδεση VPN ομαλά και αυτόματα. Για την ασφάλειά σας, αυτή η λειτουργία είναι πάντα ενεργοποιημένη.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_auto_connect" = "Αυτόματη Σύνδεση";
+
+/* MacOS: Settings -> Connection: description. */
+"_auto_connect_tooltip" = "Κατά την εκκίνηση της εφαρμογής, θα είστε συνδεδεμένοι στο επιλεγμένο προφίλ";
+
+/* MacOS: Settings -> Connection: description. */
+"_quick_connect_tooltip" = "Το κουμπί Γρήγορης Σύνδεσης θα σας συνδέσει με το επιλεγμένο προφίλ";
+
+/* MacOS: Settings -> General: name of field. */
+"_start_minimized" = "Εκκίνηση με Ελαχιστοποίηση";
+
+/* MacOS: Settings -> General: name of field. */
+"_system_notifications" = "Ειδοποιήσεις Συστήματος";
+
+/* MacOS: Settings -> General: name of field. */
+"_early_access" = "Πρώιμη Πρόσβαση";
+
+/* MacOS: Settings -> General: description. */
+"_early_access_tooltip" = "Γίνετε οι πρώτοι που θα λάβετε τις πιο πρόσφατες ενημερώσεις. Λάβετε υπόψη ότι οι πρώτες εκδόσεις ενδέχεται να είναι λιγότερο σταθερές.";
+
+/* MacOS: Settings -> General: name of field. */
+"_unprotected_network" = "Ειδοποίηση μη προστατευμένων δικτύων";
+
+/* MacOS: Settings -> General: description */
+"_unprotected_network_tooltip" = "Λάβετε ειδοποίηση όταν το Proton VPN εντοπίζει ότι είστε συνδεδεμένοι σε ένα δίκτυο χωρίς προστασία.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_dns_leak_protection" = "Προστασία Διαρροής DNS";
+
+/* MacOS: Settings -> Connection: description. */
+"_dns_leak_protection_tooltip" = "Αποτρέπει την διαρροή πληροφοριών του DNS queries σε τρίτους. Πάντα ανοιχτό.";
+
+/* MacOS: Settings -> Port forwarding notifications */
+"_settings_port_forwarding_notifications_title" = "Ειδοποιήσεις προώθησης θυρών";
+
+/* MacOS: Settings -> Port forwarding notifications settings explained */
+"_settings_port_forwarding_notifications_info" = "Λάβετε ειδοποίηση όταν αλλάζει ο ενεργός σας αριθμός θύρας";
+
+/* iOS Settings: table section cell */
+"_security_keys" = "Κλειδιά Ασφαλείας";
+
+/* iOS Settings: table section header */
+"_security_options" = "Επιλογές Ασφαλείας";
+
+/* iOS Settings -> Connection: name of field. */
+"_subscription_plan" = "Πλάνο Συνδρομής";
+
+/* iOS plan selection: header */
+"_choose_plan" = "Επιλογή Συνδρομής";
+
+"_protocol" = "Πρωτόκολλο";
+
+/* iOS Settings -> Protocol: screen title */
+"_vpn_protocol" = "Πρωτόκολλο VPN";
+
+"_openvpn" = "OpenVPN";
+
+/* iOS Settings -> Protocol: IKEv2 option */
+"_ikev2" = "IKEv2";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: TCP option */
+"_tcp" = "TCP";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: UDP option */
+"_udp" = "UDP";
+
+/* iOS Settings -> Protocol -> WireGuard: TLS option */
+"_tls" = "TLS";
+
+/* iOS Settings -> Protocol: WireGuard option */
+"_wireguard" = "WireGuard";
+
+/* Settings -> Protocol: WireGuard TLS Option called "Stealth". Should not be translated. */
+"_wireguard_tls" = "Proton Stealth";
+
+/* MacOS menu item; iOS setting screen item */
+"_view_logs" = "Προβολή Logs";
+
+/* iOS logs screen title */
+"_logs" = "Αρχεία καταγραφής";
+
+/* iOS Settings: applications logs row */
+"_application_logs" = "Καταγραφές Εφαρμογών";
+
+/* iOS Settings: WireGuard logs row */
+"_wireguard_logs" = "Καταγραφικά WireGuard";
+
+/* iOS Settings: ProTUN logs row */
+"_protun_logs" = "Αρχεία καταγραφής ProTUN";
+
+/* iOS Settings: Troubleshooting logs row */
+"_create_troubleshooting_file" = "Δημιουργήστε ένα αρχείο αντιμετώπισης προβλημάτων";
+
+/* Report bug screen title; iOS settings screen: item; */
+"_report_bug" = "Αναφορά προβλήματος";
+
+"_allow_lan_title" = "Επιτρέψτε τις συνδέσεις LAN";
+
+/* Description of the Allow LAN connections feature */
+"_allow_lan_info" = "Συνδεθείτε σε συσκευές στο τοπικό σας δίκτυο (όπως τον εκτυπωτή σας ή τη μονάδα NAS) όταν το kill switch είναι ενεργό.";
+
+"_allow_lan_note" = "Υπόψιν ότι η εφαρμογή αυτής της αλλαγής απαιτεί επανεκκίνηση της σύνδεσής σας";
+
+/* Title of alert shown if user tries to enable KillSwitch when Allow LAN or split tunneling is on */
+"_turn_ks_on_title" = "Ενεργοποίηση kill switch;";
+
+/* [mac] Description text of alert shown if user tries to enable KillSwitch when split tunneling is on */
+"_turn_ks_on_description_macos_st_conflict" = "• Αυτό θα απενεργοποιήσει τη διαίρεση σήραγγας";
+
+/* Title of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_title" = "Ενεργοποίηση διαίρεσης σήραγγας;";
+
+/* Description text of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_description" = "Αυτό θα απενεργοποιήσει το kill switch.";
+
+/* Title of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_title" = "Δεν είναι δυνατή η ενεργοποίηση της διαίρεσης σήραγγας";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_description" = "Η διαίρεση σήραγγας δεν είναι συμβατή με το πρωτόκολλο IKEv2.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_profile_alert_description" = "Η διαίρεση σήραγγας δεν είναι συμβατή με το πρωτόκολλο IKEv2. Για να χρησιμοποιήσετε τη διαίρεση σήραγγας, αλλάξτε το πρωτόκολλο του προφίλ σας ή αποσυνδεθείτε από το προφίλ.";
+
+/* Description of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_description" = "Η διαίρεση σήραγγας δεν είναι συμβατή με το πρωτόκολλο του προφίλ σας (IKEv2). Η σύνδεση θα απενεργοποιήσει τη διαίρεση σήραγγας. Μάθετε περισσότερα";
+
+/* The text inside the IKEv2 & Split Tunneling conflict alert. It will be displayed as a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_link" = "Μάθετε περισσότερα";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_alert_title" = "Σύνδεση με πρωτόκολλο IKEv2;";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_name_alert_title" = "Σύνδεση με %@?";
+
+/* %@ is a plan name e.g. Get Plus Plan */
+"_get_plan" = "Αποκτήστε το πλάνο %@";
+
+/* Account plan description */
+"_free_countries" = "3 Χώρες";
+
+/* Account plan description */
+"_all_countries" = "60+ χώρες";
+
+/* %@ is a speed description e.g. Speed: Highest */
+"_speed" = "%@ ταχύτητα";
+
+/* Value of speed in _speed */
+"_medium" = "Μεσαία";
+
+/* Value of speed in _speed */
+"_high" = "Υψηλή";
+
+/* Value of speed in _speed */
+"_highest" = "Ύψιστη";
+
+/* Features of account plan */
+"_plus_plan_features" = "Διακομιστές Plus\nSecure Core\nΔιακομιστές Tor";
+
+/* Used instead of price for free plans. */
+"_free" = "Free";
+
+/* Alert message during In App Purchase */
+"_do_you_want_to_activate_subscription_for" = "Θέλετε να ενεργοποιήσετε την συνδρομή/πακέτο που έχετε αγοράσει για ";
+
+/* Label in Plan information */
+"_most_popular" = "Τα πιο δημοφιλή";
+
+/* Button in plan selection */
+"_select_plan" = "Επιλέξτε πακέτο";
+
+/* Plan information */
+"_advanced_features" = "+ Προηγμένα χαρακτηριστικά";
+
+/* Plan information */
+"_adblocker_netshield_feature" = "Φραγή Διαφημίσεων (NetShield)";
+
+/* Text description in plan selection screen */
+"_plans_footer" = "Μόλις επιβεβαιώσετε την αγορά ενός πακέτου, ο λογαριασμός σας στο iTunes θα χρεωθεί με το ποσό που εμφανίζεται, το οποίο περιλαμβάνει φόρους και πρόσθετα τέλη πλατφόρμας (τα οποία δεν χρεώνονται απευθείας από την Proton). Αφού πραγματοποιήσετε την αγορά, θα αναβαθμιστεί αυτόματα το πακέτο για περίοδο ενός έτους, μετά από την οποία μπορείτε να ανανεώσετε ή να το ακυρώσετε, είτε online είτε μέσω της εφαρμογής iOS.";
+
+/* Per year. Appended to plan price. */
+"_per_year" = " / έτος";
+
+/* Per month. Appended to plan price. */
+"_per_month" = " / μήνα";
+
+/* Text, that appears next to a subscription payment option which is only valid for web purchase. */
+"_web_only_feature" = "Μόνο στο web";
+
+/* %@1 is the next payment date; %@2 the price per %@3 from that date, i.e., $11.99 / mo. %@3 is either `_per_month` or `_per_year`. */
+"_introductory_price_footer" = "Προσφορά καλωσορίσματος. Αυτόματη ανανέωση στις %1$@ σε %2$@%3$@.";
+
+/* iOS plan feature */
+"_feature_server_count" = "Σύνδεση σε διακομιστές στο";
+
+/* iOS plan feature */
+"_feature_speed" = "Ταχύτητα";
+
+/* iOS plan feature */
+"_feature_connections" = "Ταυτόχρονες συνδέσεις VPN";
+
+/* iOS plan feature */
+"_feature_secure_streaming" = "Ασφαλές Streaming";
+
+/* iOS plan feature */
+"_feature_tor" = "Tor μέσω VPN";
+
+/* iOS plan feature */
+"_feature_secure_core" = "Secure Core";
+
+/* MacOS welcome screen: title */
+"_welcome_title" = "ΚΑΛΩΣ ΗΛΘΑΤΕ!";
+
+"_no_thanks" = "Όχι ευχαριστώ";
+
+"_welcome_description" = "Ευχαριστούμε που χρησιμοποιείτε το Proton VPN.";
+
+/* Plus word that is put inside `enjoyForFree` translation instead of %@ */
+"_plus" = "Plus";
+
+/* MacOS: Used ir trial welcome and trial expired screens */
+"_p2p_servers" = "Διακομιστές P2P";
+
+"_5_connections" = "5 Συνδέσεις";
+
+/* Mac: Used in several Trial screens */
+"_multiple_countries" = "Πολλαπλές χώρες";
+
+/* MAC: is inserted into _free_trial_expired_title insteadof %@ */
+"_expired" = "ΕΛΗΞΕ";
+
+/* %@ is always 'EXPIRED' e.g. YOUR FREE TRIAL EXPIRED */
+"_free_trial_expired_title" = "Η δωρεάν δοκιμή σας %@";
+
+/* %@ is always 'Proton VPN Plus' e.g. Your account has been downgraded to Proton VPN Free.\nHere's what you will miss from Proton VPN Plus: A list of Plus plan-only features follows this text */
+"_free_trial_expired_description" = "Ο λογαριασμός σας έχει υποβαθμιστεί σε Proton VPN Free.\nΔείτε τι χάνετε από %@:";
+
+/* Cancel button in trial modals used in both iOS and MacOS */
+"_maybe_later" = "Ίσως Αργότερα";
+
+/* Upgrade button in trial modals used in both iOS and MacOS */
+"_upgrade_now" = "Αναβαθμίστε Τώρα";
+
+/* MacOS: Button in Upgrade screen */
+"_upgrade_my_plan" = "Αναβαθμίστε το Πακέτο μου";
+
+/* MacOS: \Trial about to expire\ screen title */
+"_free_trial_about_to_expire_title" = "Η δωρεάν περίοδος δοκιμής σας πρόκειται να λήξει!";
+
+/* %@ is always 'Proton VPN Plus' e.g. Upgrade to Proton VPN Plus and continue enjoying these features: I list of Plus plan-only features follows this text */
+"_free_trial_about_to_expire_description" = "Αναβαθμίστε σε %@ και συνεχίστε να απολαμβάνετε αυτές τις λειτουργίες:";
+
+"_5_connections_description" = "Σύνδεση έως 5 συσκευών\nταυτόχρονα";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_core_description" = "Εξαιρετικά ασφαλείς διακομιστές\nπου βρίσκονται υπό την κατοχή μας";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_title" = "Πολλαπλοί Διακομιστές";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_description" = "Εκατοντάδες διακομιστές\nσε όλο το κόσμο";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_title" = "Ασφαλές Streaming";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_description" = "Διασφαλισμένη μετάδοση του\nπεριεχομένου που προτιμάτε";
+
+/* iOS: Table header in settings screen */
+"_extensions" = "Προεκτάσεις";
+
+/* iOS: 1. Menu point in settings screen. 2. Widget description screen title. */
+"_widget" = "Widget";
+
+/* Menu point in settings screen */
+"_usage_statistics" = "Στατιστικά χρήσης";
+
+/* iOS widget: text for not-logged-in user */
+"_log_in_to_use_widget" = "Παρακαλούμε συνδεθείτε για να ξεκινήσετε";
+
+"_vpnstatus_not_loggedin" = "Δεν είστε συνδεδεμένοι στο Proton VPN. Ανοίξτε την εφαρμογή Proton VPN και συνδεθείτε.";
+
+/* Bug report attachments */
+"_report_attachments" = "Συνημμένα";
+
+/* iOS bug report: header before logs description */
+"_report_logs" = "Αρχείο καταγραφής VPN";
+
+/* iOS bug report: description of log selection switch */
+"_report_logs_description" = "Ενεργοποιώντας το, θα προστεθούν τα αρχεία καταγραφής της VPN εφαρμογής σας σε αυτήν την αναφορά";
+
+/* iOS bug report: Title before report bug form */
+"_report_report" = "Αναφορά μηνύματος";
+
+/* iOS bug report: Placeholder for email form field */
+"_report_placeholder_email" = "Email επικοινωνίας";
+
+/* Bug report: Placeholder for text form field */
+"_report_placeholder_message" = "Το μήνυμα σας...";
+
+/* Bug report: Send report button text */
+"_report_send" = "Αποστολή Αναφοράς";
+
+/* Bug report: Success message after report was sent */
+"_report_success" = "Ευχαριστούμε για την αναφορά σας";
+
+/* Mac bug report: email field label */
+"_report_field_email" = "Email:";
+
+/* Mac bug report: feedback field label */
+"_report_field_feedback" = "Τι πήγε στραβά;";
+
+/* Mac bug report: steps field label */
+"_report_field_steps" = "Ποια είναι τα ακριβή βήματα που εκτελέσατε;";
+
+/* Mag bug report: textfields placeholder */
+"_report_field_placeholder" = "Ξεκινήστε να πληκτρολογείτε...";
+
+/* Mag bug report: attach logs checkbox */
+"_report_attachments_checkbox" = "Συμπεριλάβετε αρχεία καταγραφής εφαρμογών και πληροφορίες συστήματος";
+
+/* Main mac app menu item */
+"_menu_about" = "Σχετικά με το Proton VPN";
+
+/* Main mac app menu item */
+"_menu_check_updates" = "Έλεγχος για Ενημερώσεις...";
+
+/* Main mac app menu item */
+"_menu_preferences" = "Προτιμήσεις";
+
+/* Main mac app menu item */
+"_menu_hide_self" = "Απόκρυψη Proton VPN";
+
+/* Main mac app menu item */
+"_menu_hide_others" = "Απόκρυψη Άλλων";
+
+/* Main mac app menu item */
+"_menu_show_all" = "Εμφάνιση Όλων";
+
+/* Main mac app menu item */
+"_menu_logout" = "Αποσύνδεση";
+
+/* Main mac app menu item */
+"_menu_quit" = "Έξοδος απο το Proton VPN";
+
+/* Main mac app menu item */
+"_menu_window" = "Παράθυρο";
+
+/* Main mac app menu item */
+"_menu_minimize" = "Ελαχιστοποίηση";
+
+"_subscription_will_expire" = "Το τρέχον πλάνο θα λήξει στις %@.";
+
+"_subscription_will_renew" = "Το τρέχον πλάνο θα ανανεωθεί αυτόματα στις %@.";
+
+"_subscription_description" = "Μπορείτε να αγοράσετε περισσότερα credits για να επεκτείνετε αυτόματα το τρέχον πακέτο σας. Στο τέλος της τρέχουσας περιόδου εγγραφής σας, οι πιστώσεις αυτές θα εφαρμοστούν προκειμένου να συνεχίσετε το πακέτο σας.";
+
+"_subscription_button" = "Επεκτείνετε το πλάνο για 1 χρόνο \n%@.";
+
+"_subscription_extended_success" = "Έχετε αγοράσει με επιτυχία μονάδες για την επέκταση του τρέχοντος πλάνου σας.";
+
+/* Button on alert after a problem with internet connection */
+"_ne_troubleshoot" = "Αντιμετώπιση προβλημάτων";
+
+/* Title of connection troubleshooting screen */
+"_troubleshoot_title" = "Αντιμετώπιση Προβλημάτων";
+
+"_troubleshooting_file" = "Αρχείο αντιμετώπισης προβλημάτων";
+
+"_troubleshoot_item_alt_title" = "Επιτρέψτε εναλλακτική δρομολόγηση";
+
+"_troubleshoot_item_alt_description" = "Σε περίπτωση αποκλεισμού των ιστοσελίδων Proton, αυτή η ρύθμιση θα επιτρέψει στην εφαρμογή να δοκιμάσει εναλλακτική δρομολόγηση του δικτύου για να φτάσει στο Proton, το οποίο μπορεί να είναι χρήσιμο για παράκαμψη τείχους προστασίας ή ζητήματα δικτύου. Συνιστούμε να διατηρήσετε αυτήν τη ρύθμιση για μεγαλύτερη αξιοπιστία. \nΜάθετε περισσότερα";
+
+"_troubleshoot_item_alt_link1" = "Μάθετε περισσότερα";
+
+"_troubleshoot_item_nointernet_title" = "Δεν υπάρχει σύνδεση στο Διαδίκτυο";
+
+"_troubleshoot_item_nointernet_description" = "Βεβαιωθείτε ότι η σύνδεση σας στο διαδίκτυο λειτουργεί.";
+
+"_troubleshoot_item_isp_title" = "Πρόβλημα παρόχου ISP (Internet Service Provider)";
+
+"_troubleshoot_item_isp_description" = "Δοκιμάστε να συνδεθείτε στο Proton από διαφορετικό δίκτυο (ή το Tor).";
+
+"_troubleshoot_item_isp_link1" = "Tor";
+
+"_troubleshoot_item_gov_title" = "Κυβερνητική απαγόρευση";
+
+"_troubleshoot_item_gov_description" = "Η χώρα σας μπορεί να εμποδίζει την πρόσβαση στο Proton. Δοκιμάστε να χρησιμοποιήσετε Tor για πρόσβαση στο Proton.";
+
+"_troubleshoot_item_gov_link1" = "Tor";
+
+"_troubleshoot_item_antivirus_title" = "Παρεμβολές του Antivirus";
+
+"_troubleshoot_item_antivirus_description" = "Απενεργοποιήστε ή αφαιρέστε προσωρινά το antivirus.";
+
+"_troubleshoot_item_proxy_title" = "Παρέμβαση Proxy/Firewall";
+
+"_troubleshoot_item_proxy_description" = "Απενεργοποιήστε οποιαδήποτε proxies ή firewalls, ή επικοινωνήστε με το διαχειριστή του δικτύου σας.";
+
+"_troubleshoot_item_proton_title" = "Το Proton είναι εκτός λειτουργίας";
+
+"_troubleshoot_item_proton_description" = "Ελέγξτε την κατάσταση Proton για την κατάσταση του συστήματός μας.";
+
+"_troubleshoot_item_proton_link1" = "Κατάσταση Proton";
+
+"_troubleshoot_item_other_title" = "Δεν βρέθηκε ακόμα λύση";
+
+"_troubleshoot_item_other_description" = "Επικοινωνήστε μαζί μας απευθείας μέσω της φόρμας υποστήριξης, email (%@) ή Twitter.";
+
+"_troubleshoot_item_other_link1" = "φόρμα υποστήριξης";
+
+"_troubleshoot_item_other_link2" = "ηλεκτρονικό ταχυδρομείο";
+
+"_troubleshoot_item_other_link3" = "Twitter";
+
+/* Netshield statistics, the text for the count of bytes of data saved. Text appears in vertical orientation, so we need the next line symbol (\n). This can be a 3 words max text, each separated by \n. This will be preceded by the amount of data. Examples are "1 MB data saved", "56.9 GB data saved" */
+"_netshield_stats_data_saved" = "Δεδομένα\nσωθήκαν";
+
+/* Settings -> Netshield, Status -> NetShield: Long description of the feature, displayed below netshield levels for premium users. Contains a link to https://protonvpn.com/support/netshield */
+"_netshield_feature_description" = "Προστατέψτε τον εαυτό σας από διαφημίσεις, κακόβουλο λογισμικό και ιχνηλάτες στις ιστοσελίδες και στις εφαρμογές. Εάν οι ιστοσελίδες δε φορτώνουν, προσπαθήστε ξανά απενεργοποιώντας το NetShield.\nΜάθετε περισσότερα";
+
+/* Link with more info in the NetShield Feature description */
+"_netshield_feature_description_alt_link" = "Μάθετε περισσότερα";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_upsell_title" = "Περιηγηθείτε χωρίς διαφημίσεις με το NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_upsell_subtitle" = "Αποκλεισμός διαφημίσεων, ιχνηλατών και κακόβουλων προγραμμάτων σε ιστότοπους και εφαρμογές";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_business_upsell_title" = "Φραγή διαφημίσεων με το NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_business_upsell_subtitle" = "Με αναβάθμιση σε VPN Business";
+
+/* Settings -> Netshield: name of field. */
+"_netshield_title" = "NetShield";
+
+"_netshield_title_tooltip" = "Αποκλεισμός διαφημίσεων, ιχνηλατών και κακόβουλου λογισμικού";
+
+/* Settings -> Netshield, Status -> NetShield: Off */
+"_netshield_off" = "Ανενεργό";
+
+/* Status -> Netshield: On */
+"_netshield_on" = "Ενεργό";
+
+/* Settings -> Netshield: Block malware */
+"_netshield_level1" = "Αποκλεισμός κακόβουλου λογισμικού";
+
+/* Settings -> Netshield: Block malware, ads, trackers */
+"_netshield_level2" = "Αποκλεισμός κακόβουλου λογισμικού, διαφημίσεων και στοιχείων παρακολούθησης";
+
+/* Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_netshield_level3" = "Αποκλείστε διαφημίσεις, ιχνηλάτες, κακόβουλο λογισμικό και περιεχόμενο για ενήλικες";
+
+"_netshield_alert_reconnect_description_on" = "Η σύνδεσή σας θα επανεκκινηθεί για να αλλάξετε τη λειτουργία NetShield.\nΣημείωση: Εάν ορισμένοι ιστότοποι δε φορτώνουν, δοκιμάστε να απενεργοποιήσετε το NetShield.";
+
+"_netshield_alert_reconnect_description_off" = "Η σύνδεση σας θα επανεκκινηθεί για να αλλάξετε τη λειτουργία NetShield.";
+
+"_netshield_alert_upgrade_description" = "Το NetShield αυξάνει το απόρρητο σας αποκλείοντας διαφημίσεις και ιχνηλάτες.";
+
+/* Netshield section title in iOS connection screen */
+"_netshield_section_title" = "Κακόβουλο λογισμικό & Αποκλεισμός Διαφημίσεων";
+
+/* Title of the screen with news and offers. */
+"_news_title" = "Νέα";
+
+/* Text appears in the welcome offer banner. Indicates the time left before offer expires. Examples: "Ending in 34 minutes", "Ending in 4 days", "Ending in 1 hour" */
+"_offer_ending_" = "Τελειώνει σε %@";
+
+/* Text appears in main view with the assigned port */
+"_pf_active_port_status" = "Ενεργή θύρα:";
+
+/* Text appears in port forwarding view with the assigned port */
+"_pf_active_port_number" = "Ενεργός αριθμός θύρας";
+
+/* Text appears as hint when hovering mouse over the assigned port number */
+"_pf_copy_port_number" = "Αντιγραφή αριθμού θύρας";
+
+/* Text appears as popup after copy action */
+"_pf_copied" = "Αντιγράφηκε";
+
+/* Text appears in port forwarding view during loading */
+"_pf_loading" = "Φόρτωση...";
+
+/* Text appears under active port number indicating relative date */
+"_pf_updated" = "Τελευταία ενημέρωση: %@";
+
+/* Text appears in port forwarding view when any error is present */
+"_pf_error" = "Μη διαθέσιμο";
+
+"_quick_settings_title" = "Γρήγορες Ρυθμίσεις";
+
+"_quick_settings_secureCore_description" = "Δρομολογήστε τα πιο ευαίσθητα δεδομένα σας μέσω των ασφαλέστερων διακομιστών μας σε χώρες φιλικές με την προστασία προσωπικών δεδομένων.";
+
+"_quick_settings_netShield_description" = "Περιηγηθείτε στο Διαδίκτυο χωρίς διαφημίσεις και κακόβουλα προγράμματα.";
+
+"_quick_settings_killSwitch_description" = "Απενεργοποιεί το διαδίκτυο αν η σύνδεση VPN διακοπεί για να αποτρέψει την τυχαία διαρροή IP. Η διεύθυνση IP σας μπορεί να είναι προσωρινά ορατή κατά την αλλαγή διακομιστών.";
+
+/* Text for Port forwarding quick setting in the app */
+"_quick_settings_portForwarding_description" = "Βελτιώνει τις ταχύτητες torrenting και παιχνιδιών επιτρέποντας άμεσες P2P συνδέσεις μέσω μιας καθορισμένης θύρας.";
+
+"_quick_settings_secureCore_note" = "Το Secure Core μπορεί να μειώσει την ταχύτητα του VPN";
+
+"_quick_settings_netShield_note" = "Εάν οι ιστότοποι δεν φορτώνονται, δοκιμάστε να απενεργοποιήσετε το NetShield";
+
+"_quick_settings_killSwitch_note" = "Εάν δεν μπορείτε να συνδεθείτε σε συσκευές στο τοπικό σας δίκτυο, δοκιμάστε να επιτρέψετε τις συνδέσεις LAN στις Ρυθμίσεις.";
+
+"_quick_settings_portForwarding_note" = "Εισαγάγετε τον αριθμό ενεργού θύρας στην εφαρμογή BitTorrent για να βελτιώσετε τις ταχύτητες P2P";
+
+"_quick_settings_portForwarding_warningNote" = "Συνδεθείτε σε έναν διακομιστή P2P για να βελτιώσετε τις ταχύτητες τorrent.";
+
+"_quick_settings_portForwarding_errorNote" = "Δεν είναι δυνατή η ανάκτηση του ενεργού αριθμού θύρας. Επανεκκινήστε τη σύνδεσή σας και δοκιμάστε ξανά.";
+
+"_quick_settings_get_plus" = "Αποκτήστε Plus";
+
+"_applying_settings_" = "Εφαρμογή ρυθμίσεων";
+
+"_reestablish_vpn_connection_" = "Επανέναρξη σύνδεσης VPN.";
+
+"_ip_will_not_be_exposed" = "Η IP σας δεν θα εκτεθεί.";
+
+"_cancel_reconnection" = "Αυτό θα ακυρώσει οποιαδήποτε προσπάθεια επανασύνδεσης και θα σας αφήσει αποσυνδεδεμένους";
+
+/* Quick Settings -> Netshield: Don't block */
+"_quick_settings_netshield_option_off" = "Να μην εφαρμοστεί φραγή";
+
+/* Quick Settings -> Netshield: Block malware only */
+"_quick_settings_netshield_option_level1" = "Αποκλεισμός malware μόνο";
+
+/* Quick Settings -> Netshield: Block malware, ads, & trackers */
+"_quick_settings_netshield_option_level2" = "Αποκλεισμός κακόβουλου λογισμικού, διαφημίσεων και στοιχείων παρακολούθησης";
+
+/* Quick Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_quick_settings_netshield_option_level3" = "Αποκλείστε διαφημίσεις, ιχνηλάτες, κακόβουλο λογισμικό και περιεχόμενο για ενήλικες";
+
+"_upgrade_required_securecore_description" = "Το Secure Core διατίθεται με πακέτο Plus. Αναβαθμίστε τώρα για να δρομολογήσετε την κίνηση μέσω των ασφαλέστερων διακομιστών μας σε χώρες φιλικές προς την προστασία των προσωπικών δεδομένων.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection_header" = "Το Kill switch προστατεύει την IP σας.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection" = "Η σύνδεση σας στο διαδίκτυο θα συνεχιστεί μόλις το Proton VPN επανασυνδεθεί σε ένα διακομιστή.\nΓια να χρησιμοποιήσετε το διαδίκτυο χωρίς την προστασία VPN και Kill switch, ακυρώστε την επανασύνδεση με το διακομιστή.";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold1" = "χωρίς";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold2" = "Προστασία Kill switch";
+
+/* MacOS: connection screen - cancel button */
+"_kill_switch_reconnection_cancel" = "Ακύρωση επανασύνδεσης";
+
+/* Title for Smart Protocol in Settings */
+"_smart_protocol_title" = "Smart Protocol";
+
+/* Shortened title for Smart Protocol on Settings configuration */
+"_smart_title" = "Έξυπνο";
+
+/* Description for Smart Protocol in Settings */
+"_smart_protocol_description" = "Ενεργοποιήστε το Smart Protocol για αυτόματη χρήση του πρωτοκόλλου και της θύρας που προσφέρει την καλύτερη συνδεσιμότητα.";
+
+/* Title for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_title" = "Απαιτείται επανασύνδεση";
+
+/* Body for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_body" = "Η σύνδεση σας θα επανεκκινηθεί για να αλλάξετε τη λειτουργία Smart Protocol.";
+
+"_sysex_tutorial_title_setup" = "Ρυθμίστε το Proton VPN";
+
+"_sysex_tutorial_title_enable" = "Ενεργοποιήστε τις επεκτάσεις συστήματος για να συνεχίσετε";
+
+"_sysex_tutorial_title_enable_proton" = "Ενεργοποιήστε τις επεκτάσεις συστήματος του Proton VPN";
+
+"_sysex_tutorial_how_to_enable" = "Πώς να ενεργοποιήσετε επεκτάσεις";
+
+"_sysex_tutorial_subtitle_app" = "Για να χρησιμοποιήσετε το Proton VPN, πρέπει να ενεργοποιήσετε τις παρακάτω επεκτάσεις συστήματος στο Mac σας:";
+
+"_sysex_tutorial_subtitle_st" = "Για να χρησιμοποιήσετε τη διαίρεση σήραγγας, πρέπει να ενεργοποιήσετε τις παρακάτω επεκτάσεις συστήματος στο Mac σας:";
+
+"_sysex_tutorial_subtitle_wg" = "Για να χρησιμοποιήσετε το WireGuard, πρέπει να ενεργοποιήσετε τις παρακάτω επεκτάσεις συστήματος στο Mac σας:";
+
+"_sysex_tutorial_subtitle_features" = "Για να χρησιμοποιήσετε ορισμένες λειτουργίες VPN (και τα περισσότερα πρωτόκολλα), πρέπει να έχετε ενεργοποιημένες τις επεκτάσεις συστήματος του Proton VPN στο Mac σας.";
+
+"_sysex_tutorial_step_click_open" = "Κάντε κλικ στο **Άνοιγμα επεκτάσεων δικτύου.**";
+
+"_sysex_tutorial_step_click_security" = "Κάντε κλικ στο **Άνοιγμα Ρυθμίσεων Συστήματος**, έπειτα μεταβείτε στην ενότητα **Απόρρητο & Ασφάλεια → Ασφάλεια.**";
+
+"_sysex_tutorial_step_click_allow" = "Θα πρέπει να δείτε ένα μήνυμα που λέει \"Το λογισμικό συστήματος από την εφαρμογή ProtonVPN αποκλείστηκε.\". Κάντε κλικ στο **Αποδοχή**.";
+
+"_sysex_tutorial_step_turn_on_both_done" = "Ενεργοποιήστε τους διακόπτες **WireGuard** και **split tunneling**, έπειτα κάντε κλικ στο **Τέλος**.";
+
+"_sysex_tutorial_step_turn_on_st_done" = "Ενεργοποιήστε τον διακόπτη **split tunneling**, στη συνέχεια κάντε κλικ στο **Τέλος**.";
+
+"_sysex_tutorial_step_turn_on_wg_done" = "Ενεργοποιήστε το διακόπτη **WireGuard**, μετά πατήστε **Τέλος**.";
+
+"_sysex_tutorial_step_turn_on_extensions_done" = "Ενεργοποιήστε τις επεκτάσεις που χρειάζεστε και μετά κάντε κλικ στο **Τέλος**.";
+
+"_sysex_tutorial_step_turn_on_extensions_ok" = "Ενεργοποιήστε τις επεκτάσεις που χρειάζεστε και μετά κάντε κλικ στο **ΟΚ**.";
+
+"_sysex_tutorial_step_turn_on_both_ok" = "Ενεργοποιήστε τους διακόπτες **WireGuard** και **split tunneling**, έπειτα κάντε κλικ στο **ΟΚ**.";
+
+"_sysex_tutorial_step_turn_on_st_ok" = "Ενεργοποιήστε τον διακόπτη **split tunneling**, στη συνέχεια κάντε κλικ στο **ΟΚ**.";
+
+"_sysex_tutorial_step_turn_on_wg_ok" = "Ενεργοποιήστε το διακόπτη **WireGuard**, μετά πατήστε **ΟΚ**.";
+
+"_sysex_tutorial_step_authenticate" = "Αυθεντικοποιηθείτε με κωδικό ή Touch ID αν ζητηθεί.";
+
+"_sysex_tutorial_step_authenticate_details" = "Πιστοποιηθείτε με Touch ID ή κωδικό, αν ζητηθεί. Σε ορισμένες συσκευές, ίσως χρειαστεί επίσης να πατήσετε ένα κουμπί που αναφέρει **Λεπτομέρειες**.";
+
+"_sysex_tutorial_feature_wg" = "Ενεργοποιεί το πρωτόκολλο WireGuard VPN. Το χρειάζεστε αυτό για να συνδεθείτε στους περισσότερους διακομιστές VPN.";
+
+"_sysex_tutorial_feature_st" = "Σας επιτρέπει να εξαιρέσετε αξιόπιστες εφαρμογές από τη σύνδεσή σας στο VPN. Λειτουργία Plus.";
+
+"_sysex_tutorial_button_open" = "Άνοιγμα Επεκτάσεων Δικτύου";
+
+"_sysex_open_system_settings" = "Άνοιγμα Ρυθμίσεων Συστήματος";
+
+"_sysex_tutorial_didnt_work" = "Δε δούλεψε;";
+
+"_sysex_tutorial_need_help" = "Χρειάζεστε βοήθεια;";
+
+"_sysex_settings_description" = "Το Proton VPN απαιτεί να φορτώσει μια προέκταση συστήματος για να αξιοποιήσει το Smart Protocol, το OpenVPN και το WireGuard.";
+
+"_sysex_enabled_title" = "Η διαμόρφωση ολοκληρώθηκε";
+
+"_sysex_enabled_description" = "Η διαμόρφωση ολοκληρώθηκε. Τώρα μπορείτε να περιηγηθείτε στο διαδίκτυο πιο γρήγορα με τις καλύτερες τεχνολογίες VPN.";
+
+/* The app was unable to enable system extensions on the device, which are required for connecting using WireGuard. */
+"_sysex_cannot_enable" = "Δεν είναι δυνατή η ενεργοποίηση της Προέκτασης Συστήματος";
+
+/* This is the main description for an error message involving system extension installation. System extensions are required for connecting using WireGuard, Stealth, and other protocols. The second half of the string is a more specific description according to the kind of error that occurred. */
+"_sysex_error_description" = "Παρουσιάστηκε σφάλμα κατά την ενεργοποίηση των Επεκτάσεων Συστήματος: %@";
+
+/* This error subcase when installing system extensions means that the system was unable to verify the system extension code signature. Reinstalling the app is known to help resolve this problem. */
+"_sysex_error_description_subcase_code_signature_invalid" = "παρακαλούμε επανεγκαταστήστε την εφαρμογή και προσπαθήστε ξανά.";
+
+/* This error subcase when installing system extensions means that the user tried to enable system extensions while the application was not run from a supported location. One such supported location is the /Applications folder. */
+"_sysex_error_description_subcase_bad_location" = "παρακαλούμε όπως βεβαιωθείτε ότι η εφαρμογή έχει εγκατασταθεί σωστά στον φάκελο /Applications.";
+
+/* This error subcase when installing system extensions means that the user's device, likely through an MDM policy, disallows installation of system extensions of this (or any) type. */
+"_sysex_error_description_subcase_forbidden_by_system_policy" = "Η τρέχουσα πολιτική συστήματος απαγορεύει την ενεργοποίηση επεκτάσεων στη συσκευή σας.";
+
+/* This error subcase when installing system extensions means that the user was asked to allow system extension installation and either denied or ignored the prompt. */
+"_sysex_error_description_subcase_authorization_required" = "απαιτείται η εξουσιοδότησή σας για να συνεχίσετε";
+
+/* This error subcase when installing system extensions is for all other unexpected/uncommon cases. */
+"_sysex_error_description_subcase_default" = "παρακαλούμε επικοινωνήστε με την υποστήριξή μας";
+
+"_vpnauth_certfail_title" = "Η αυτόματη σύνδεση απέτυχε";
+
+"_vpnauth_certfail_description" = "Δοκιμάστε να συνδεθείτε στην εφαρμογή.";
+
+"_vpnauth_too_many_certs_title" = "Σφάλμα ταυτοποίησης";
+
+"_vpnauth_too_many_certs_description" = "Φτάσατε τον μέγιστο αριθμό αλλαγών ρυθμίσεων. Παρακαλούμε δοκιμάστε ξανά σε λίγα λεπτά";
+
+"_from_server_title" = "Από διακομιστή:";
+
+"_to_server_title" = "Προς διακομιστή:";
+
+"_update_billing" = "ΕΝΗΜΈΡΩΣΗ ΤΗΣ ΧΡΈΩΣΉΣ ΜΟΥ";
+
+"_upgrade_again" = "ΑΝΑΒΑΘΜΙΣΗ ΞΑΝΑ";
+
+"_delinquent_title" = "Ο λογαριασμός σας VPN έχει εκκρεμή τιμολόγια.";
+
+"_delinquent_description" = "Η πρόσβασή σας στις premium υπηρεσίες θα αποκατασταθεί μετά την πληρωμή αυτών.";
+
+"_delinquent_reconnection_description" = "Θα μπορείτε να αποκτήσετε ξανά πρόσβαση σε premium λειτουργίες μετά την πληρωμή αυτών. Προς το παρόν, επανασυνδεόμαστε στον ταχύτερο διαθέσιμο διακομιστή Free πλάνου.";
+
+"_maximum_device_title" = "Έχετε φτάσει το μέγιστο όριο συσκευών";
+
+"_maximum_device_reached_description" = "Για να συνδέσετε αυτήν τη συσκευή, παρακαλούμε αποσυνδέστε μια άλλη.";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Παρακαλούμε αποσυνδέστε μια άλλη συσκευή για να συνδεθείτε σε αυτή ή αναβαθμίστε σε %@";
+
+"_reconnect_title" = "Επανασυνδεόμαστε στον ταχύτερο διαθέσιμο διακομιστή.";
+
+"_subscription_expired_title" = "Το πλάνο συνδρομής σας VPN έχει λήξει.";
+
+"_subscription_expired_description" = "Η συνδρομή σας έχει υποβαθμιστεί.";
+
+"_subscription_expired_reconnection_description" = "Η συνδρομή σας έχει υποβαθμιστεί, συνεπώς γίνεται επανασύνδεση στον ταχύτερο διαθέσιμο διακομιστή.";
+
+"_subscription_upgrade_title" = "Αναβάθμιση ξανά, προς απόλαυση όλων των χαρακτηριστικών:";
+
+"_subscription_upgrade_option3" = "Προηγμένες λειτουργίες: NetShield, Secure Core, Tor, P2P";
+
+"_tier_free" = "Free";
+
+"_tier_plus" = "Plus";
+
+"_tier_visionary" = "Visionary";
+
+"_information_title" = "Πληροφορίες";
+
+"_features_title" = "Χαρακτηριστικά";
+
+"_performance_title" = "Επιδόσεις";
+
+"_smart_routing_title" = "Smart Routing";
+
+"_streaming_title" = "Μετάδοση";
+
+"_p2p_title" = "P2P/BitTorrent";
+
+"_tor_title" = "Tor";
+
+"_server_load_title" = "Φορτίο Διακομιστή";
+
+"_streaming_servers_description" = "Συνδεθείτε σε έναν διακομιστή Plus σε αυτήν τη χώρα για να ξεκινήσετε τη ροή.";
+
+"_streaming_servers_note" = "Σημείωση: Απενεργοποιήστε την Υπηρεσία τοποθεσίας και διαγράψτε την προσωρινή μνήμη των εφαρμογών ροής για να διασφαλίσετε ότι εμφανίζεται νέο περιεχόμενο.";
+
+"_streaming_servers_extra" = "και άλλα";
+
+"_feature_free_servers" = "Δωρεάν διακομιστές";
+
+"_feature_free_servers_description" = "Ασφάλεια και απόρρητο για όλους. Οι δωρεάν διακομιστές δεν έχουν όρια δεδομένων και ποτέ δε θα επιβραδύνουμε σκόπιμα την ταχύτητα περιήγησής σας.";
+
+"_feature_smart_routing_description" = "Η τεχνολογία αυτή επιτρέπει στο Proton VPN να παρέχει υψηλότερες ταχύτητες Internet και ασφάλεια σε χώρες με δυσκολίες στην παροχή του.";
+
+"_feature_streaming_description" = "Οι διακομιστές Plus υποστηρίζουν μετάδοση (Netflix, Disney+ κλπ.) από οπουδήποτε στον κόσμο.";
+
+"_feature_p2p_description" = "Αυτοί οι διακομιστές παρέχουν καλύτερες επιδόσεις στο διαμοιρασμό αρχείων και για το BitTorrent.";
+
+"_feature_tor_description" = "Δρομολογήστε τη ροή δεδομένων σας στο διαδίκτυο, μέσω του δικτύου Tor. Χαμηλότερη ταχύτητα, αλλά πιο ιδιωτικό.";
+
+"_performance_load_description" = "Διακομιστές με υψηλό φόρτο είναι πιο αργοί από τους διακομιστές με χαμηλότερο φόρτο.";
+
+"_performance_load_low" = "Χαμηλή";
+
+"_performance_load_medium" = "Μεσαία";
+
+"_performance_load_high" = "Υψηλή";
+
+"_locations_all" = "Όλες οι τοποθεσίες (%@)";
+
+"_locations_free" = "Τοποθεσίες Δωρεάν";
+
+"_locations_plus" = "Τοποθεσίες Plus";
+
+"_locations_gateways" = "Πύλες";
+
+/* Header of the connections list for free users */
+"_connections_free" = "Δωρεάν συνδέσεις";
+
+/* Header of the countries list for free users */
+"_connections_free_with_count" = "Δωρεάν συνδέσεις (%@)";
+
+/* Header of the countries list for paid users */
+"_connections_paid_with_count" = "Τοποθεσίες Plus (%@)";
+
+/* Gateways info modals title (both iOS and macOS) */
+"_gateways_modal_title" = "Τι είναι μία πύλη;";
+
+/* Gateways info modals text (both iOS and macOS) */
+"_gateways_modal_text" = "Μια πύλη VPN είναι μια ασφαλής σύνδεση που παρέχει ελεγχόμενη πρόσβαση στα δεδομένα και τις υπηρεσίες της εταιρείας σας μέσω αποκλειστικών διακομιστών";
+
+"_vpn_accelerator_title" = "VPN Accelerator";
+
+"_vpn_accelerator_change_title" = "Αλλαγή VPN Accelerator";
+
+/* Tooltip on Connection Settings for Accelerator toggle, we temporary added a second % at the end of the string to avoid a SwiftGen error that removes single % characters, should be replaced in all languages */
+"_vpn_accelerator_description" = "Το VPN Accelerator επιτρέπει ένα σύνολο μοναδικών τεχνολογιών βελτίωσης της απόδοσης που μπορούν να αυξήσουν τις ταχύτητες VPN έως και 400%%.\nΜάθε περισσότερα";
+
+/* Link with more info in the VPN Accelerator description */
+"_vpn_accelerator_description_alt_link" = "Μάθετε περισσότερα";
+
+"_action_requires_reconnect" = "Πρέπει να γίνει επανεκκίνηση της σύνδεσης σας για να εφαρμόσετε αυτή την αλλαγή";
+
+/* Settings page row title */
+"_plutonium_title" = "Διαίρεση σήραγγας (πειραματικό)";
+
+/* IP entry validation error */
+"_plutonium_validation_error" = "Εισάγετε μία έγκυρη διεύθυνση IPv4";
+
+/* IP entry validation error */
+"_plutonium_address_exists" = "Η διεύθυνση έχει ήδη προστεθεί";
+
+/* Button title for adding IP to the list */
+"_plutonium_add_button" = "Πρόσθεσε";
+
+/* Header title of all available apps section */
+"_plutonium_all_apps" = "Όλες οι εφαρμογές";
+
+/* Empty list title, appears when no elements are present */
+"_plutonium_none" = "Κανένα";
+
+/* Description when user didn't include any apps in the list */
+"_plutonium_no_apps" = "Καμία επιλεγμένη εφαρμογή";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_exclude_mode" = "Λειτουργία εξαίρεσης";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_include_mode" = "Λειτουργία συμπερίληψης";
+
+/* Header of the excluded apps list */
+"_plutonium_exclusion_list_apps" = "Εξαιρούμενες εφαρμογές";
+
+/* Header of the excluded apps list */
+"_plutonium_inclusion_list_apps" = "Προστατευόμενες εφαρμογές";
+
+/* Text appears when user makes any configuration changes that require reconnection */
+"_plutonium_reconnection_notice" = "Οι αλλαγές εφαρμόζονται όταν επανασυνδεθήτε";
+
+/* Title of a button that opens a panel for file selection */
+"_plutonium_import_apps_title" = "Εισαγωγή εφαρμογών";
+
+/* Subtitle of a button that opens a panel for file selection. Part 1 of 2. The whole string reads: "Drag and drop here or browse apps". Remember to leave an space at the end of string */
+"_plutonium_import_apps_subtitle_1" = "Σύρετε και αποθέστε εδώ ή ";
+
+/* Subtitle of a button that opens a panel for file selection. Part 2 of 2. The whole string reads: "Drag and drop here or browse apps" */
+"_plutonium_import_apps_subtitle_2" = "περιηγηθείτε στις εφαρμογές";
+
+/* Split tunneling upsell view title */
+"_plutonium_upsell_title" = "Αποκτήστε τα καλύτερα και από τους δύο κόσμους";
+
+/* Description of an empty list of IPs */
+"_plutonium_empty_ip_list_content" = "Δεν υπάρχουν ακόμα διευθύνσεις IP";
+
+/* Split tunneling upsell view subtitle */
+"_plutonium_upsell_subtitle" = "Χωρίστε την κίνησή σας σε σήραγγες VPN και μη VPN με διαίρεση σήραγγας.";
+
+/* Split tunneling feature description */
+"_plutonium_customize_connection" = "Εξαιρέστε επιλεγμένες εφαρμογές από τη σύνδεση VPN σας.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_exclude_mode_description" = "Επιτρέψτε σε επιλεγμένες εφαρμογές να συνδέονται χωρίς προστασία VPN.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_include_mode_description" = "Μόνο επιλεγμένες εφαρμογές συνδέονται μέσω VPN, όλη η άλλη κίνηση είναι απροστάτευτη.";
+
+/* Description of the included apps list */
+"_plutonium_exclude_mode_apps" = "These apps connect without VPN protection.";
+
+/* Description of the included apps list */
+"_plutonium_include_mode_apps" = "Only these apps are protected by VPN.";
+
+/* Header of the excluded ips list */
+"_plutonium_exclude_mode_ips" = "Εξαιρούμενες IP διευθύνσεις";
+
+/* Header of the included ips list */
+"_plutonium_include_mode_ips" = "Προστατευμένες διευθύνσεις IP";
+
+/* macOS main menu: Help -> Split tunneling logs row */
+"_plutonium_logs" = "Αρχεία καταγραφής διαίρεσης σήραγγας";
+
+"_local_agent_server_error_title" = "Σφάλμα διακομιστή";
+
+"_local_agent_server_error_message" = "Παρουσιάστηκε σφάλμα στο διακομιστή. Συνδεθείτε σε άλλο διακομιστή.";
+
+"_local_agent_policy_violation_error_title" = "Παραβίαση πολιτικής";
+
+"_local_agent_policy_violation_error_message" = "Δεν επιτρέπεται να συνδεθείτε με το διακομιστή. Επιλέξτε διαφορετικό διακομιστή ή αναβαθμίστε το πλάνο σας.";
+
+/* Shown on the Welcome screen as the screen headline */
+"_welcome_headline" = "Προστατεύστε τον εαυτό σας online";
+
+/* Shown on the Welcome screen as the longer screen text */
+"_welcome_body" = "Ελβετικό VPN υψηλής ταχύτητας που προστατεύει το απόρρητό σας, κρυπτογραφώντας τη διαδικτυακή σύνδεσή σας.";
+
+"_force_upgrade_title" = "Χρειάζεται αναβάθμιση της εφαρμογής";
+
+"_force_upgrade_message" = "Η έκδοση της εφαρμογής Proton VPN που χρησιμοποιείτε αυτήν τη στιγμή δεν υποστηρίζεται πλέον. Ενημερώστε στην πιο πρόσφατη έκδοση.";
+
+"login_fetch_vpn_data" = "Παραμετροποίηση της πρόσβασης VPN σας";
+
+"login_summary_button" = "Ξεκινήστε να χρησιμοποιείτε το Proton VPN";
+
+/* Also used for disabling kill switch in the 'NetworkExtension + KillSwitch on T2 Macs' case below */
+"_wgks_ks_off" = "Απενεργοποίηση kill switch";
+
+/* NetworkExtension + KillSwitch on T2 Macs */
+"_neks_t2_title" = "Προειδοποίηση Ευστάθειας Λειτουργίας κill switch";
+
+/* Hyperlink to the "T2 Security Chip" page on Apple's website. String must also appear in the `_neks_t2_description' localized string. */
+"_neks_t2_hyperlink" = "Τσιπάκι Διασφάλισης T2";
+
+"_neks_t2_description" = "Η χρήση της λειτουργίας kill switch είναι ασταθής σε αυτήν τη συσκευή.\n\nΗ συσκευή σας διαθέτει T2 Security Chip, το οποίο μπορεί να οδηγήσει σε προβλήματα σταθερότητας του συστήματος εάν η λειτουργία kill switch του macOS χρησιμοποιείται από το Proton VPN.";
+
+"_neks_t2_connect" = "Ενεργοποίηση οπωσδήποτε";
+
+"_subuser_alert_description" = "Για να ξεκινήσετε το ταξίδι σας στο Proton VPN, ενεργοποιήστε τις συνδέσεις VPN στον λογαριασμό σας ή σε οποιονδήποτε άλλο δευτερεύοντα λογαριασμό.";
+
+/* Button title in a modal informing the user that he needs to log in again */
+"_subuser_alert_login_button" = "Συνδεθείτε ξανά";
+
+/* Modal title */
+"no_connections_available" = "Δεν υπάρχουν διαθέσιμες συνδέσεις VPN";
+
+/* Modal subtitle */
+"no_servers_subtitle" = "Ζητήστε από τον διαχειριστή σας να ενεργοποιήσει την πρόσβαση VPN για τον λογαριασμό σας.";
+
+/* Modal subtitle */
+"servers_loading_error_subtitle" = "Δεν ήταν δυνατή η φόρτωση της λίστας διακομιστών.";
+
+/* Modal help text */
+"no_servers_help_string" = "Εάν ο διαχειριστής σας χρειάζεται βοήθεια με την ενεργοποίηση της πρόσβασης VPN, στείλτε του **[αυτές τις οδηγίες.](%@)**";
+
+/* Modal help text */
+"no_servers_contact_us" = "Χρειάζεστε βοήθεια; **[Επικοινωνήστε μαζί μας](%@)**";
+
+/* Moderate NAT feature title in Settings */
+"_moderate_nat_title" = "Παραμετροποιήστε το NAT";
+
+/* Explanation for the Moderate NAT feature shown next to the feature in Settings */
+"_moderate_nat_explanation" = "Το Μετριοπαθής NAT απενεργοποιεί την τυχαιοποίηση της αντιστοίχισης τοπικών διευθύνσεων. Αυτό μπορεί να μειώσει ελαφρώς την ασφάλειά σας, αλλά επιτρέπει σε ομότιμες εφαρμογές, όπως τα διαδικτυακά παιχνίδια, να δημιουργούν άμεσες συνδέσεις. \nΜάθε περισσότερα";
+
+/* Link at the end of Moderate NAT feature explanation. Must match the explanation value */
+"_moderate_nat_explanation_link" = "Μάθετε περισσότερα";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_enable_title" = "Ενεργοποιήστε το Μέτριο NAT";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_change_title" = "Ενεργοποιήστε το Μέτριο NAT";
+
+/* Clickable label title in the onboarding screen for mac */
+"_settings_mac_telemetry_learn_more" = "Μάθετε περισσότερα";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_usage_stats" = "Μοιραστείτε ανώνυμα στατιστικά στοιχεία χρήσης. Αυτό μας βοηθά να ξεπεράσουμε τα μπλοκαρίσματα VPN και να βελτιώσουμε την απόδοση των εφαρμογών.";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_crash_reports" = "Μοιραστείτε ανώνυμες αναφορές σφαλμάτων. Αυτό μας βοηθά να διορθώσουμε σφάλματα, να εντοπίσουμε τείχη προστασίας και να αποφύγουμε μπλοκαρίσματα VPN.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_usage_stats_title" = "Κοινοποιήστε ανώνυμα στατιστικά χρήσης";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_usage_stats_tooltip" = "Τα δεδομένα χρήσης μας βοηθούν να ξεπεράσουμε τα μπλοκαρίσματα VPN και να βελτιώσουμε την απόδοση των εφαρμογών.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_crash_reports_title" = "Κοινοποιήστε ανώνυμες αναφορές σφαλμάτων";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_crash_reports_tooltip" = "Οι αναφορές σφαλμάτων μάς βοηθούν να διορθώνουμε σφάλματα, να εντοπίζουμε τείχη προστασίας και να αποφεύγουμε τα μπλοκαρίσματα VPN.";
+
+/* Section title in Settings */
+"_advanced" = "Προχωρημένα";
+
+/* Error message shown when the user clicks Create Account in the macOS app but the Proton website is not reachable */
+"proton_website_unreachable" = "Η ιστοσελίδα του Proton VPN ίσως είναι προσωρινά απρόσιτη, λόγω περιορισμών δικτύου. Για δημιουργία νέου λογαριασμού Proton, παρακαλούμε χρησιμοποιείστε την εφαρμογή κινητού.";
+
+/* Title for the Two-factor authentication screen */
+"two_factor_authentication" = "Ταυτοποίηση δύο παραγόντων (2FA)";
+
+/* Placeholder for the Two Factor text field */
+"two_factor_code" = "Κωδικός Δύο Παραγόντων (2FA)";
+
+/* Title for the button to switch to entering two-factor code */
+"use_two_factor_code" = "Χρησιμοποιήστε κωδικό Δύο Παραγόντων (2FA)";
+
+/* Placeholder for the Recovery code text field */
+"recovery_code" = "Κωδικός ανάκτησης";
+
+/* Title for the button to switch to entering recovery code */
+"use_recovery_code" = "Χρησιμοποιήστε κωδικό ανάκτησης";
+
+/* Button to confirm two-factor or recovery code in login */
+"authenticate" = "Ταυτοποίηση";
+
+/* Error message shown when tryng to log in with an unsupported method */
+"login_unsupported_state" = "Μη έγκυρη μέθοδος εισόδου. Παρακαλούμε επικοινωνήστε με την υποστήριξη.";
+
+/* Error message shown when setting a VPN feature like VPN Accelerator is not possible at the moment */
+"vpn_feature_cannot_be_set_error" = "Αδυναμία αλλαγής ρύθμισης %@. Παρακαλούμε δοκιμάστε ξανά αργότερα ή συνδεθείτε σε άλλον διακομιστή";
+
+/* Home tab in bottom menu */
+/* Home tab in bottom menu [Redesign_2023] */
+"_home_tab" = "Αρχική";
+
+/* Countries tab in bottom menu [Redesign_2023] */
+"_countries_tab" = "Χώρες";
+
+/* Settings tab in bottom menu [Redesign_2023] */
+"_settings_tab" = "Ρυθμίσεις";
+
+/* The header shown at the top of the application in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_header" = "Είστε απροστάτευτοι";
+
+/* The accessibility label given for the header at the top of the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_label" = "Περιηγείστε χωρίς προστασία από το %@.";
+
+/* The hint that the screen reader will provide to voiceover users for the header in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_hint" = "Το VPN έχει αποσυνδεθεί. Συνδεθείτε σε ένα διακομιστή για ασφαλή περιήγηση στο διαδίκτυο.";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents */
+"_connection_card_accessibility_fastest" = "Η ταχύτερη διαθέσιμη χώρα";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents when secure core is enabled */
+"_connection_card_accessibility_fastest_sc" = "Η ταχύτερη διαθέσιμη χώρα Secure Core";
+
+/* The hint that the screen reader will provide to voiceover users for the random connection item in recents */
+"_connection_card_accessibility_random" = "Ένας τυχαίος διακομιστής";
+
+/* The hint that the screen reader will provide to voiceover users for a random connection item in recents when secure core is enabled */
+"_connection_card_accessibility_random_sc" = "Μια τυχαία χώρα Secure Core";
+
+/* The hint that the screen reader will provide to voiceover users for showing the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_showAddress" = "Πατήστε δύο φορές για να εμφανίσετε τη διεύθυνση IP σας";
+
+/* The hint that the screen reader will provide to voiceover users for hiding the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_hideAddress" = "Πατήστε δύο φορές για να κρύψετε τη διεύθυνση IP σας";
+
+/* The hint that the screen reader will provide to voiceover users for closing the Connection Details screen */
+"_connection_details_accessibility_close" = "Κλείσιμο οθόνης λεπτομερειών σύνδεσης";
+
+/* Connection card in home tab: Interactive title for paid users - when tapped, expands the bottom sheet allowing the default connection to be customised. */
+"_connection_card_default_connection" = "Προεπιλεγμένη σύνδεση";
+
+/* Connection card in home tab: "Safely browsing from... <country name>" [Redesign_2023] */
+"_connection_card_safely_browsing_from" = "Ασφαλής περιήγηση από";
+
+/* Connection card in home tab: "Last connected to... <country name>" [Redesign_2023] */
+"_connection_card_last_connected_to" = "Τελευταία σύνδεση στη";
+
+/* Connection card in home tab: Connection card in home tab: shown while the app determines what state the VPN is in. */
+"_connection_card_loading" = "Φόρτωση...";
+
+/* Connection card in home tab: "Connecting to <country name>" [Redesign_2023] */
+"_connection_card_connecting_to" = "Σύνδεση σε...";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_connecting_to" = "Σύνδεση σε %@.";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_last_connected_to" = "Συνδεθήκατε τελευταία φορά στο %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from" = "Περιηγείστε με ασφάλεια από %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. 1st %@ is a country name, second %@ is Server Number and last %@ is used protocol. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from_fullDetails" = "Περιηγείστε με ασφάλεια από %1$@ Διακομιστή %2$@ χρησιμοποιώντας %3$@.";
+
+/* Connection card in home tab. VoiceOver connection label for accessibility users. Shown while the app determines what state the VPN is in. */
+"_connection_card_accessibility_loading" = "Φόρτωση";
+
+/* Title of the bottom sheet on the home screen, which contains choices for selecting your default connection (fastest, most recent, or specific recent connection) */
+"home_default_connection_title" = "Επιλέξτε την προεπιλεγμένη σύνδεσή σας";
+
+/* Name of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_name" = "Ταχύτερη Χώρα";
+
+/* Description of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_description" = "Ο καλύτερος διακομιστής με βάση την τοποθεσία σας";
+
+/* Name of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_name" = "Πιο Πρόσφατα";
+
+/* Description of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_description" = "Η σύνδεση που χρησιμοποιήσατε πιο πρόσφατα";
+
+/* The section of upsell carousel in the Home tab. [Redesign_2023] */
+"_home_recents_upsell_section" = "Ανακαλύψτε το VPN Plus";
+
+/* The section of recent connections in the Home tab. [Redesign_2023] */
+"_home_recents_recent_section" = "Πρόσφατες";
+
+/* Tooltip text for the pin/unpin/remove actions in the recents list. [Redesign_2023] */
+"_home_recents_options_button_help" = "Ενέργειες";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_plus_server" = "Διακομιστής διαθέσιμος με VPN Plus";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_server_under_maintenance" = "Διακομιστής υπό συντήρηση";
+
+/* Title of the "Random" recent connection item */
+"home_recents_random_server_title" = "Τυχαία Χώρα";
+
+/* For buttons / navigation links which open a help menu or tooltip. [Redesign_2023] */
+"_action_help" = "Βοήθεια";
+
+/* For buttons which have an action that connects to a server. [Redesign_2023] */
+"_action_connect" = "Σύνδεση";
+
+/* For buttons which have an action that removes an item. [Redesign_2023] */
+"_action_remove" = "Αφαίρεση";
+
+/* For buttons which have an action that disconnects from a server. [Redesign_2023] */
+"_action_disconnect" = "Αποσύνδεση";
+
+/* For buttons which have an action that cancels connecting to a server. [Redesign_2023] */
+"_connection_card_action_cancel" = "Ακύρωση";
+
+/* Home screen: Connection card hint on hover (macOS) [Redesign_2023] */
+"_show_connection_details_button_hint" = "Εμφάνιση λεπτομερειών σύνδεσης";
+
+/* Home screen: pin this connection in the recents view. [Redesign_2023] */
+"_action_home_pin" = "Καρφίτσωμα";
+
+/* Home screen: unpin this connection from the recents view. [Redesign_2023] */
+"_action_home_unpin" = "Ξεκαρφίτσωμα";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. Followed by images of flags representing some of the countries free users can connect to, and the count of additional countries beyond those. [Redesign_2023] */
+"home_fastest_connection_selection_description" = "Επιλέχθηκε αυτόματα από";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. %@ represents the number of countries free users can be connected to, in addition the ones represented by the flags preceding this number. [Redesign_2023] */
+"home_fastest_connection_additional_country_count" = "+%@";
+
+/* Secure core: connected to a country via another country. %@ is the country through which we are transiting to get to the final destination. [Redesign_2023] */
+"_secure_core_via_country" = "μέσω %@";
+
+/* Secure core: connected to a country via the fastest hop. */
+"_secure_core_via_fastest" = "μέσω της ταχύτερης χώρας";
+
+/* Connection status title when user is not connected to a VPN [Redesign_2023] */
+"connection_status_unprotected" = "Είστε απροστάτευτοι";
+
+/* Connection status when zero peer killswitch is enabled */
+"connection_status_disconnectedByKillswitch" = "Αποσύνδεση λόγω Kill Switch";
+
+/* Connection status title when user is initiating connection to a VPN [Redesign_2023] */
+"connection_status_protecting" = "Προστασία της ψηφιακής σας ταυτότητας";
+
+/* Connection status title when user is connected to a VPN [Redesign_2023] */
+"connection_status_protected" = "Προστατευμένο";
+
+/* Connection status title while VPN status is unknown */
+"connection_status_loading" = "Φόρτωση";
+
+/* Button title when user is on lower tier than the server requires [Redesign_2023] */
+"upsell_get_plus" = "Αποκτήστε Plus";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - advertisements blocked */
+"netshield_stats_hint_ads" = "Οι διαφημιστικοί ιστότοποι χρησιμοποιούν cookies και ιχνηλάτες για να σας στοχεύσουν.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - trackers stopped */
+"netshield_stats_hint_trackers" = "Οι ιχνηλάτες είναι ιστότοποι τρίτων που συλλέγουν, αποθηκεύουν και πωλούν πληροφορίες σχετικά με τη δραστηριότητά σας στον ιστό.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - data saved */
+"netshield_stats_hint_data" = "Εκτιμώμενο μέγεθος διαφημίσεων, ιχνηλατών και κακόβουλου λογισμικού που έχει αποκλείσει το NetShield.";
+
+"_netshield_stats_data_saved" = "Δεδομένα\nσωθήκαν";
+
+/* The count of trackers/ads blocked in thousands */
+"_netshield_stats_blocked_K" = "%@ K";
+
+/* The count of trackers/ads blocked in millions */
+"_netshield_stats_blocked_M" = "%@ M";
+
+/* The count of trackers/ads blocked in billions */
+"_netshield_stats_blocked_G" = "%@ G";
+
+/* The count of trackers/ads blocked in trillions */
+"_netshield_stats_blocked_T" = "%@ T";
+
+/* The count of trackers/ads blocked in quadrillions */
+"_netshield_stats_blocked_P" = "%@ P";
+
+/* The count of trackers/ads blocked in sextillions */
+"_netshield_stats_blocked_E" = "%@ E";
+
+/* Connection details screen: Title before connection details table (macOS and iOS) [Redesign_2023] */
+"_connection_details_title" = "Λεπτομέρειες σύνδεσης";
+
+/* Connection details screen: Connected for (macOS and iOS) [Redesign_2023] */
+"_connection_details_connected_for" = "Συνδεδεμένο για";
+
+/* Connection details screen: Country (macOS and iOS) [Redesign_2023] */
+"_connection_details_country" = "Χώρα";
+
+/* Connection details screen: City (macOS and iOS) [Redesign_2023] */
+"_connection_details_city" = "Πόλη";
+
+/* Connection details screen: Server (macOS and iOS) [Redesign_2023] */
+"_connection_details_server" = "Διακομιστής";
+
+/* Connection details screen: Server load (macOS and iOS) [Redesign_2023] */
+"_connection_details_server_load" = "Φορτίο διακομιστή";
+
+/* Connection details screen: Protocol (macOS and iOS) [Redesign_2023] */
+"_connection_details_protocol" = "Πρωτόκολλο";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_my" = "Η IP μου";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_vpn" = "VPN IP";
+
+/* Connection details screen: IP view - text shown instead of IP when app can't determine the IP address (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_unavailable" = "Μη διαθέσιμο";
+
+/* Connection details screen: Tor feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_tor" = "Tor";
+
+/* Connection details screen: Tor feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_tor" = "Μπορείτε να συνδεθείτε σε ιστότοπους .onion με το κανονικό σας πρόγραμμα περιήγησης.";
+
+/* Connection details screen: P2P feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_p2p" = "P2P";
+
+/* Connection details screen: P2P feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_p2p" = "Ομότιμη κοινή χρήση αρχείων είναι ενεργοποιημένη σε αυτόν το διακομιστή.";
+
+/* Connection details screen: Smart Routing title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_smart_routing" = "Smart Routing";
+
+/* Connection details screen: Smart routing description (macOS and iOS). %@1 is the hosting country of the server, and %@2 is where the traffic will appear to be originating from. */
+"_connection_details_feature_description_smart_routing" = "Οι διακομιστές βρίσκονται σε %1$@, αλλά θα φαίνεται ότι περιηγείστε από %2$@.";
+
+/* Connection details screen: Secure core title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_secure_core" = "Secure Core";
+
+/* Connection details screen: Secure core description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_secure_core" = "Η δραστηριότητά σας κρυπτογραφείται πίσω από 2 διακομιστές VPN υψηλής ασφάλειας.";
+
+/* Connection details screen: Streaming feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_streaming" = "Μετάδοση";
+
+/* Connection details screen: Streaming feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_streaming" = "Αυτός ο διακομιστής έχει βελτιστοποιηθεί για αναπαραγωγή τηλεόρασης και ταινιών.";
+
+/* Connection details screen: Title of the section that lists VPN connection features (like P2P, Tor, etc.) (macOS and iOS) [Redesign_2023] */
+"_connection_details_features_title" = "Χαρακτηριστικά";
+
+/* Connection details screen: Info button text, that show more info about given VPN feature (macOS and iOS) [Redesign_2023] */
+"_connection_details_info_button" = "Πληροφορίες";
+
+/* Title of the deprecated protocol alert. Shown when the user attempts to connect to a profile with OpenVPN */
+"_alert_protocol_deprecated_title" = "Μη διαθέσιμο πρωτόκολλο";
+
+/* Body of the deprecated protocol alert on MacOS. Shown when the user attempts to connect to a profile with OpenVPN. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). The 'Learn More' text is a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple */
+"_alert_protocol_deprecated_body_macos" = "Αυτό το προφίλ χρησιμοποιεί ένα πρωτόκολλο που είναι παλιό και δεν υποστηρίζεται πλέον. Κάντε κλικ στην επιλογή \"Ενημέρωση\" για να μεταβείτε στη χρήση του προεπιλεγμένου πρωτοκόλλου Smart. Μάθετε περισσότερα";
+
+/* The text inside the deprecated protocol alert that should be displayed as a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple (MacOS only) */
+"_alert_protocol_deprecated_link_text" = "Μάθετε περισσότερα";
+
+/* Body of the deprecated protocol alert on iOS. Shown when the user attempts to connect to a profile with OpenVPN or IKEv2. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). */
+"_alert_protocol_deprecated_body_ios" = "Αυτό το προφίλ χρησιμοποιεί ένα πρωτόκολλο που είναι παλιό και δεν υποστηρίζεται πλέον. Κάντε κλικ στην επιλογή \"Ενημέρωση\" για να μεταβείτε στη χρήση του προεπιλεγμένου πρωτοκόλλου Smart.";
+
+/* Text for the 'Enable Smart protocol' action of the deprecated protocol alert. The alert is shown when the user attempts to quick connect, or connect to a profile that uses a deprecated protocol. This action enables Smart protocol, but does not continue the connection. */
+"_alert_protocol_deprecated_enable_smart" = "Ενημέρωση";
+
+/* Text for the 'Learn more' action of the deprecated protocol alert on iOS. When tapped, opens https://protonvpn.com/blog/remove-vpn-protocols-apple in the device browser */
+"_alert_protocol_deprecated_learn_more" = "Μάθετε περισσότερα";
+
+/* Text for the 'Close' action of the deprecated protocol alert. */
+"_alert_protocol_deprecated_close" = "Κλείσιμο";
+
+/* Title at the top of the Settings tab [Redesign_2023] */
+"_settings_title" = "Ρυθμίσεις";
+
+/* Title of the 'Account' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_account" = "Λογαριασμός";
+
+/* Title of the 'Features' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_features" = "Χαρακτηριστικά";
+
+/* Title of the 'Connection' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_connection" = "Σύνδεση";
+
+/* Title of the 'General' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_general" = "Γενικά";
+
+/* Title of the 'Support' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_support" = "Υποστήριξη";
+
+/* Title of the 'Improve Proton' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_improve_proton" = "Βελτιώστε το Proton";
+
+/* Title of the NetShield cell in the Settings tab [Redesign_2023] */
+"_settings_title_netshield" = "NetShield";
+
+/* Title of the KillSwitch cell in the Settings tab [Redesign_2023] */
+"_settings_title_kill_switch" = "Kill Switch";
+
+/* Title of the Protocol cell in the Settings tab [Redesign_2023] */
+"_settings_title_protocol" = "Πρωτόκολλο";
+
+/* Title of the VPN Accelerator cell in the Settings tab [Redesign_2023] */
+"_settings_title_vpn_accelerator" = "VPN Accelerator";
+
+/* Title of the Advanced Settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_advanced" = "Προηγμένες ρυθμίσεις";
+
+/* Title of the Theme cell in the Settings tab [Redesign_2023] */
+"_settings_title_theme" = "Θέμα";
+
+/* Title of the Beta Access cell in the Settings tab [Redesign_2023] */
+"_settings_title_beta_access" = "Πρόσβαση Beta";
+
+/* Title of the Widget cell in the Settings tab [Redesign_2023] */
+"_settings_title_widget" = "Widget";
+
+/* Title of the Support Center cell in the Settings tab [Redesign_2023] */
+"_settings_title_support_center" = "Κέντρο υποστήριξης";
+
+/* Title of the Report an Issue cell in the Settings tab [Redesign_2023] */
+"_settings_title_report_issue" = "Αναφορά προβλήματος";
+
+/* Title of the Debug Logs cell in the Settings tab [Redesign_2023] */
+"_settings_title_debug_logs" = "Αρχεία εντοπισμού σφαλμάτων";
+
+/* Title of the Help us fight censorship cell in the Settings tab [Redesign_2023] */
+"_settings_title_censorship" = "Βοηθήστε μας να καταπολεμήσουμε τη λογοκρισία";
+
+/* Title of the Rate Proton VPN cell in the Settings tab [Redesign_2023] */
+"_settings_title_rate" = "Βαθμολογήστε το Proton VPN";
+
+/* Title of the Restore default settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_restore_default_settings" = "Επαναφορά προεπιλεγμένων ρυθμίσεων";
+
+/* Title of the Sign Out cell in the Settings tab [Redesign_2023] */
+"_settings_title_sign_out" = "Αποσύνδεση";
+
+/* Text describing the app version in the footer of the Settings tab. %@ will be replaced by a version number in the form of 5.0.0 (1234567890) [Redesign_2023] */
+"_settings_app_version" = "Έκδοση εφαρμογής: %@";
+
+/* Title of the "Sign in to another device" cell in the Settings tab */
+"_settings_title_qr_code_sign_in" = "Σύνδεση σε άλλη συσκευή";
+
+/* Represents the ON state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_on" = "Ενεργό";
+
+/* Represents the OFF state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_off" = "Ανενεργό";
+
+/* Represents the ON state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_on" = "Ενεργό";
+
+/* Represents the OFF state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_off" = "Ανενεργό";
+
+/* Represents a value of Auto for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_auto" = "Αυτόματο";
+
+/* Represents a value of dark mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_dark" = "Σκοτεινό";
+
+/* Represents a value of light mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_light" = "Φωτεινό";
+
+/* Represents a value of Auto for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view. An asterisk is appended to this string to point to a disclaimer below, clarifying that the app theme will be based on the system theme [Redesign_2023] */
+"_settings_theme_label_auto" = "Αυτόματο*";
+
+/* Represents a value of dark mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_dark" = "Σκοτεινό";
+
+/* Represents a value of light mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_light" = "Φωτεινό";
+
+/* UDP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_udp" = "Ταχύτητα (UDP)";
+
+/* TCP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_tcp" = "Αξιοπιστία (TCP)";
+
+/* Description of the smart protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_smart" = "Επιλέγει αυτόματα το καλύτερο πρωτόκολλο για τη σύνδεσή σας.";
+
+/* Description of the WireGuard (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_udp" = "Γρήγορο, ασφαλές και αποτελεσματικό. Το WireGuard είναι πιο αποδοτικό για την μπαταρία από άλλα πρωτόκολλα.";
+
+/* Description of the WireGuard (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tcp" = "Γρήγορο, ασφαλές και αποτελεσματικό. Το WireGuard είναι δύσκολο να εντοπιστεί και να αποκλειστεί.";
+
+/* Description of the Stealth (WireGuard TLS) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tls" = "Ξεπερνά τα μπλοκαρίσματα VPN κρύβοντας τη σύνδεσή σας VPN από τους λογοκριτές. Αυτό το πρωτόκολλο είναι ανθεκτικό στο DPI (deep packet inspection), αλλά μπορεί να μην είναι τόσο γρήγορο όσο άλλα πρωτόκολλα. Το Stealth είναι αποκλειστικό για το Proton VPN.";
+
+/* Description of the OpenVPN (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_udp" = "Καθιερωμένο, καλά δοκιμασμένο και ασφαλές. Το OpenVPN είναι λιγότερο αποδοτικό στην μπαταρία από ορισμένα άλλα πρωτόκολλα.";
+
+/* Description of the OpenVPN (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_tcp" = "Καθιερωμένο, καλά δοκιμασμένο και ασφαλές. Το OpenVPN είναι αξιόπιστο σε κακές συνθήκες δικτύου, αλλά μπορεί να μην είναι τόσο γρήγορο όσο άλλα πρωτόκολλα.";
+
+/* Description of the IKEv2 protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_ikev2" = "Γρήγορο, ασφαλές και σταθερό— αλλά πιο εύκολο για τους λογοκριτές να το εντοπίσουν και να το μπλοκάρουν.";
+
+/* Text displayed next to the title of the cell of the recommended protocol in Protocol Settings. Displayed in uppercase, with a border around it. [Redesign_2023] */
+"_settings_protocol_tag_recommended" = "ΠΡΟΤΕΙΝΟΜΕΝΑ";
+
+/* Text displayed next to the titles of cells of any new protocols in Protocol Settings. Displayed in uppercase, with a border around it.  [Redesign_2023] */
+"_settings_protocol_tag_new" = "ΝΕΟ";
+
+/* Footer at the bottom of the Protocol Settings screen. Formatted with markdown, to embed a hyperlink to https://protonvpn.com/blog/whats-the-best-vpn-protocol/ [Redesign_2023] */
+"_settings_protocol_footer" = "Ένα πρωτόκολλο VPN καθορίζει τον τρόπο με τον οποίο μετακινούνται τα δεδομένα μεταξύ ενός διακομιστή VPN και της συσκευής σας. **[Μάθετε περισσότερα](https://protonvpn.com/blog/whats-the-best-vpn-protocol/)**";
+
+/* Title of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_title" = "Ενεργή Σύνδεση VPN";
+
+/* Body of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_body" = "Αλλάζοντας πρωτόκολλα θα τερματιστεί η τρέχουσα σύνδεση σας στο VPN.";
+
+/* Cancel button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_cancel" = "Ακύρωση";
+
+/* Confirmation button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_continue" = "Συνέχεια";
+
+/* Error title warning the user that one of the device's interfaces has a badly-configured local network. This can result in traffic leaks if the user is not careful. */
+"_bad_interface_ip_range_alert_title" = "Κακή διεπαφή δικτύου";
+
+/* Error message indicating that one of the device's interfaces to the local network is poorly configured, which can result in traffic leaks if Kill Switch is not enabled. %@1 is the name of the bad network interface, %@2 is the IP and network prefix assigned to that interface in CIDR notation (an example would be 10.0.1.3/24). */
+"_prompt_kill_switch_due_to_bad_interface_ip_range" = "Το τοπικό σας δίκτυο ενδέχεται να μην είναι ασφαλές (η διεπαφή '%@' έχει την IP και το πρόθεμα '%@'). Τα δεδομένα σας ενδέχεται να αποστέλλονται χωρίς κρυπτογράφηση μέσω του τοπικού δικτύου. Η ενεργοποίηση της λειτουργίας Kill Switch θα αποκλείσει αυτήν την κίνηση. Οι συνδέσεις με τοπικά περιφερειακά θα διακοπούν.";
+
+/* Section header with count */
+"cities_section_title" = "Πόλεις (%@)";
+
+/* Section header with count */
+"states_section_title" = "Πολιτείες (%@)";
+
+/* Title of the search screen */
+"search_title" = "Αναζήτηση";
+
+/* Title of the Search screen infographic */
+"search_subtitle" = "Αναζήτηση οποιασδήποτε τοποθεσίας";
+
+/* Section header in search */
+"search_countries" = "Χώρες";
+
+/* Sample countries the user can search for */
+"search_countries_sample" = "Ελβετία, ΗΠΑ, Ιταλία...";
+
+/* Section header in search */
+"search_cities" = "Πόλεις";
+
+/* Section header in search */
+"search_states" = "Πολιτείες";
+
+/* Sample cities the user can search for */
+"search_cities_sample" = "Νέα Υόρκη, Λονδίνο, Τόκυο...";
+
+/* Section header in Search */
+"search_servers" = "Διακομιστές";
+
+/* Sample servers the user can search for */
+"search_servers_sample" = "JP#50, CA#3, IT#14...";
+
+/* Section header in search */
+"search_us_regions" = "Περιοχές ΗΠΑ";
+
+/* Sample US regions the user can search for */
+"search_us_regions_sample" = "Καλιφόρνια, Φλόριδα, Κολοράντο...";
+
+/* Title shown when nothing is found in search */
+"search_no_results_title" = "Δεν βρέθηκαν αποτελέσματα";
+
+/* Subtitle shown when nothing is found in search */
+"search_no_results_subtitle" = "Παρακαλούμε δοκιμάστε διαφορετική λέξη";
+
+/* Header for the recent searches section in search */
+"search_recent_header" = "Πρόσφατη προβολή";
+
+/* Button to clear recent searches history */
+"search_recent_clear" = "Καθαρισμός";
+
+/* Title for the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_title" = "Το ιστορικό σας αναζητήσεων θα χαθεί. Συνέχιση;";
+
+/* Cancel button title in the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_cancel" = "Ακύρωση";
+
+/* Confirmation button title in alert asking for confirmation before deleting recent searches */
+"search_recent_clear_continue" = "Συνέχεια";
+
+/* Placeholder text showing in the search bar on the search screen */
+"search_bar_placeholder" = "Χώρα, Πόλη ή Διακομιστής";
+
+/* Subtitle for the upsell banner shown to free users in search */
+"search_upsell_subtitle" = "Περισσότερες τοποθεσίες = περισσότερο αποφραγμένο περιεχόμενο + επιπλέον διασφάλιση + υψηλότερες ταχύτητες";
+
+/* Section header in search */
+"search_secure_core_countries" = "Χώρες Secure Core";
+
+/* Section header in search */
+"search_results_countries" = "Χώρες";
+
+/* Section header in search */
+"search_results_cities" = "Πόλεις";
+
+/* Section header in search */
+"_free_servers" = "Δωρεάν διακομιστές";
+
+/* Section header in search */
+"_plus_servers" = "Διακομιστές Plus";
+
+/* Section header in search (RTL/LTR) */
+"search_results_countries_count" = "Χώρες (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_cities_count" = "Πόλεις (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_secure_core_countries_count" = "Χώρες Secure Core (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_free_servers_count" = "Δωρεάν Διακομιστές (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_plus_servers_count" = "Διακομιστές Plus (%d)";
+
+/* Upgrade plan button title */
+"modals_get_plus" = "Αναβάθμιση";
+
+/* Dismiss upsell screen button title */
+"modals_upsell_stay_free" = "Όχι τώρα";
+
+/* Subtitle of All Countries, NetShield and Secure Core upsell screens */
+"modals_upsell_features_subtitle" = "Όταν γίνει αναβάθμισή στο πλάνο Plus";
+
+/* Title of the Moderate NAT upsell screen */
+"modals_upsell_moderate_nat_title" = "Αναβαθμίστε την εμπειρία παιχνιδιού σας";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle" = "Ξεκλειδώστε το NAT τύπου 2 με το VPN Plus";
+
+/* Bold part of the subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle_bold" = "NAT τύπου 2";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_gaming" = "Βελτιώστε την απόδοση των διαδικτυακών παιχνιδιών και βιντεοκλήσεων";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_direct_connections" = "Το NAT τύπου 2 (μέτριο) βελτιστοποιεί την ταχύτητα και τη σταθερότητα επιτρέποντας άμεσες συνδέσεις μεταξύ συσκευών";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_streaming" = "Μεταδώστε τις αγαπημένες σας ταινίες";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_highSpeed" = "Περιήγηση με ύψιστη ταχύτητα (10 Gbps)";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_netshield" = "Φραγή διαφημίσεων και κακόβουλου λογισμικού με NetShield";
+
+/* Title of the NetShield upsell screen */
+"modals_upsell_net_shield_title" = "Απολαύστε περιήγηση χωρίς διαφημίσεις με το NetShield";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_ads" = "Αποκλεισμός διαφημίσεων και ιχνηλατών";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_malware" = "Προστασία της συσκευής σας από κακόβουλο λογισμικό";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_highSpeed" = "Περιήγηση με ύψιστη ταχύτητα";
+
+/* Title of the Secure Core upsell screen */
+"modals_upsell_secure_core_title" = "Διπλή κρυπτογράφηση με Secure Core";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_route" = "Περιηγηθείτε μέσω υπέρ ασφαλών διακομιστών στην Ελβετία, τη Σουηδία και την Ισλανδία";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_layer" = "Επιπρόσθετο επίπεδο κρυπτογράφησης στη σύνδεση VPN σας";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_attacks" = "Προστασία από δικτυακές επιθέσεις";
+
+/* Title of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_title" = "Περιηγηθείτε σε ακόμα υψηλότερες ταχύτητες";
+
+/* Subtitle of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_subtitle" = "Ξεκλειδώστε ταχύτερους, λιγότερο γεμάτους διακομιστές με ταχύτητες έως και 10 Gbps.";
+
+/* Subtitle of the Customization scren */
+"modals_new_upsell_customization_subtitle" = "Πρόσβαση σε συσκευές στο τοπικό σας δίκτυο (LAN) με το VPN Plus.";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_new_upsell_moderate_nat_subtitle" = "Βελτιώστε την απόδοση των διαδικτυακών παιχνιδιών και βιντεοκλήσεων με το NAT τύπου 2.";
+
+/* Title of Netshield upsell screen */
+"modals_new_upsell_netshield_title" = "Απολαύστε περιήγηση χωρίς διαφημίσεις";
+
+/* Subtitle of Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle" = "Αποκλεισμός διαφημίσεων, ιχνηλατών και κακόβουλου λογισμικού με το NetShield.";
+
+/* The bold portion of the subtitle of the Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle_bold" = "NetShield";
+
+/* Title of Secure Core upsell screen */
+"modals_new_upsell_secure_core_title" = "Διπλασιάστε την προστασία σας";
+
+/* Subtitle of Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle" = "Προσθέστε άλλο ένα επίπεδο κρυπτογράφησης στη σύνδεσή σας VPN με το Secure Core.";
+
+/* The bold portion of the subtitle of the Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle_bold" = "Secure Core";
+
+/* Title of All Countries upsell screen */
+"modals_new_upsell_all_countries_title" = "Πρόσβαση σε όλες τις χώρες";
+
+/* The bold portion of the subtitle of All Countries upsell screen */
+"modals_new_upsell_all_countries_subtitle_bold" = "VPN Plus";
+
+/* Title of Country upsell screen */
+"modals_new_upsell_country_title" = "Θέλετε να συνδεθήτε σε μια συγκεκριμένη χώρα;";
+
+/* Subtitle of Country upsell screen */
+"modals_new_upsell_country_subtitle" = "Ξεκλειδώστε την επιλογή χώρας με το VPN Plus.";
+
+/* Subtitle of Profiles upsell screen */
+"modals_new_upsell_profiles_subtitle" = "Ξεκλειδώστε τα προφίλ με το VPN Plus.";
+
+/* Title of the Secure Core discouragement screen */
+"modals_discourage_secure_core_title" = "Σημείωση για την ταχύτητα...";
+
+/* Subtitle of the Secure Core discouragement screen */
+"modals_discourage_secure_core_subtitle" = "Η επιλογή \"Secure Core\" προσφέρει το υψηλότερο επίπεδο ασφάλειας και ιδιωτικότητας αλλά μπορεί να επηρεάσει την ταχύτητα πρόσβασής σας στο Internet. Αν χρειάζεστε καλύτερη απόδοση, μπορείτε να απενεργοποιήσετε την επιλογή \"Secure Core\".";
+
+/* Turn off Secure Core discouragement screen */
+"modals_discourage_secure_core_dont_show" = "Να μην εμφανιστεί ξανά";
+
+/* Positive user action on Secure Core discouragement screen */
+"modals_discourage_secure_core_activate" = "Ενεργοποίηση Secure Core";
+
+/* Title of the New Brand screen */
+"new_plans_brand_title" = "Ενημερωμένο Proton, ενοποιημένη προστασία";
+
+/* Subtitle of the New Brand screen */
+"new_plans_brand_subtitle" = "Παρουσίαση ανανεωμένης όψης του Proton.\nΠολλές υπηρεσίες, μία αποστολή. Καλώς ήρθατε σε ένα διαδίκτυο όπου η ιδιωτικότητα είναι η προεπιλογή.";
+
+/* Title of "done" button in New Brand screen */
+"new_plans_brand_got_it" = "Το κατάλαβα";
+
+/* Common button title */
+"modals_common_cancel" = "Ακύρωση";
+
+/* Common button title */
+"modals_common_learn_more" = "Μάθετε περισσότερα";
+
+/* Common button title */
+"modals_common_next" = "Επόμενο";
+
+/* Common button title */
+"modals_common_get_started" = "Ξεκινήστε";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Παρακαλούμε αποσυνδέστε μια άλλη συσκευή για να συνδεθείτε σε αυτή ή αναβαθμίστε σε %@";
+
+/* Description of user account update screen */
+"maximum_device_limit" = "Για να συνδέσετε αυτήν τη συσκευή, παρακαλούμε αποσυνδέστε μια άλλη.";
+
+/* Title of streaming upsell modal */
+"upsell_streaming_title" = "Ροή σε 4K";
+
+/* Subtitle of streaming upsell modal */
+"upsell_streaming_subtitle" = "Απολαύστε τις αγαπημένες σας ταινίες και τηλεοπτικές εκπομπές από οπουδήποτε στον κόσμο.";
+
+/* Title of p2p support upsell modal */
+"upsell_p2pSupport_title" = "Ξεκλείδωμα ομότιμων λήψεων (P2P) και κοινής χρήσης αρχείων";
+
+/* Subtitle of p2p support upsell modal */
+"upsell_p2pSupport_subtitle" = "Βελτιώστε τις ταχύτητες μεταφόρτωσης και λήψης ενώ αποκρύπτετε τη διεύθυνση IP σας.";
+
+/* Title of port forwarding upsell modal */
+"upsell_pfSupport_title" = "Βελτιώστε την ταχύτητα P2P";
+
+/* Subtitle of port forwarding support upsell modal */
+"upsell_pfSupport_subtitle" = "Ενισχύστε την απόδοση κοινής χρήσης αρχείων peer-to-peer (P2P) με το VPN Plus.";
+
+/* Title of devices upsell modal */
+"upsell_devices_title" = "Προστατέψτε 10 συσκευές ταυτόχρονα";
+
+/* Subtitle of devices upsell modal */
+"upsell_devices_subtitle" = "Το Proton VPN είναι διαθέσιμο σε 8 διαφορετικές πλατφόρμες.";
+
+/* Title of torOverVPN upsell modal */
+"upsell_torOverVPN_title" = "Αποκτήστε πρόσβαση στο δίκτυο Tor με ένα πάτημα";
+
+/* Subtitle of torOverVPN upsell modal */
+"upsell_torOverVPN_subtitle" = "Συνδεθείτε σε κρυφές υπηρεσίες και ιστότοπους onion με το κανονικό σας πρόγραμμα περιήγησης.";
+
+/* Title of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_title" = "Περιηγηθείτε με ακόμα υψηλότερες ταχύτητες (έως 10 Gbps)";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_faster_servers" = "Αποκτήστε πρόσβαση σε ταχύτερους και λιγότερο πολυσύχναστους διακομιστές.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds" = "Αυξήστε τις ταχύτητες σύνδεσης έως και 400%% με το VPN Accelerator.";
+
+/* Bold part of the feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds_bold" = "VPN Accelerator.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_distant_servers" = "Βελτιωμένη ταχύτητα και σταθερότητα όταν συνδέεστε σε απομακρυσμένους διακομιστές.";
+
+/* Title of Customization upsell modal */
+"upsell_customization_title" = "Ξεκλειδώστε προχωρημένες προσαρμογές VPN";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_access_LAN" = "Πρόσβαση σε συσκευές στο τοπικό σας δίκτυο (LAN)";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_access_LAN_bold" = "τοπικό δίκτυο (LAN)";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_profiles" = "Αποθηκεύστε συνδέσεις που χρησιμοποιούνται συχνά με το προφίλ τους";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_profiles_bold" = "προφίλ";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_quick_connect" = "Αποκτήστε ταχύτερη πρόσβαση στα προφίλ σας με τη Γρήγορη Σύνδεση";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_quick_connect_bold" = "Γρήγορη Σύνδεση";
+
+/* Title of Profiles upsell modal */
+"upsell_profiles_title" = "Αποκτήστε γρήγορη πρόσβαση στις συχνές συνδέσεις σας";
+
+/* Subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle" = "Ξεκλειδώστε τα προφίλ με το VPN Plus";
+
+/* First bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_1" = "προφίλ";
+
+/* Second bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_2" = "VPN Plus";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_location" = "Αποθηκεύστε τον διακομιστή, την πόλη ή τη χώρα που προτιμάτε.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_protocols" = "Ορίστε προσαρμοσμένα πρωτόκολλα και premium χαρακτηριστικά VPN.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_auto_connect" = "Ρυθμίστε την αυτόματη σύνδεση για ακόμα πιο γρήγορη πρόσβαση.";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_any_location" = "Επιλέξτε οποιαδήποτε τοποθεσία";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_even_higher_speed" = "Ακόμα υψηλότερη ταχύτητα VPN";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_geoblocked_content" = "Πρόσβαση σε γεωγραφικά μπλοκαρισμένο περιεχόμενο";
+
+/* Feature of Country upsell modal */
+"upsell_countries_higher_speeds" = "Ακόμα υψηλότερη ταχύτητα VPN";
+
+/* Feature of Country upsell modal */
+"upsell_countries_money_back" = "Εγγύηση Επιστροφής Χρημάτων εντός 30 ημερών";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_title" = "Θέλετε να επιλέξετε μια συγκεκριμένη χώρα;";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_subtitle" = "Ξεκλειδώστε την επιλογή χώρας με το VPN Plus";
+
+/* Bold part of the feature of Country upsell modal */
+"upsell_country_feature_subtitle_bold" = "επιλογή χώρας";
+
+/* Title of the "What's new" screen */
+"modals_whats_new" = "Τι νέο υπάρχει";
+
+/* Button Title of the "What's new" screen */
+"modals_whats_new_button_title" = "Ρίξτε μια ματιά";
+
+/* Title of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_title" = "Νέα εμφάνιση, ίδια προστασία";
+
+/* Subtitle of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_subtitle" = "Ανανεώσαμε τα σχέδιά μας και μετακινήσαμε ορισμένα πράγματα για να κάνουμε την εφαρμογή πιο εύχρηστη.";
+
+/* Title of recents related content of the "What's new" screen */
+"modals_whats_new_recents_title" = "Παρουσιάζουμε τα Πρόσφατα";
+
+/* Subtitle of recents related content of the "What's new" screen */
+"modals_whats_new_recents_subtitle" = "Τώρα είναι ακόμα πιο εύκολο να επανασυνδεθείτε στους αγαπημένους σας διακομιστές. Προβάλετε τις πιο πρόσφατες συνδέσεις σας στην αρχική οθόνη ή καρφιτσώστε τις για γρήγορη πρόσβαση.";
+
+/* Title of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_title" = "Οι πύλες έχουν μετακινηθεί";
+
+/* Subtitle of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_subtitle" = "Τώρα μπορείτε να αποκτήσετε πρόσβαση στους αποκλειστικούς διακομιστές του οργανισμού σας από την κύρια περιήγηση.";
+
+/* Displayed when the user clicks "Connect to Random Server" after they've just clicked it. */
+"upsell_specific_location_subtitle" = "Αποκτήστε απεριόριστες αλλαγές με το VPN Plus";
+
+/* Displayed when the user clicks "Change server" after they've just changed it. */
+"upsell_specific_location_subtitle2" = "Με το Proton Free, μπορείτε να αλλάζετε διακομιστές μερικές φορές την ώρα. Αποκτήστε απεριόριστες αλλαγές διακομιστών με το VPN Plus.";
+
+/* Displayed when the user clicks "Connect to Random Server" too many times in a given time interval. */
+"upsell_specific_location_title" = "Έχετε φτάσει τον μέγιστο αριθμό αλλαγών σε Δωρεάν διακομιστές προς το παρόν.";
+
+/* The button text that will appear when the user has waited for the countdown and can proceed without upgrading. */
+"upsell_specific_location_change_server_button_title" = "Αλλαγή διακομιστή";
+
+/* The name of one of the features in the Welcome screen that the user sees after upgrading */
+"welcome_upgrade_advanced_features" = "Προηγμένες λειτουργίες ασφαλείας";
+
+/* The title of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_title_plus" = "Καλώς ήλθατε στο VPN Plus";
+
+/* The title of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_title_unlimited" = "Καλώς ήλθατε στο Proton Unlimited";
+
+/* The title of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_title_fallback" = "Συγχαρητήρια!";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_subtitle_plus" = "Απολαύστε επιπλέον λειτουργίες απορρήτου, υπερφορτισμένη απόδοση και επόμενου επιπέδου προσαρμογές VPN.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited" = "Ξεκλειδώσατε όλες τις premium λειτουργίες των Proton VPN, Mail, Calendar, Drive και Pass — και 500 GB συνολικό χώρο αποθήκευσης.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited with markdown */
+"welcome_upgrade_subtitle_Unlimited_markdown" = "Έχετε ξεκλειδώσει όλες τις premium λειτουργίες Proton VPN, Mail, Calendar, Drive και Pass — και **500 GB** συνολικού αποθηκευτικού χώρου.";
+
+/* The bold portion of the subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited_bold" = "500 GB";
+
+/* The subtitle of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_subtitle_fallback" = "Έχετε αναβαθμίσει τη συνδρομή σας. Απολαύστε προηγμένες δυνατότητες απορρήτου και απόδοση επόμενου επιπέδου.";
+
+/* Welcome to Proton screen shown during onboarding. Title label. */
+"welcome_to_proton_title" = "Καλώς ήρθατε στο Proton VPN";
+
+/* Welcome to Proton screen shown during onboarding. Subtitle label. */
+"welcome_to_proton_subtitle" = "Περιηγηθείτε ιδιωτικά, αποκτήστε πρόσβαση σε αποκλεισμένο περιεχόμενο και απολαύστε την ψηφιακή ελευθερία.";
+
+/* Welcome to Proton screen shown during onboarding. Banner title label. */
+"welcome_to_proton_banner_title" = "Πιστοποιημένο VPN χωρίς αρχεία καταγραφής";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle" = "Η δραστηριότητά σας VPN προστατεύεται από τους ελβετικούς νόμους περί απορρήτου. Δε θα σας παρακολουθούμε ποτέ στο διαδίκτυο ούτε θα μοιραστούμε τις πληροφορίες σας με τρίτους.";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle_redesign" = "Δε θα καταγράψουμε ποτέ τη δραστηριότητά σας στο διαδίκτυο ούτε θα μοιραστούμε τις πληροφορίες σας με τρίτους.";
+
+/* Onboarding Get Started screen. Statistics Toggle title. */
+"onboarding_get_started_statistics_toggle_title" = "Κοινοποιήστε ανώνυμα στατιστικά χρήσης";
+
+/* Onboarding Get Started screen. Statistics Toggle subtitle. */
+"onboarding_get_started_statistics_toggle_subtitle" = "Τα δεδομένα χρήσης μας βοηθούν να ξεπεράσουμε τα μπλοκαρίσματα VPN και να βελτιώσουμε την απόδοση των εφαρμογών.";
+
+/* Onboarding Get Started screen. Crashes Toggle title. */
+"onboarding_get_started_crashes_toggle_title" = "Κοινοποιήστε ανώνυμες αναφορές σφαλμάτων";
+
+/* Onboarding Get Started screen. Crashes Toggle subtitle. */
+"onboarding_get_started_crashes_toggle_subtitle" = "Οι αναφορές σφαλμάτων μάς βοηθούν να διορθώνουμε σφάλματα, να εντοπίζουμε τείχη προστασίας και να αποφεύγουμε τα μπλοκαρίσματα VPN.";
+
+/* Title of paid plans list. */
+"upsell_plans_list_title" = "Αναβαθμίστε το απόρρητό σας";
+
+/* Subtitle of paid plans list. */
+"upsell_plans_list_subtitle" = "Αποκτήστε προηγμένες λειτουργίες απορρήτου και υψηλότερη ταχύτητα με το VPN Plus.";
+
+/* Header of paid plans list where there are more than 1 plan option to pick from. */
+"upsell_plans_list_section_header" = "Επιλέξτε το πλάνο σας";
+
+/* Main Button of paid plans list allowing user to start payments process. */
+"upsell_plans_list_validate_button" = "Αποκτήστε το VPN Plus";
+
+"onboarding_usage_stats_title" = "Κοινοποιήστε ανώνυμα στατιστικά χρήσης";
+
+"onboarding_usage_stats_description" = "Τα δεδομένα χρήσης μας βοηθούν να ξεπεράσουμε τα μπλοκαρίσματα VPN και να βελτιώσουμε την απόδοση των εφαρμογών.";
+
+"onboarding_crash_reports_title" = "Κοινοποιήστε ανώνυμες αναφορές σφαλμάτων";
+
+"onboarding_crash_reports_description" = "Οι αναφορές σφαλμάτων μάς βοηθούν να διορθώνουμε σφάλματα, να εντοπίζουμε τείχη προστασίας και να αποφεύγουμε τα μπλοκαρίσματα VPN.";
+
+"onboarding_footer" = "Αυτά τα στατιστικά στοιχεία δεν περιέχουν τη διεύθυνση IP σας και δεν μπορούν να χρησιμοποιηθούν για την αναγνώρισή σας. Δε θα τα μοιραστούμε ποτέ με τρίτους.";
+
+"onboarding_footer_learn_more" = "Μάθετε περισσότερα";
+
+/* Modal that lists countries in which servers are available to free users: Title */
+"free_connections_modal_title" = "Δωρεάν συνδέσεις";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_description" = "Το Proton Free σας συνδέει αυτόματα στον ταχύτερο διαθέσιμο διακομιστή. Αυτός θα είναι συνήθως ο πλησιέστερος διακομιστής στην τοποθεσία σας.";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_servers_description" = "Το Proton Free σας συνδέει αυτόματα με τον ταχύτερο διαθέσιμο δωρεάν διακομιστή από τις %@ δωρεάν χώρες μας. Αυτός θα είναι συνήθως ο πλησιέστερος διακομιστής στην τοποθεσία σας.";
+
+/* Modal that lists countries in which servers are available to free users: banner with CTA */
+"free_connections_modal_banner" = "Αποκτήστε παγκόσμια κάλυψη με το VPN Plus";
+
+/* Text on upsell banner in country list */
+"_free_banner_text" = "Αποκτήστε παγκόσμια κάλυψη με το VPN Plus";
+
+/* Title of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_title" = "Δεν είναι η χώρα που θέλατε;";
+
+/* Subtitle of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_subtitle" = "Αναβάθμιση για να επιλέξετε οποιονδήποτε διακομιστή";
+
+/* Text of banner shown on macOS apps to upsell users who want to select a country */
+"_wrong_country_banner_text" = "Δεν είναι η χώρα που θέλατε; Αναβαθμίστε για να επιλέξετε οποιονδήποτε διακομιστή";
+
+/* ReportBugwindow title */
+"_br_window_title" = "Αναφορά προβλήματος";
+
+/* ReportBug 1st step title */
+"_br_1_title" = "Τι πρόβλημα αντιμετωπίζεται;";
+
+/* ReportBug 2nd step (Quick fixes) title */
+"_br_2_title" = "Πρόχειρες λύσεις";
+
+/* ReportBug 2nd step (Quick fixes) subtitle */
+"_br_2_subtitle" = "Αυτές οι υποδείξεις μπορεί να βοηθήσουν στην ταχύτερη επίλυση του προβλήματός σας.";
+
+/* ReportBug 2nd step (Quick fixes) text under the list of suggestions */
+"_br_2_footer" = "Δε δούλεψε;";
+
+/* ReportBug 2nd step (Quick fixes) button to go to the next step */
+"_br_2_button_next" = "Επικοινωνήστε μαζί μας";
+
+/* ReportBug 2nd step (Quick fixes) cancel button */
+"_br_2_button_cancel" = "Ακύρωση";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_send" = "Αποστολή αναφοράς";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_sending" = "Γίνεται αποστολή";
+
+/* ReportBug 3rd step (form) email field name */
+"_br_3_email" = "Email";
+
+/* ReportBug 3rd step (form) username field name */
+"_br_3_username" = "Όνομα Χρήστη";
+
+/* ReportBug 3rd step (form) field to ask for includeing logs */
+"_br_3_logs_field" = "Αποστολή καταχωρήσεων σφαλμάτων";
+
+/* ReportBug 3rd step (form) logs description */
+"_br_3_logs_description" = "Το αρχείο καταγραφής είναι ένα τύπος αρχείου που μας υποδεικνύει τις ενέργειες που έγιναν και οδήγησαν σε σφάλμα. Θα χρησιμοποιήσουμε αυτά τα αρχεία, μόνο, για να βοηθήσουμε τους τεχνικούς μας στην επίλυση σφαλμάτων.";
+
+/* ReportBug 3rd step (form): message shown if user disabled logs */
+"_br_3_logs_disabled" = "Οι καταχωρήσεις σφαλμάτων μας βοηθούν στην επίλυση του θέματός σας! Αν δεν τα συμπεριλάβετε, ίσως να μην μπορούμε να το ερευνήσουμε πλήρως.";
+
+/* ReportBug success window: title text */
+"_br_success_title" = "Ευχαριστούμε για τα σχόλιά σας";
+
+/* ReportBug success window: subtitle text */
+"_br_success_subtitle" = "Θα σας απαντήσουμε αμέσως μόλις μπορέσουμε.";
+
+/* ReportBug success window: button */
+"_br_success_button" = "Το κατάλαβα";
+
+/* ReportBug success window: title text */
+"_br_failure_title" = "Η αναφορά σας δε στάλθηκε.";
+
+/* ReportBug success window: retry button */
+"_br_failure_button_retry" = "Προσπαθήστε ξανά";
+
+/* ReportBug success window: troubleshoot button */
+"_br_failure_button_troubleshoot" = "Αντιμετώπιση προβλημάτων";
+
+/* Title of the view nudging users to update before filling Bug Report */
+"_update_view_title" = "Ενημέρωση Proton VPN";
+
+/* Description text of the view nudging users to update before filling Bug Report */
+"_update_view_description" = "Σε παλαιότερες εκδόσεις του Proton VPN, είναι πιο πιθανό να έχετε προβλήματα.";
+
+/* Action button of the view nudging users to update before filling Bug Report */
+"_update_view_button" = "Ενημέρωση";
+
+/* Change mailbox password cell title */
+"_change_mailbox_password" = "Αλλαγή κωδικού γραμματοκιβωτίου";
+
+/* Change password cell title */
+"_change_password" = "Αλλαγή κωδικού πρόσβασης";
+
+/* Change password alert message */
+"_password_changed_successfully" = "Ο κωδικός πρόσβασης άλλαξε επιτυχώς";
+
+/* Title of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. */
+"_ike_deprecation_alert_title" = "Ενεργοποίηση IKEv2;";
+
+/* Body of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message" = "Αυτό το πρωτόκολλο θα καταργηθεί σύντομα. Εξετάστε το ενδεχόμενο μετάβασης στο Smart πρωτόκολλο. Μάθετε περισσότερα";
+
+/* Message added to the IKEv2 deprecation alert when Advanced kill switch is enabled: continuing with IKEv2 changes the setting to Standard */
+"_ike_deprecation_alert_kill_switch_downgrade_message" = "Η ρύθμιση του διακόπτη Kill Switch θα αλλάξει σε Standard.";
+
+/* Message added to the IKEv2 deprecation alert when split tunneling is switched on */
+"_disable_plutonium_message" = "Αυτό θα απενεργοποιήσει τη διαίρεση σήραγγας.";
+
+/* Link text for the hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message_link_text" = "Μάθετε περισσότερα";
+
+/* Button title for 'Continue with IKEv2' */
+"_ike_deprecation_alert_continue_button_title" = "Συνέχεια με το IKEv2";
+
+/* Button title for 'Enable Smart protocol' */
+"_ike_deprecation_alert_enable_smart_button_title" = "Ενεργοποίηση Smart protocol";
+
+/* User is trying to connect to a server that is currently unavailable. (title) */
+"_location_not_available_title" = "Διακομιστής μη διαθέσιμος";
+
+/* User is trying to connect to a server that is currently unavailable. (text) */
+"_location_not_available_text" = "Αυτός ο διακομιστής έχει καταργηθεί. Δοκιμάστε να συνδεθείτε σε άλλο διακομιστή.";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. (title) */
+"_location_not_available_for_profile_title" = "Αποτυχία σύνδεσης";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. %@ is the profile name (text) */
+"_location_not_available_for_profile_text" = "Ο διακομιστής που επιλέξατε για το '%@' δεν είναι διαθέσιμος αυτήν τη στιγμή. Επιλέξτε έναν διαφορετικό διακομιστή ή δοκιμάστε ξανά αργότερα.";
+
+/* User's OS version is no longer actively supported by Proton VPN (alert title) */
+"_operating_system_out_of_date_alert_title" = "Ενημερώσετε το λογισμικό σας";
+
+/* Users' OS version is no longer actively supported by Proton VPN (alert text). %@1 is the name of the platform, like iOS or macOS. %@2 is the minimum version string that supports the next update. */
+"_operating_system_out_of_date_alert_description" = "Μια νέα έκδοση του Proton VPN είναι διαθέσιμη. Για να λάβετε την ενημέρωση, θα πρέπει πρώτα να ενημερώσετε τη συσκευή σας σε %1$@ %2$@ ή νεότερη έκδοση.";
+
+/* Home upsell carousel card title */
+"upsell_carousel_worldwide_title" = "Παγκόσμια κάλυψη";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_worldwide_subtitle" = "1700+ τοποθεσίες διακομιστών σε 63 χώρες";
+
+/* Home upsell carousel card title */
+"upsell_carousel_faster_browsing_title" = "Ταχύτερη περιήγηση";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_faster_browsing_subtitle" = "Περιηγηθείτε με ακόμα υψηλότερες ταχύτητες (έως 10 Gbps)";
+
+/* Home upsell carousel card title */
+"upsell_carousel_streaming_title" = "Μετάδοση";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_streaming_subtitle" = "Παρακολουθήστε τις αγαπημένες σας ταινίες και τηλεοπτικές εκπομπές";
+
+/* Home upsell carousel card title */
+"upsell_carousel_netshield_title" = "NetShield";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_netshield_subtitle" = "Αποκλεισμός διαφημίσεων, κακόβουλου λογισμικού και ιχνηλατών";
+
+/* Home upsell carousel card title */
+"upsell_carousel_secure_core_title" = "Secure Core";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_secure_core_subtitle" = "Επιπρόσθετο επίπεδο κρυπτογράφησης στη σύνδεση VPN σας";
+
+/* Home upsell carousel card title */
+"upsell_carousel_p2p_title" = "Υποστήριξη P2P";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_p2p_subtitle" = "Λήψη αρχείων μέσω BitTorrent και άλλων πρωτοκόλλων κοινής χρήσης αρχείων";
+
+/* Home upsell carousel card title */
+"upsell_carousel_devices_title" = "Προστατέψτε 10 συσκευές";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_devices_subtitle" = "Ασφάλεια και απόρρητο σε όλες τις συσκευές σας";
+
+/* Home upsell carousel card title */
+"upsell_carousel_tor_title" = "Tor μέσω VPN";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_tor_subtitle" = "Χρησιμοποιήστε το δίκτυο Tor μέσω της σύνδεσής σας VPN για επιπλέον ιδιωτικότητα";
+
+/* Home upsell carousel card title */
+"upsell_carousel_more_title" = "Και πολλά περισσότερα...";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_more_subtitle" = "Ξεκλειδώστε προηγμένες δυνατότητες απόδοσης και απορρήτου";
+
+/* Error message: Catch-all error alert title. */
+"_generic_error_title" = "Σφάλμα";
+
+/* %@1 is description of the error, %@2 is an error code in the format "0x1234ABCD". */
+"_error_code_and_description" = "%1$@\n(Σφάλμα %2$@)";
+
+/* Error message: Catch-all error description. */
+"_generic_error_description" = "Δεν ήταν δυνατή η ολοκλήρωση της λειτουργίας.";
+
+/* Error alert title: a connection error has occurred. */
+"_connection_error_title" = "Σφάλμα σύνδεσης";
+
+/* Error message: the user chose a server using a protocol that we no longer support, for example, by using an old connection profile. */
+"_connection_error_unexpected_protocol" = "Η σύνδεση που έχετε επιλέξει χρησιμοποιεί ένα πρωτόκολλο (%@) που δεν υποστηρίζεται πλέον από αυτήν την εφαρμογή. Παρακαλούμε επιλέξτε διαφορετική σύνδεση.";
+
+/* Error message: a problem occurred with certificate authentication, with a number of sub-errors that can occur. */
+"_connection_error_certificate_authentication" = "Παρουσιάστηκε πρόβλημα κατά τον έλεγχο ταυτότητας με το διακομιστή.";
+
+/* Error message: a problem occurred while starting the VPN connection, with a number of sub-errors that can occur. */
+"_connection_error_tunnel_connection" = "Παρουσιάστηκε πρόβλημα κατά την εκκίνηση του VPN.";
+
+/* Error message: a problem occurred after the VPN connection was established, but before the authentication step with the connection agent completed. */
+"_connection_error_local_agent" = "Παρουσιάστηκε μη αναμενόμενο σφάλμα κατά τη σύνδεση.";
+
+/* Error message: the connection might have been established at one point, but the data is missing in order to display the proper connection state and/or maintain the connection. */
+"_connection_error_intent_missing" = "Δεν ήταν δυνατή η σύνδεση με το διακομιστή.";
+
+/* Error message: a problem occurred while building the VPN configuration, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration" = "Παρουσιάστηκε πρόβλημα κατά τη διαμόρφωση της σύνδεσης VPN.";
+
+/* Error message: the VPN configuration is missing something it needs, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration_invalid" = "Παρουσιάστηκε πρόβλημα με τη διαμόρφωση του VPN.";
+
+/* Error message: a problem occurred while setting up the VPN connection, with a number of sub-errors that can occur. They're included in the second part of the string. */
+"_connection_error_preparation" = "Παρουσιάστηκε πρόβλημα κατά την προετοιμασία της σύνδεσης";
+
+/* Error message: the chosen server isn't available anymore. It could have been deleted from the list or gone into maintenance. */
+"_connection_error_server_missing" = "Ο διακομιστής που έχετε επιλέξει δεν είναι πλέον διαθέσιμος. Παρακαλούμε επιλέξτε διαφορετικό διακομιστή.";
+
+/* Error message: we tried to connect, but something took too long. */
+"_connection_error_timeout" = "Αντιμετωπίσαμε ένα σφάλμα κατά την προσπάθεια σύνδεσης: ο διακομιστής δεν ανταποκρίθηκε εγκαίρως. Παρακαλούμε προσπαθήστε ξανά.";
+
+/* Error message: we tried sending a message to the connection provider, but it responded with an error. */
+"_provider_message_error" = "Παρουσιάστηκε πρόβλημα με τη σύνδεση.";
+
+/* The connection status text for widget when unprotected. */
+"widget_unprotected_header" = "Χωρίς προστασία";
+
+/* Text that appears as subtitle to the widget when user is creating it */
+"widget_tray_description" = "Ελέγξτε αν είστε συνδεδεμένοι στο VPN και αποκτήστε γρήγορη πρόσβαση στις αγαπημένες σας συνδέσεις.";
+
+/* Recents section title */
+"widget_recents_title" = "Πρόσφατες";
+
+/* Recents section description */
+"widget_recents_description" = "Δείτε το ιστορικό σύνδεσής σας εδώ.";
+
+/* What's new screen section title */
+"widget_whats_new_title" = "Τα widgets επέστρεψαν";
+
+/* What's new screen section subtitle */
+"widget_whats_new_subtitle" = "Τώρα μπορείτε να προβάλετε και να διαχειριστείτε τη σύνδεσή σας VPN χωρίς να βγείτε από την Αρχική Οθόνη.";
+
+/* Widget adoption modal title. */
+"_widgetAdoption_modal_title" = "Δοκιμάστε το Proton VPN widget";
+
+/* Widget adoption modal subtitle. */
+"_widgetAdoption_modal_subtitle" = "Ελέγξτε αν είστε συνδεδεμένοι στο VPN και ότι έχετε πρόσβαση στις προεπιλεγμένες και αγαπημένες συνδέσεις σας από την αρχική οθόνη.";
+
+/* Widget adoption modal instructions header. */
+"_widgetAdoption_modal_instructions_header" = "Πώς να προσθέσετε το Proton VPN widget";
+
+/* Widget adoption modal 1st instruction content. */
+"_widgetAdoption_modal_instruction_1" = "Πατήστε παρατεταμένα οπουδήποτε στην Αρχική Οθόνη";
+
+/* Widget adoption modal 2nd instruction content. */
+"_widgetAdoption_modal_instruction_2" = "Πατήστε το κουμπί **Επεξεργασία** και, στη συνέχεια, επιλέξτε **Προσθήκη Widget**";
+
+/* Widget adoption modal 3rd instruction content. */
+"_widgetAdoption_modal_instruction_3" = "Επιλέξτε ή αναζητήστε το **Proton VPN**";
+
+/* Widget adoption modal 4th instruction content. */
+"_widgetAdoption_modal_instruction_4" = "Επιλέξτε το αγαπημένο σας widget από το καρουζέλ και, στη συνέχεια, πατήστε **Προσθήκη widget** για επιβεβαίωση.";
+
+/* Widget adoption modal CTA. */
+"_widgetAdoption_modal_instruction_button" = "Το κατάλαβα";
+
+/* iOS: Settings account section card title for guest mode */
+"_make_the_move_to_privacy" = "Κάντε τη μετάβαση στο απόρρητο";
+
+/* iOS: Settings account section card description for guest mode */
+"_settings_new_account_card_description" = "Αποκτήστε έναν διαχειριστή κωδικών πρόσβασης, κρυπτογραφημένη αλληλογραφία και ημερολόγιο και 1 GB αποθηκευτικού χώρου στο cloud δωρεάν με έναν λογαριασμό Proton.";
+
+/* iOS: Action account button on settings account section in guest mode */
+"_create_account_settings_title" = "Δημιουργία Λογαριασμού";
+
+/* iOS: Alert title for purchase attempt in guest mode */
+"_create_account_first_before_upgrade" = "Πρέπει να δημιουργήσετε έναν λογαριασμό πριν μπορέσετε να αναβαθμίσετε";
+
+/* iOS: Alert title for closing account creation flow */
+"_create_account_if_close_no_upgrade" = "Εάν δεν δημιουργήσετε έναν λογαριασμό, δεν θα μπορείτε να αναβαθμίσετε σε VPN Plus";
+
+/* iOS: Cancel button on account creation flow */
+"_create_account_cancel_upgrade" = "Ακύρωση αναβάθμισης";
+
+/* iOS: Continue button on account creation flow */
+"_create_account_continue_creating" = "Συνέχεια δημιουργίας λογαριασμού";
+
+/* iOS: Alert message after account creation in guest mode */
+"_account_created_title" = "Ο λογαριασμός δημιουργήθηκε";
+
+/* iOS: Alert title for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode" = "Δημιουργήστε έναν λογαριασμό για να συνεχίσετε";
+
+/* iOS: Alert create account button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_create_account_button" = "Δημιουργία Λογαριασμού";
+
+/* iOS: Alert sign in button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_sign_in_button" = "Σύνδεση";
+
+/* iOS: Alert cancel button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_cancel_button" = "Ακύρωση";
+
+/* Hermes Feature Upsell title within dedicated upsell screen */
+"_hermes_upsell_title" = "Προηγμένη προσαρμογή VPN";
+
+/* Hermes Feature Upsell description within dedicated upsell screen */
+"_hermes_upsell_description" = "Συνδεθείτε χρησιμοποιώντας έναν προσαρμοσμένο διακομιστή DNS με το VPN Plus.";
+
+/* Hermes Feature Upsell button content within dedicated upsell screen */
+"_hermes_upsell_button" = "Αναβάθμιση";
+
+/* Hermes Feature Title within app settings screens */
+"_hermes_feature_title" = "Προσαρμοσμένος DNS";
+
+/* Hermes Feature Window Title within dedicated Hermes Settings view */
+"_hermes_feature_windowTitle" = "Προτιμήσεις";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Προσαρμοσμένος DNS";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Συνδεθείτε στο VPN με ένα σύστημα ονομάτων τομέα (DNS) αυτο-φιλοξενούμενο ή τρίτου κατασκευαστή. Μάθετε περισσότερα";
+
+/* Hermes entities header within dedicated Hermes Settings view */
+"_hermes_entities_header" = "Διακομιστές (%@)";
+
+/* Hermes entities Form header within dedicated Hermes Settings view */
+"_hermes_entities_form_header" = "Προσθήκη νέου Διακομιστή DNS";
+
+/* Hermes entities Form placeholder within dedicated Hermes Settings view */
+"_hermes_entities_form_placeholder" = "192.0.2.0";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on macOS */
+"_hermes_entities_form_addButton" = "Πρόσθεσε";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on iOS */
+"_hermes_entities_form_addButton_full" = "Προσθήκη νέου διακομιστή DNS";
+
+/* Hermes entities Form description within dedicated Hermes Settings view */
+"_hermes_entities_form_description" = "Εισαγάγετε τη διεύθυνση IPv4 του διακομιστή";
+
+/* Hermes entities Form validation "Enter Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterAddress" = "Εισαγάγετε μια διεύθυνση IPv4";
+
+/* Hermes entities Form validation "Enter Valid Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterValidAddress" = "Εισαγάγετε μια έγκυρη διεύθυνση IPv4";
+
+/* Hermes entities Form validation "Duplicate" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_duplicate" = "Ο διακομιστής έχει ήδη προστεθεί";
+
+/* Hermes entities Form validation "Unexpected Error" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_unexpectedError" = "Παρουσιάστηκε ένα μη αναμενόμενο σφάλμα.";
+
+/* Hermes entities double click to copy within dedicated Hermes Settings view */
+"_hermes_entities_copyAction" = "Διπλό κλικ για αντιγραφή";
+
+/* Hermes entities footnote with single entity within dedicated Hermes Settings view */
+"_hermes_entities_footnote_single" = "Εάν ο προσαρμοσμένος διακομιστής DNS δε λειτουργεί, θα χρησιμοποιηθεί ο προεπιλεγμένος DNS του Proton VPN.";
+
+/* Hermes entities footnote with multiple entities within dedicated Hermes Settings view */
+"_hermes_entities_footnote_multiple" = "Θα προσπαθήσουμε να συνδεθούμε σε αυτούς τους διακομιστές στη σειρά. Εάν κανένας από αυτούς δε λειτουργεί, θα χρησιμοποιηθεί το DNS VPN.";
+
+/* Hermes conflict notification title within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_title" = "Ενεργοποίηση Προσαρμοσμένου DNS;";
+
+/* Hermes conflict notification description within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_description" = "Αυτό θα απενεργοποιήσει το NetShield.";
+
+/* Hermes conflict notification title within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_title" = "Ενεργοποίηση NetShield;";
+
+/* Hermes conflict notification description within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_description" = "Αυτό θα απενεργοποιήσει το Προσαρμοσμένο DNS.";
+
+/* Hermes conflict notification description within alert when enabling NetShield and should reconnect */
+"_hermes_conflict_netshieldOnAndShouldReconnect_description" = "Αυτό θα απενεργοποιήσει το Προσαρμοσμένο DNS. Για να εφαρμοστούν οι αλλαγές, απαιτείται επανασύνδεση.";
+
+/* Hermes conflict notification 'enable and reconnect' action within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_enableAndReconnect" = "Ενεργοποίηση και επανασύνδεση";
+
+/* Hermes apply changes notification window title on macOS */
+"_hermes_applyChanges_windowTitle" = "Αλλαγή ρυθμίσεων";
+
+/* Hermes apply changes notification alert title on iOS */
+"_hermes_applyChanges_alertTitle" = "Αλλαγή ρυθμίσεων";
+
+/* Hermes settings cell client status is on */
+"_hermes_settings_isOn" = "Ενεργό";
+
+/* Hermes settings cell client status is off */
+"_hermes_settings_isOff" = "Ανενεργό";
+
+/* Hermes apply changes notification window title */
+"_hermes_applyChanges_description" = "Πρέπει να γίνει επανεκκίνηση της σύνδεσής σας για να εφαρμόσετε αυτήν την αλλαγή.";
+
+/* This leads to a menu where you can restore previous purchases. */
+"_payments_options" = "Επιλογές πληρωμών";
+
+/* iOS: restore purchase in account view */
+"_restore_purchase" = "Επαναφορά Αγοράς";
+
+/* The detail text dispalyed in the payments options settings menu. */
+"_restore_purchase_detail" = "Εάν δεν μπορείτε να βρείτε ή να χρησιμοποιήσετε ένα ενεργό πλάνο που έχετε αγοράσει προηγουμένως στην εφαρμογή, μπορείτε να χρησιμοποιήσετε την επιλογή \"Επαναφορά Αγοράς\" για να επανενεργοποιήσετε τυχόν προηγούμενες συνδρομές.";
+
+/* Purchase was successfully restored in account settings */
+"_purchase_restored" = "Αγορά(ές) επαναφέρθηκαν. (Όνομα πλάνου: %@)";
+
+/* Purchase was successfully restored in account settings */
+"_transaction_recovered" = "Συναλλαγή(ές) ανακτήθηκε(αν).";
+
+/* No purchases were found or transactions recovered */
+"_payment_restoration_error" = "Δε βρέθηκαν ανακτήσιμες αγορές αυτή τη στιγμή.";
+
+/* Current transaction is pending and may need approval from the account managing this one, i.e. from a parent or guardian. */
+"_payment_pending_error" = "Η αγορά εκκρεμεί και θα είναι διαθέσιμη μόλις εγκριθεί.";
+
+/* There is no transaction log present */
+"_transaction_log_not_available_" = "Το αρχείο καταγραφής συναλλαγών δεν είναι διαθέσιμο";
+
+/* Transaction log entry in logs */
+"_transaction_log_" = "Το αρχείο καταγραφής συναλλαγών";
+
+/* Footer note that is visible across the whole flow of the PCAP session */
+"_pcap_capture_file_storage" = "Το αρχείο αντιμετώπισης προβλημάτων αποθηκεύεται στη συσκευή σας και δεν αποστέλλεται στην Proton εκτός εάν το κοινοποιήσετε. Καταγράφει την επισκεψιμότητα VPN σας, η οποία μπορεί να περιλαμβάνει τους ιστότοπους που επισκέπτεστε. [Μάθετε περισσότερα](%@)";
+
+/* Description of the PCAP feature presented to the user before they start the PCAP session */
+"_pcap_capture_feature_description" = "Αναπαράγετε ένα συγκεκριμένο πρόβλημα που αντιμετωπίζετε κατά τη χρήση του Proton VPN για να λάβετε βοήθεια από την ομάδα υποστήριξης πελατών μας.\n\nΗ εφαρμογή θα δημιουργήσει ένα αρχείο που περιέχει τεχνικές λεπτομέρειες σχετικά με τη σύνδεση VPN σας.";
+
+/* Directions to the user shown on the active PCAP session view */
+"_pcap_capture_session_directions" = "Αναπαράγετε το πρόβλημα και στη συνέχεια διακόψτε τη λήψη.";
+
+/* Format: mm:ss / mm:ss. Left hand side is the counter, right hand side is the maximum allowed time */
+"_pcap_capture_session_duration" = "%@ / %@";
+
+/* Header of the active PCAP session view */
+"_pcap_capture_session_capturing" = "Καταγραφή";
+
+/* Header of the pending PCAP session view */
+"_pcap_capture_session_pending" = "Σύνδεση σε εκκρεμότητα";
+
+/* Button title on the PCAP export view. Presents a share sheet to save the file outside of the app */
+"_pcap_capture_session_export" = "Αποθήκευση αρχείου";
+
+/* Header of the PCAP export view */
+"_pcap_capture_session_captured" = "Η συνεδρία VPN καταγράφηκε";
+
+/* `it` refers to the exportable `<date>.pcap` file that is available while user sees this text */
+"_pcap_capture_file_sharing" = "Μπορείτε πλέον να το κοινοποιήσετε στην υποστήριξη πελατών μας, επισυνάπτοντάς το στη συνομιλία σας ή αποθηκεύοντάς το με ασφάλεια στο [Proton Drive](%@) και κοινοποιώντας έναν δημόσιο σύνδεσμο.";
+
+/* Button title in the PCAP view. Starts the PCAP session */
+"_pcap_capture_session_start" = "Έναρξη";
+
+/* Button title in the PCAP view. Stops the PCAP session */
+"_pcap_capture_session_stop" = "Διακοπή";
+
+/* Title of an alert when user starts the PCAP session */
+"_pcap_capture_session_should_start_session" = "Έναρξη καταγραφής περιόδου σύνδεσης VPN;";
+
+/* Description of an alert when user starts the PCAP session */
+"_pcap_capture_session_issue_reproduction" = "Εάν είναι δυνατόν, εφαρμόστε τις ίδιες ρυθμίσεις και τον ίδιο τύπο σύνδεσης που χρησιμοποιήσατε όταν αντιμετωπίσατε για πρώτη φορά το πρόβλημα.\n\nΣτόχος είναι να αναπαράγετε το πρόβλημα με τον ίδιο τρόπο που παρουσιάστηκε για πρώτη φορά (περιήγηση στο διαδίκτυο, χρήση μιας εφαρμογής κ.λπ.)\n\nΌταν αναπαράγετε το πρόβλημα, μπορείτε να διακόψετε την καταγραφή και να κοινοποιήσετε το αρχείο στην ομάδα υποστήριξης πελατών.";
+
+/* Description of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_description" = "Το αρχείο δε θα αποθηκευτεί στην εφαρμογή. Βεβαιωθείτε ότι το έχετε εξαγάγει πριν το απορρίψετε.";
+
+/* Title of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_title" = "Απόρριψη αρχείου;";
+
+/* Button title in an alert */
+"_pcap_capture_discard_button" = "Απόρριψη αρχείου";
+
+/* Commonly used title of a button */
+"_got_it" = "Το κατάλαβα";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage" = "Δεν υπάρχει αρκετός αποθηκευτικός χώρος";
+
+/* Description of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage_action_description" = "Χρειάζεστε τουλάχιστον 200MB διαθέσιμου χώρου για να ξεκινήσετε μια καταγραφή";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_failed" = "Η λήψη απέτυχε";
+
+/* Title of the alert shown when the VPN server refuses one of the user's requested settings */
+"_local_agent_setting_refused_title" = "Η ρύθμιση δεν εφαρμόστηκε";
+
+/* Alert body shown when the server refuses a named setting. %@ is the setting name, e.g. NetShield */
+"_local_agent_setting_refused_message" = "Το %@ δεν είναι διαθέσιμη ρύθμιση για αυτήν τη σύνδεση.";
+
+/* Alert body shown when the server refuses a setting the app doesn't surface as a named control */
+"_local_agent_setting_refused_message_generic" = "Μία από τις ρυθμίσεις σας δεν είναι διαθέσιμη για αυτήν τη σύνδεση, έχει απενεργοποιηθεί.";
+
+/* Question asked by the Net Promoter Score survey modal */
+"nps_modal_title" = "Πόσο πιθανό είναι να προτείνετε το Proton VPN σε έναν φίλο;";
+
+/* Title label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_for_sharing" = "Ευχαριστούμε για την κοινοποίηση";
+
+/* Subtitle label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_subtitle" = "Τα σχόλιά σας μας βοηθούν να βελτιώσουμε το Proton VPN.";
+
+/* Caption under the low end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_lower_bound" = "0 είναι το πλέον απίθανο";
+
+/* Caption under the high end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_upper_bound" = "10 είναι το πιθανότερο";
+
+/* Label above the optional free-form field of the Net Promoter Score survey */
+"nps_modal_comment_title" = "Παρακαλούμε αιτιολογήστε τη βαθμολογία σας";
+
+/* Caption marking the Net Promoter Score comment field as not required */
+"nps_modal_comment_optional" = "Προαιρετικό";
+
+/* Button that submits the Net Promoter Score survey answer */
+"nps_modal_submit" = "Μοιραστείτε ανώνυμα";

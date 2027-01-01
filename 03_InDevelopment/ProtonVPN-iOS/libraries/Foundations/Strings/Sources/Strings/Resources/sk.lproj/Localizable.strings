@@ -1,0 +1,3486 @@
+/* Common word */
+"_cancel" = "Zrušiť";
+
+/* Common word */
+"_connect" = "Pripojiť";
+
+/* Common word */
+"_connected" = "Pripojené";
+
+/* Common word */
+"_delete" = "Odstrániť";
+
+/* Common word */
+"_disconnect" = "Odpojiť";
+
+/* Common word */
+"_disconnected" = "Odpojené";
+
+/* Status of VPN connection reported by Siri */
+"_disconnecting" = "Odpája sa";
+
+/* Common word */
+"_done" = "Hotovo";
+
+/* Common word */
+"_edit" = "Upraviť";
+
+/* Common word */
+"_ok" = "OK";
+
+/* Common word */
+"_save" = "Uložiť";
+
+/* Common word */
+"_unavailable" = "Nedostupné";
+
+/* Common word */
+"_success" = "Úspešné";
+
+/* Common word */
+"_not_found" = "Nenájdené";
+
+/* Proton VPN Connected - used in Notifications */
+"_proton_vpn_connected" = "Proton VPN pripojená";
+
+/* Description of the expand/collapse button used by accessibility Voice Over */
+"_expand_list_of_servers" = "Rozbaliť zoznam serverov";
+
+"_collapse_list_of_servers" = "Zbaliť zoznam serverov";
+
+/* Description of the upsell icon button for VoiceOver */
+"_vpnPlus_upsell_accessibility" = "VPN Plus";
+
+/* Used as a title in alerts/modals */
+"_warning" = "Upozornenie";
+
+/* Button in many places in both iOS and MacOS apps */
+"_upgrade" = "Aktualizovať";
+
+/* iOS: Plan selection during plan upgarde, button insettings screen */
+"_upgrade_subscription" = "Inovovať predplatné";
+
+/* MacOS: Settings -> Account. Button leading to web interface. */
+"_manage_subscription" = "Spravovať predplatné";
+
+/* iOS & MacOS: text near country or server; MacOS: title of several alerts */
+"_upgrade_required" = "Vyžaduje sa inovácia";
+
+/* MacOS: voice over indication for a country or server on maintenance */
+"_on_maintenance" = "Prebieha údržba";
+
+/* iOS & MacOS: text that requires restart connection */
+"_reconnection_required" = "Je potrebné opätovné pripojenie";
+
+/* Users must be disconnected to switch accounts. This is the title of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_required" = "Odpojte sa pre pokračovanie";
+
+/* Users must be disconnected to switch accounts. This is the description of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_to_sign_in_description" = "Ak sa chcete prihlásiť alebo si vytvoriť účet, musíte byť odpojený od siete VPN.";
+
+/* Server status in many places in iOS and MacOS apps */
+"_maintenance" = "Údržba";
+
+/* MacOS: quit application button in custom status menu */
+"_quit" = "Ukončiť";
+
+/* MacOS: alert show before quitting app if VPN is connected */
+"_quit_warning" = "Ukončením aplikácie sa odpojí aktívne pripojenie VPN. Chcete pokračovať?";
+
+/* Common word */
+"_enabled" = "Povolené";
+
+/* Common word */
+"_enable" = "Povoliť";
+
+/* Common word */
+"_disabled" = "Zakázané";
+
+/* Button in some alerts */
+"_disable" = "Zakázať";
+
+/* Button in Kill switch error alert */
+"_report" = "Nahlásiť";
+
+/* Button in Kill switch error alert */
+"_ignore" = "Ignorovať";
+
+"_continue" = "Pokračovať";
+
+/* Button in some alerts */
+"_show_instructions" = "Zobraziť pokyny";
+
+/* iOS: quick connect widget */
+"_network_unreachable" = "Sieť je nedostupná";
+
+/* Title in no internet alert */
+"_not_connected_to_the_internet" = "Nie je možné vytvoriť VPN pripojenie. Nemáte pripojenie na internet.";
+
+/* MacOS: alert before disconnection on protocol and/or SecureCore state change */
+"_vpn_connection_active" = "VPN pripojenie je aktívne";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (title) */
+"_vpn_protocol_not_supported_title" = "VPN protokol nie je podporovaný";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (text) */
+"_vpn_protocol_not_supported_text" = "Protokol VPN nie je pre vybrané pripojenie k dispozícii. Ak sa chcete pripojiť, skúste zmeniť protokol alebo server.";
+
+/* iOS: button in settings screen */
+"_log_out" = "Odhlásiť sa";
+
+/* iOS: Logout alert */
+"_log_out_warning" = "Odhlásenie ukončí reláciu VPN.";
+
+/* MacOS: Logout alert */
+"_log_out_warning_long" = "Odhlásením z aplikácie sa odpojí aktívne pripojenie VPN. Chcete pokračovať?";
+
+/* Warning text that changing the VPN protocol will require the current VPN session to be disconnected */
+"_change_protocol_disconnect_warning" = "Zmena protokolov ukončí aktuálnu reláciu VPN.";
+
+/* Slogan text under the logo in may places in iOS and MacOS apps */
+"_loading_screen_slogan" = "Bezpečný internet kdekoľvek";
+
+/* Main mac app menu item */
+"_report_an_issue" = "Nahlásiť problém...";
+
+/* Main app menu; User with \Proton VPN\ inside the same main menu as a name for item that opens help page. */
+"_help" = "Pomoc";
+
+/* MacOS: link in login screen */
+"_learn_more" = "Zistiť viac";
+
+/* iOS: Status view */
+"_ip" = "IP";
+
+/* Common word */
+"_close" = "Zavrieť";
+
+/* Changing settings title */
+"_change_settings" = "Zmeniť nastavenia";
+
+/* Suggest the user to upgrade account for new features */
+"_get_plus_for_feature" = "Získajte službu Proton VPN Plus a odomknite si túto a ďalšie funkcie.";
+
+/* Display more information */
+"_more_info" = "Zistiť viac";
+
+/* Display less information */
+"_less_info" = "Menej informácií";
+
+/* Text addressing to contact costumer support on several sites of the app */
+"_contact_our_support" = "Kontaktovať podporu";
+
+"_turn_on" = "Zapnúť";
+
+"_not_now" = "Teraz nie";
+
+"_allow" = "Povoliť";
+
+/* %@ is an IP address e.g. IP: 123.45.67.890 */
+"_ip_value" = "IP: %@";
+
+/* %@ is an IP address e.g. Public IP: 123.45.67.890 */
+"_public_ip" = "Verejná IP: %@";
+
+/* Several places in both iOS and Mac apps */
+"_quick_connect" = "Rýchle pripojenie";
+
+/* Title of the change server button */
+"_change_server" = "Zmeniť server";
+
+/* Used in many places in MacOS app */
+"_secure_core" = "Secure Core";
+
+/* Used in MacOS app for Secure core button in quick settings to turn on */
+"_secure_core_status_on" = "Secure Core zapnuté";
+
+/* Used in MacOS app for Secure core button in quick settings to turn off */
+"_secure_core_status_off" = "Secure Core vypnuté";
+
+/* %@ is a country e.g. Secure Core Switzerland */
+"_secure_core_country" = "Secure Core %@";
+
+/* Profile create/edit menu */
+"_country" = "Krajina";
+
+"_show_protonvpn" = "Zobraziť Proton VPN";
+
+/* Main mac app menu item */
+"_clear_application_data" = "Vymazať dáta aplikácie";
+
+/* Main mac app menu item */
+"_system_extension_tutorial_menu_item" = "Návod pre systémové rozšírenia";
+
+/* MacOS: connecting overlay */
+"_preparing_connection" = "Kontroluje sa dostupnosť servera";
+
+/* iOS: main button in tabbar during connecting to vpn phase */
+"_connecting" = "Pripájanie";
+
+"_connectingDotDotDot" = "Pripájanie k...";
+
+/* iOS: countries list section header */
+"_countries_free" = "Krajiny pre bezplatných používateľov";
+
+/* iOS: countries list section header */
+"_countries_premium" = "Krajiny pre platiacich používateľov";
+
+/* MacOS: connecting overlay. %@ is a failure or timeout e.g. Connecting failed */
+"_connecting_vpn" = "Pripájanie k %@";
+
+/* MacOS: connecting overlay. %@ is a country followed by a server e.g. Connecting to Switzerland CH#1. iOS: String in connection status screen. %@ is a country followed by `>> second country` in case it is a connection with SecureCore */
+"_connecting_to" = "Pripája sa ku %@";
+
+"_reconnecting_to" = "Opätovné pripájanie k %@";
+
+/* iOS status view */
+"_connected_to" = "Pripojené ku";
+
+/* macOS: Text on connection overlay shown after connection timed out */
+"_connection_timed_out" = "Časový limit spojenia vypršal";
+
+/* Text that should be bold in _connection_timed_out string */
+"_connection_timed_out_bold" = "časový limit vypršal";
+
+/* %@ is a country followed by a server e.g. Connected to Switzerland CH#1 */
+"_connected_to_vpn" = "Pripojené ku %@";
+
+/* iOS: connection bar; Main mac app menu item; */
+"_not_connected" = "Nepripojené";
+
+/* macOS overlay when reconnecting & text in main window */
+"_you_are_not_protected" = "Nemáte ochranu";
+
+/* macos header title when authentication is needed */
+"_header_auth_required" = "Vyžaduje sa overenie";
+
+/* macos header subtitle when authentication is needed */
+"_header_vpn_traffic_blocked" = "VPN prevádzka je blokovaná, kým sa neoveríte.";
+
+/* MacOS: button in connecting overlay */
+"_try_again" = "Skúsiť znova";
+
+"_try_again_without_killswitch" = "Vypnite Kill Switch a skúste to znova";
+
+/* Button in some alerts */
+"_retry" = "Opakovať";
+
+/* iOS: section header in countries list */
+"_free_servers" = "Bezplatné servery";
+
+/* iOS: section header in countries list */
+"_plus_servers" = "Servery Plus";
+
+/* iOS: section header in countries list */
+"_test_servers" = "TESTOVACIE servery";
+
+/* MacOS: connecting overlay */
+"_initializing_connection" = "Inicializácia pripojenia...";
+
+/* MacOS: connecting overlay */
+"_successfully_connected" = "Úspešne pripojené";
+
+/* MacOS: connecting overlay */
+"_failed" = "zlyhalo";
+
+/* Connection error translation. iOS quick connect widget: text shown on error. */
+"_connection_failed" = "Pripojenie zlyhalo";
+
+/* iOS status view */
+"_security" = "Zabezpečenie";
+
+/* iOS status view */
+"_session_time" = "Čas relácie";
+
+/* iOS status view */
+"_location" = "Lokácia";
+
+/* iOS status view */
+"_city" = "Mesto";
+
+/* iOS status view */
+"_technical_details" = "Technické detaily";
+
+/* Main mac app menu item */
+"_open_app_to_log_in" = "Zobraziť Proton VPN na prihlásenie...";
+
+/* Main mac app menu item */
+"_upgrade_to_plus" = "Inovovať na Plus";
+
+/* Main mac app menu item */
+"_upgrade_for_secure_core" = "na používanie jadra Secure Core";
+
+"_switch_side_button_on" = "ZAP.";
+
+"_switch_side_button_off" = "VYP.";
+
+/* MacOS: shown when connection timed out and user has problematic setup involving ikev2 and kill switch on */
+"_timeout_ks_ike_descritpion" = "Nejaká iná aplikácia by mohla zasahovať do kill switch. Ak chcete tento problém odstrániť, prepnite na protokol OpenVPN alebo vypnite kill switch a skúste to znova.";
+
+/* Free tier plan title */
+"free_tier_plan_title" = "Proton VPN Free";
+
+/* Disconnect notification */
+"_kill_switch_blocking_connection" = "Kill switch blokujúci všetky pripojenia";
+
+/* Disconnect notification */
+"_always_on_will_reconnect" = "Vždy zapnutá VPN vás automaticky znovu pripojí";
+
+/* Subtitle of the Notification shown with the port number */
+"_port_forwarding_info_subtitle" = "Číslo aktívneho portu: %@";
+
+/* Explanation of the Notification about port forwarding */
+"_port_forwarding_info_body" = "Prejdite do svojho torrentového klienta alebo P2P aplikácie a zadajte toto číslo.";
+
+/* Copy button in the Notification about port forwarding */
+"_port_forwarding_info_copy_button" = "Kopírovať";
+
+/* Subtitle of the Notification shown when a port mapping request failed */
+"_port_forwarding_error_subtitle" = "Nie je možné získať číslo aktívneho portu";
+
+/* Explanation of the Notification about a failed port mapping request */
+"_port_forwarding_error_body" = "Reštartujte pripojenie a skúste to znova. Ak to nepomôže, vyskúšajte iný server.";
+
+/* MacOS: About window title */
+"_about" = "O aplikácii";
+
+/* iOS setting: after this word actual version and build number are appended */
+"_version" = "Verzia";
+
+/* MacOS: About window */
+"_version_current" = "Sučasná verzia:";
+
+/* MacOS: About window */
+"_release_date" = "Dátum vydania:";
+
+/* MacOS: About window */
+"_changelog" = "Denník zmien";
+
+/* MacOS: About window */
+"_acknowledgements" = "Poďakovania";
+
+/* Used in sign-in, sign-up and in settings */
+"_username" = "Používateľské meno";
+
+/* Used in sign-in, sign-up */
+"_password" = "Heslo";
+
+/* Sign-up form */
+"_password_confirm" = "Potvrdiť heslo";
+
+/* Show/hide password switch */
+"_show" = "ZOBRAZIŤ";
+
+/* Show/hide password switch */
+"_hide" = "SKRYŤ";
+
+/* MacOS: Login button */
+"_login" = "Prihlásiť sa";
+
+/* iOS: Login button in several places */
+"_log_in" = "Prihlásiť sa";
+
+/* MacOS: label in login and settings screens */
+"_remember_login" = "Nezabudnite sa prihlásiť";
+
+/* MacOS: label in login and settings screens */
+"_start_on_boot" = "Spustiť pri štarte";
+
+/* MacOS: button in login screen */
+"_create_account" = "Vytvoriť účet";
+
+/* MacOS: button in login screen */
+"_need_help" = "Potrebujete pomôcť?";
+
+/* MacOS: button in login screen */
+"_reset_password" = "Resetovať heslo";
+
+/* MacOS: button in login screen */
+"_common_issues" = "Bežné problémy s prihlásením";
+
+/* MacOS: button in login screen */
+"_forgot_username" = "Zabudnuté používateľské meno";
+
+/* MacOS: generic failure message for SSO login */
+"_sso_login_failure" = "Prihlásenie s SSO zlyhalo. Skúste znova, prosím.";
+
+/* iOS: button in login screen */
+"_forgot_password" = "Zabudli ste heslo?";
+
+/* iOS: button in login and onboarding screens */
+"_sign_up" = "Zaregistrovať sa";
+
+/* MacOS: alert shown during login if already connected to VPN */
+"_warning_vpn_session_is_active" = "Na tomto zariadení je aktívna relácia Proton VPN iného používateľa. Pokračovanie v prihlasovaní spôsobí ukončenie aktuálnej relácie. Chcete pokračovať?";
+
+/* iOS: placeholder for email field in signup and email verification screens */
+"_enter_email_address" = "Zadajte emailovú adresu";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_country_code_placeholder" = "Kód";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_number_placeholder" = "Zadajte telefónne číslo";
+
+/* iOS: title of phone country code selection screen */
+"_select_phone_country_code" = "Vyberte kód krajiny";
+
+/* iOS: placeholder in phone country code selection screen */
+"_search_phone_country_code_placeholder" = "Hľadať krajinu";
+
+/* iOS: button for switching from sign-up to sign-in screen */
+"_already_have_account" = "Už mám účet";
+
+/* iOS: Button in email verification screen */
+"_get_verification_email" = "Získať overovací email";
+
+/* iOS: Button in SMS verification screen */
+"_get_verification_sms" = "Získať overovaciu SMS";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option" = "Pre pokračovanie vyberte možnosť overenia:";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option_top_message" = "Aby sa zabránilo zneužitiu, musíte overiť, že ste človek.";
+
+/* iOS: human verification option select button */
+"_use_captcha_verification" = "Overiť pomocou CAPTCHA";
+
+/* iOS: human verification option select button */
+"_use_other_email_address" = "Overiť emailom";
+
+"_use_sms_verification" = "Overiť pomocou SMS";
+
+/* iOS: human verification option select button */
+"_request_invitation" = "Vyžadovať manuálnu aktiváciu";
+
+/* iOS: placeholder for code in human verification code form */
+"_enter_verification_code" = "123 456";
+
+/* iOS: button in human verification code form */
+"_submit_verification_code" = "Potvrdiť";
+
+/* iOS: button in human verification code form */
+"_resend_no_code" = "Nedostali ste kód?";
+
+/* iOS: button in human verification code form */
+"_resend_code" = "Vyžiadať nový kód";
+
+/* iOS: message after human verification code resending */
+"_resend_success" = "Vyžiadaný nový kód";
+
+/* iOS: link inside text under sign-up form */
+"_terms_and_conditions" = "Podmienky používania";
+
+/* iOS: text under sign-up form. %@1 is a link with a title of 'Terms and Conditions'; %@2 is a link with a title of 'Privacy Policy' */
+"_terms_and_conditions_disclaimer" = "Používaním Proton VPN súhlasíte s našimi\n%1$@ a %2$@";
+
+/* iOS: link inside text under sign-up form */
+"_privacy_policy" = "Ochrana osobných údajov";
+
+/* iOS: text in human verification code form */
+"_verification_instructions" = "Bol vám zaslaný overovací kód, zadajte ho nižšie.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete" = "Nastavenie je dokončené";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_free" = "Teraz ste sa zaregistrovali do bezplatného plánu Proton VPN. Na začiatok môžete využívať sedem dní náš plán Proton VPN Plus zadarmo.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_plus" = "Váš nákup bol úspešný. Váš plán Proton VPN Plus je teraz aktívny.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_title" = "Chráňte sa online";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_text" = "Spoločnosť Proton VPN sa zaväzuje chrániť a rešpektovať vaše súkromie. Našou prvoradou zásadou je zhromažďovať čo najmenej údajov o používateľovi, aby sme zabezpečili súkromný a anonymný zážitok používateľa pri používaní aplikácie, konkrétne:\n\n%@ - na prihlásenie, pomoc pri obnove strateného hesla a zasielanie dôležitých aktualizácií služby.\n\n%@ - len na hlásenia o zlyhaniach a chybách.\n\nAplikácia Proton VPN okrem týchto údajov nespracúva žiadne iné informácie o používateľovi. Nezaznamenávame vašu online aktivitu ani žiadne osobné identifikačné údaje. Všetky uvedené údaje sa ukladajú a spracúvajú vo vlastnom systéme spoločnosti Proton VPN, pričom k nim nikdy nemá prístup žiadna tretia strana.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_user_details" = "Používateľské meno, emailová adresa";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_device_details" = "Model vášho zariadenia a verzia operačného systému";
+
+/* iOS: data disclaimer screen button */
+"_data_disclaimer_agree" = "Súhlasiť a pokračovať";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_show" = "Zobraziť mapu";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_hide" = "Skryť mapu";
+
+/* Description shown together with server info icon */
+"_tor_description" = "Pripojenie k sieti TOR";
+
+/* Description shown together with server info icon */
+"_p2p_description" = "Podpora prenosu P2P";
+
+/* Description shown together with server info icon */
+"_premium_description" = "Prémiový server";
+
+/* Used for SecureCore connection labels. %@ is a country e.g. via Switzerland */
+"_via_country" = "cez %@";
+
+/* Used for SecureCore connection labels when connecting to the fastest country. */
+"_via_secure_core" = "cez Secure Core";
+
+/* Used for SecureCore connection labels when connecting to a random country. */
+"_random_via_secure_core" = "Náhodne cez Secure Core";
+
+/* Used in several places in iOS to make SecureCore server description, similar to 'viaCountry' translation */
+"_via" = "cez";
+
+/* Server load percentage, shown in the sidebar header when connected to a server. Also shown in the tooltip when hovering over a server load icon in the sidebar country list. %@ is a placeholder for the numeric percentage value. */
+"_server_load_percentage" = "%@%% záťaž";
+
+/* iOS: Home screen title, tab bar item title; MacOS: TabBar tab title; */
+"_home" = "Domov";
+
+/* iOS: Countries screen title, tab bar item title; MacOS: TabBar tab title; */
+"_countries" = "Krajiny";
+
+"_no_servers_to_show" = "V súčasnosti tu nie žiadne servery na zobrazenie.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_plan_does_not_include_secure_core" = "Váš plán nezahŕňa funkciu Secure Core.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_learn_more_about_secure_core" = "Viac informácií o jadre Secure Core";
+
+/* MacOS: placeholder for country search */
+"_search_for_country" = "Hľadať krajinu";
+
+/* MacOS: secure core tooltip */
+"_secure_core_info" = "Poskytuje dodatočnú ochranu pred kompromitáciou servera VPN smerovaním prevádzky cez našu zabezpečenú základnú sieť";
+
+/* Text in warning screen before actions that will disconnect VPN */
+"_view_toggle_will_cause_disconnect" = "Zapnutím funkcie Secure Core ukončíte aktuálne pripojenie.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and a Secure Core server exists in the currently-connected country */
+"_view_toggle_on_reconnect_same_country" = "Zapnutím funkcie Secure Core sa ukončí vaše aktuálne pripojenie a systém sa pokúsi znovu pripojiť v tej istej krajine.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and no Secure Core server exists in the currently-connected country (fallback). %@ is the localized country name. */
+"_view_toggle_on_reconnect_fastest_fallback" = "Funkcia Secure Core nie je v %@ k dispozícii. Vaša VPN sa opäť pripojí cez najrýchlejší dostupný Secure Core server.";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_load" = "Vyťaženie servera:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_ip" = "IP servera:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_auto_assigned" = "Automaticky priradené";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_premium_server" = "Prémiový server";
+
+/* MacOS profile form: feature selection value */
+"_standard" = "Štandardný";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_p2p" = "P2P";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_tor" = "TOR";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_p2p_server" = "Server P2P";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_tor_server" = "Server Tor";
+
+/* MacOS Profiles Overview: Table column header */
+"_profile" = "Profil";
+
+/* MacOS: menu item, profiles window main header, sidebar tab title; iOS: Profiles screen title and tabbar item title; */
+"_profiles" = "Profily";
+
+/* iOS: table header section in profiles screen */
+"_recommended" = "Odporúčané";
+
+/* iOS: table header section in profiles screen */
+"_my_profiles" = "Moje profily";
+
+/* Button */
+"_save_as_profile" = "Uložiť ako profil";
+
+/* Button */
+"_delete_profile" = "Vymazať profil";
+
+/* iOS: Success message on profile deletion */
+"_profile_deleted_successfully" = "Profil bol vymazaný";
+
+/* iOS: Error message if profile can't be deleted */
+"_profile_deletion_failed" = "Profil nemôže byť vymazaný";
+
+/* MacOS: Buttons in several places; iOS: profile creation screen title */
+"_create_new_profile" = "Vytvoriť profil";
+
+/* MacOS: button in profiles tab in main window */
+"_manage_profiles" = "Správa profilov";
+
+/* MacOS: profiles window title */
+"_profiles_overview" = "Prehľad profilov";
+
+/* iOS: success message after profile is saved */
+"_profile_created_successfully" = "Nový profil bol uložený";
+
+/* iOS: failure message after profile is saved */
+"_profile_creation_failed" = "Profil nemôže byť vytvorený";
+
+/* iOS: success message after profile is saved */
+"_profile_edited_successfully" = "Profil bol aktualizovaný";
+
+/* MacOS menu item; MacOS Edit tab title; */
+"edit_menu_title" = "Upraviť";
+
+/* MacOS menu item; MacOS cut item title; */
+"cut_menu_title" = "Vystrihnúť";
+
+/* MacOS menu item; MacOS copy item title; */
+"copy_menu_title" = "Kopírovať";
+
+/* MacOS menu item; MacOS paste item title; */
+"paste_menu_title" = "Prilepiť";
+
+/* MacOS menu item; MacOS delete item title; */
+"delete_menu_title" = "Vymazať";
+
+/* MacOS menu item; MacOS select item title; */
+"select_all_menu_title" = "Vybrať všetko";
+
+/* MacOS menu item; MacOS Profiles tab title; */
+"_overview" = "Prehľad";
+
+/* MacOS Profiles Overview: Table column header; MacOS Settings Tab title; */
+"_connection" = "Pripojenie";
+
+/* MacOS Profiles Overview: Table header for buttons column */
+"_action" = "Akcia";
+
+/* Used for both profile description when fastest server option is selected and Plan speed description */
+"_fastest" = "Najrýchlejší";
+
+/* Profile create/change form */
+"_fastest_available_server" = "Najrýchlejší dostupný server";
+
+/* iOS: Predefined profile with fastest connection */
+"_fastest_connection" = "Najrýchlejší";
+
+/* Profile create/change form and other places describing profile */
+"_random" = "Náhodne";
+
+/* Profile create/change form */
+"_random_available_server" = "Náhodný dostupný server";
+
+/* iOS: Predefined profile with random server */
+"_random_connection" = "Náhodný";
+
+/* Profile create/change form */
+"_different_server_each_time" = "Zakaždým iný server";
+
+/* Text used when no active server information is available */
+"_no_description_available" = "Popis nie je k dispozícii";
+
+"_create_profile" = "Vytvoriť profil";
+
+/* Profile create/change form */
+"_profile_settings" = "Nastavenia profilu";
+
+/* Profile create/change form */
+"_connection_settings" = "Nastavenie pripojenia";
+
+/* Profile create/change form */
+"_name" = "Názov";
+
+/* Profile create/change form */
+"_enter_profile_name" = "Zadajte názov profilu";
+
+/* Profile create/change form */
+"_color" = "Farba";
+
+"_feature" = "Funkcia";
+
+/* Profile create/change form */
+"_use_secure_core" = "Secure Core";
+
+/* Profile create/change form */
+"_select_country" = "Vybrať Krajinu";
+
+/* Profile create/change form */
+"_server" = "Server";
+
+/* Profile create/change form */
+"_select_server" = "Vybrať Server";
+
+/* Error in profile create/change form */
+"_profile_name_is_required" = "Zadajte názov";
+
+/* Error in profile create/change form */
+"_profile_name_is_too_long" = "Maximálna dĺžka názvu profilu je 25 znakov";
+
+/* Error when user hasn't selected profile country */
+"_country_selection_is_required" = "Vyberte krajinu, prosím";
+
+/* Error when user hasn't selected profile server */
+"_server_selection_is_required" = "Prosím vyberte server";
+
+"_profile_name_needs_to_be_unique" = "Profil s týmto názvom už existuje";
+
+/* MacOS: profile creation cancel alert text */
+"_current_selection_will_be_lost" = "Pokračovaním sa aktuálny výber stratí. Chcete pokračovať?";
+
+/* iOS: new profkle can't be created because not all required fields are filled */
+"_check_if_fields_present" = "Skontrolujte, či sú vyplnené všetky polia";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_header" = "Odstrániť profil";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_warning" = "Tento profil bude natrvalo odstránený. Chcete pokračovať?";
+
+/* iOS: new profile screen */
+"_select_profile_color" = "Vyberte farbu profilu";
+
+/* Plan speed */
+"_plan_speed_medium" = "Stredná rýchlosť";
+
+/* Plan speed */
+"_plan_speed_high" = "Vysoká rýchlosť";
+
+"_plan_speed_fastest" = "Najvyššia rýchlosť";
+
+/* Unknown error that has no better description */
+"_error_internal_error" = "Interná chyba API";
+
+/* VPN session is active error */
+"_error_vpn_session_is_active" = "Relácia Proton VPN je aktívna";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_missing" = "Chýbajú poverenia používateľa. Nie je možné prihlásiť sa";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_expired" = "Platnosť poverení používateľa vypršala. Prihláste sa, prosím";
+
+/* VPN credentials can't be loaded error */
+"_error_vpn_credentials_missing" = "V kľúčenke chýbajú prihlasovacie údaje VPN";
+
+/* Human validation failed */
+"_error_user_failed_human_validation" = "Nepodarilo sa nám overiť, či ste človek. Skúste to znova alebo si zakúpte prémiový plán.";
+
+/* Error decoding an object */
+"_error_decode" = "Nepodarilo sa dešifrovať archivované dáta v triede: %@";
+
+/* Internal application error */
+"_error_email_verification_disabled" = "Overovanie emailov dočasne vypnuté";
+
+/* Error writing to system keychain */
+"_error_keychain_write" = "Proton nemôže komunikovať s vaším zariadením. Skúste to neskôr, prosím.";
+
+/* Error try to restore user from the session */
+"_error_fetch_session" = "Nie je možné nájsť používateľa z relácie";
+
+/* Network error */
+"_ne_request_timed_out" = "Sieťová požiadavka vypršala";
+
+/* Network error */
+"_ne_unable_to_connect_to_host" = "Služba je nedostupná";
+
+/* Network error */
+"_ne_network_connection_lost" = "Strata sieťového pripojenia";
+
+/* Network error */
+"_ne_not_connected_to_the_internet" = "Nie ste pripojený k internetu";
+
+/* Network error */
+"_ne_couldnt_reach_server" = "Nemohli sme sa dostať na servery spoločnosti Proton";
+
+/* General title for several error alerts */
+"_error_unknown_title" = "Neznáma chyba";
+
+/* Delinquent user alert */
+"_delinquent_user_title" = "Neuhradená faktúra";
+
+/* Delinquent user alert */
+"_delinquent_user_description" = "Váš účet má momentálne faktúru po splatnosti. Všetky nezaplatené faktúry zaplaťte na account.protonvpn.com";
+
+/* Generic sign in error */
+"_error_sign_in_again" = "Prepáčte, niečo sa pokazilo. Prihláste sa znova, prosím.";
+
+"_p2p_detected_popup_title" = "Na tomto serveri nie je povolená prevádzka P2P";
+
+"_p2p_detected_popup_body" = "Vaše pripojenie bolo zakázané, pretože používate server, ktorý nepodporuje prevádzku peer-to-peer (P2P). P2P nie je podporovaná na bezplatných serveroch alebo serveroch s číslom 100 alebo vyšším.";
+
+"_p2p_forwarded_popup_title" = "Pripojenie presmerované";
+
+/* Under maintenance alert */
+"_server_under_maintenance" = "Na serveri prebieha údržba";
+
+/* macOS: plan upgrade required alert */
+"_upgrade_plan_to_access_server" = "Je nám ľúto, ale tento server nie je k dispozícii pre vašu úroveň predplatného. Ak chcete mať prístup k viacerým serverom, zvážte zvýšenie predplatného.";
+
+/* Under maintenance alert */
+"_all_servers_in_country_under_maintenance" = "Všetky servery v tejto krajine sú podrobené údržbe. Pripojte sa do inej krajiny, prosím.";
+
+"_all_servers_in_city_under_maintenance" = "Všetky servery v tomto meste sú mimo prevádzky. Pripojte sa k inému mestu, prosím.";
+
+"_all_servers_in_state_under_maintenance" = "Všetky servery v tomto štáte sú mimo prevádzky. Pripojte sa k inému štátu, prosím.";
+
+"_all_servers_in_gateway_under_maintenance" = "Na všetkých serveroch v tejto bráne prebieha údržba.";
+
+"_unsecure_wifi" = "Bolo zistené nezabezpečené pripojenie Wi-Fi";
+
+"_unsecure_wifi_learn_more" = "Zistiť viac";
+
+"_unsecure_wifi_title" = "Zistené nezabezpečené Wi-Fi";
+
+"_maintenance_on_server_detected_title" = "Na VPN serveri prebieha údržba";
+
+"_maintenance_on_server_detected_subtitle" = "Server, ku ktorému ste boli pripojení, je v údržbe";
+
+"_maintenance_on_server_detected_description" = "Prepájame vás k najrýchlejšiemu dostupnému serveru.";
+
+/* MacOS: Body of alert shown when user changed some settings and connection has to be re-established */
+"_reconnect_on_settings_change_body" = "Na uplatnenie tejto zmeny je potrebné reštartovať pripojenie.";
+
+/* Under maintenance alert */
+"_country_servers_under_maintenance" = "Na %@ serveroch prebieha údržba";
+
+/* Under maintenance alert */
+"_all_servers_in_profile_under_maintenance" = "Profilový(-é) server(-y) v údržbe";
+
+/* Under maintenance alert */
+"_all_servers_under_maintenance" = "Všetky servery sú v údržbe. Zvyčajne to znamená, že buď sú technické problémy na strane Proton VPN, alebo je vaša sieť obmedzená.";
+
+"_p2p_forwarded_popup_body" = "Vaše pripojenie bolo automaticky presmerované cez iný server, pretože niektoré servery nepodporujú prevádzku P2P. To môže znížiť rýchlosť vášho pripojenia. Aby ste sa vyhli presmerovaniu, používajte servery s označením P2P.";
+
+"_p2p_forwarded_popup_body_p1" = "Vaše pripojenie bolo automaticky presmerované cez iný server, pretože niektoré servery nepodporujú prevádzku P2P. To môže znížiť rýchlosť vášho pripojenia. Aby ste sa vyhli presmerovaniu prevádzky,";
+
+"_p2p_forwarded_popup_body_p2" = "používajte servery s ikonou .";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_title" = "Chyba pripojenia";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_body" = "Vášmu zariadeniu sa nepodarilo ukončiť predchádzajúcu reláciu VPN. Pred vytvorením nového pripojenia VPN budete musieť zariadenie reštartovať.";
+
+"_update_required" = "Je potrebná aktualizácia";
+
+"_update_required_no_longer_supported" = "Táto verzia Proton VPN už nie je podporovaná, ak chcete aplikáciu používať aj naďalej, aktualizujte ju.";
+
+/* Secondary button title in the App update required alert  */
+"_update_required_support" = "Kontaktovať podporu";
+
+/* Primary button title in the App update required alert  */
+"_update_required_update" = "Aktualizovať";
+
+"_invalid_refresh_token_please_login" = "Od vášho posledného použitia aplikácie Proton VPN ubehol už nejaký čas. Prihláste sa znova.";
+
+"_error_mitm_title" = "Nezabezpečené pripojenie";
+
+"_error_mitm_description" = "Overenie certifikátu TLS zlyhalo pri pokuse o pripojenie k Proton VPN API. Vaše aktuálne internetové pripojenie môže byť monitorované. Aby boli vaše údaje v bezpečí, bránime aplikácii v prístupe k Proton VPN API.\nPre prihlásenie alebo získanie prístupu k svojmu účtu, prepnite na novú sieť a skúste sa znova pripojiť.";
+
+"_error_mitm_vpn_description" = "Overenie certifikátu TLS zlyhalo pri pokuse o pripojenie k VPN serveru. Vaše aktuálne internetové pripojenie môže byť monitorované. Aby boli vaše údaje v bezpečí, bránime aplikácii v prístupe k tomuto VPN serveru.\nVyberte prosím iný server.";
+
+/* Internal error message when there is a problem with initializing tls and connection cannot be established. */
+"_error_tls_initialisation" = "Chyba inicializácie TLS";
+
+/* Internal error message when there is a problem with server certificate and connection cannot be established. */
+"_error_tls_server_verification" = "Certifikát servera nie je možné overiť.";
+
+/* Mac: neagent help screen. The numbers refer to a text field and button in an image displayed above this text. Final string with filled in variables looks like this: "You may be asked to provide your computer account password\nto connect to the Proton VPN service. If this request appears,\nenter your Mac password (1) and click ‘Always Allow’ (2)." */
+"_neagent_description" = "Na pripojenie k službe Proton VPN môžete byť požiadaní o zadanie vášho %@\n. Ak sa zobrazí táto požiadavka,\nzadajte vaše %@ %@ a kliknite na '%@' %@.";
+
+/* Mac: neagent help screen */
+"_neagent_password" = "heslo k účtu v počítači";
+
+/* Mac: neagent help screen */
+"_mac_password" = "Mac heslo";
+
+/* Mac: neagent help screen */
+"_neagent_first_step" = "(1)";
+
+/* Mac: neagent help screen name of the Always Allow button the user needs to press in the macOS system dialog asking for account password */
+"_neagent_always_allow" = "Vždy povoliť";
+
+/* Mac: neagent help screen */
+"_neagent_second_step" = "(2)";
+
+/* If the app cannot upgrade the user's plan and they must go to the website to upgrade it. Plan upgrade unavailable alert */
+"_upgrade_unavailable_title" = "V aplikácii je dostupná aktualizácia";
+
+/* Plan upgrade unavailable alert */
+"_upgrade_unavailable_body" = "Vaše predplatné Proton VPN nie je možné inovovať z aplikácie, pre inováciu navštívte account.protonvpn.com.";
+
+/* Plan upgrade unavailable alert, with an attached reason. */
+"_upgrade_unavailable_on_testflight" = "Vaše predplatné Proton VPN nie je možné aktualizovať z TestFlight verzie aplikácie, pre upgradovanie navštívte account.protonvpn.com.";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_title" = "Vymazať dáta aplikácie";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_body" = "Všetky údaje Proton VPN sa odstránia a aplikácia sa ukončí. Chcete pokračovať?";
+
+/* iOS: login-screen kill-switch banner action; macOS: killswitch blocking alert button */
+"_kill_switch_disable" = "Deaktivovať";
+
+/* iOS and macOS: Enable kill switch on badly-routed networks */
+"_kill_switch_enable" = "Zapnúť Kill Switch";
+
+/* MacOS: Settings screen title */
+"_preferences" = "Predvoľby";
+
+/* iOS: Settings screen title and tab title */
+"_settings" = "Nastavenia";
+
+/* Account tab button in settings window (MacOS and in several modals (both MacOS and iOS */
+"_account" = "Účet";
+
+/* Alert title for account deletion error */
+"_account_deletion_error" = "Chyba";
+
+/* iOS: Message explaining that deleting account closes the VPN connection */
+"_account_deletion_connection_warning" = "Odstránením účtu ukončíte reláciu VPN.";
+
+/* MacOS: General tab in setting window */
+"_general" = "Všeobecné";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_type" = "Typ účtu";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_plan" = "Predplatné účtu";
+
+"_manage_subscription_on_web" = "Spravujte vaše predplatné na webovom ovládacom paneli";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_kill_switch" = "Kill switch";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn on */
+"_kill_switch_status_on" = "Kill switch zapnutý";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn off */
+"_kill_switch_status_off" = "Kill switch vypnutý";
+
+/* MacOS: Settings -> Connection. Kill switch functionality description. */
+"_kill_switch_tooltip" = "Zablokuje všetku sieťovú prevádzku, keď sa stratí tunel VPN.";
+
+/* iOS: Kill switch settings - header description above the Off/Standard/Advanced options */
+"_kill_switch_header_description" = "Chráni vašu IP adresu tým, že vás odpojí od internetu, pokiaľ je prerušené pripojenie k VPN.";
+
+/* iOS: Kill switch settings - "Off" option title */
+"_kill_switch_mode_off" = "Vyp.";
+
+/* iOS: Kill switch settings - "Standard" option title */
+"_kill_switch_mode_standard" = "Štandardný";
+
+/* iOS: Kill switch settings - "Advanced" option title */
+"_kill_switch_mode_advanced" = "Pokročilý";
+
+/* iOS: Kill switch status message when KS isn't protecting a dropped connection (Off, or Standard while disconnected) */
+"_kill_switch_status_exposed" = "Vaša IP adresa môže byť odhalená, ak sa VPN pripojenie preruší";
+
+/* iOS: Kill switch settings - status message under the options when Standard is selected and VPN is connected */
+"_kill_switch_status_standard" = "Ak sa VPN pripojenie preruší, zostanete bez pripojenia na internet, kým sa VPN neobnoví";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): blocks all non-VPN traffic */
+"_kill_switch_status_advanced_blocks_all" = "Blokuje všetok prístup na internet, keď nemáte pripojenie k Proton VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): applies even on intentional disconnect */
+"_kill_switch_status_advanced_applies" = "Pokročilý Kill Switch sa používa aj v prípade, že sa zámerne odpojíte od VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN disconnected): internet disabled to protect IP */
+"_kill_switch_status_advanced_disables_internet" = "Pokročilý kill switch deaktivuje váš internet na ochranu vašej IP adresy, keď nemáte pripojenie k Proton VPN";
+
+/* iOS: Kill switch confirmation - title when enabling Standard from Off */
+"_kill_switch_enable_standard_title" = "Povoliť Kill Switch?";
+
+/* iOS: Kill switch confirmation - title when enabling Advanced from Off */
+"_kill_switch_enable_advanced_title" = "Povoliť pokročilý Kill Switch?";
+
+/* iOS: Kill switch confirmation - title when switching from Standard to Advanced */
+"_kill_switch_switch_advanced_title" = "Prepnúť na pokročilý Kill Switch?";
+
+/* macOS: Kill switch popover - "Standard" option row label */
+"_kill_switch_option_standard" = "Štandardný Kill Switch";
+
+/* macOS: Kill switch popover - "Advanced" option row label */
+"_kill_switch_option_advanced" = "Pokročilý Kill Switch";
+
+/* macOS: Kill switch popover - explanation shown with the disabled "Advanced" option while the selected protocol (IKEv2) cannot support it */
+"_kill_switch_advanced_unavailable_protocol_description" = "Toto nastavenie nie je k dispozícii pre protokol, ktorý ste vybrali. Ak chcete používať Pokročilý Kill Switch, vyberte si iný protokol, prosím.";
+
+/* macOS: Kill switch confirmation - bullet: enabling KS disables split tunneling (macOS only) */
+"_kill_switch_bullet_split_tunneling" = "Týmto zakážete split tunneling";
+
+/* iOS: Kill switch confirmation - bullet: Advanced blocking persists */
+"_kill_switch_bullet_advanced_persists" = "Internet bude blokovaný aj po reštartovaní počítača a úmyselnom odpojení, kým ho nevypnete";
+
+/* iOS: Kill switch confirmation - bullet: how to get back online with Advanced */
+"_kill_switch_bullet_advanced_recover" = "Keď sa chcete znova vrátiť do režimu online, pripojte sa k VPN alebo vypnite pokročilý kill switch";
+
+/* iOS: Kill switch confirmation - bullet: KS activates on the next connection (deferred activation, both modes) */
+"_kill_switch_bullet_deferred" = "Nadobudne platnosť pri najbližšom pripojení k VPN";
+
+/* iOS: Kill switch confirmation - primary button to enable */
+"_kill_switch_confirm_enable" = "Povoliť";
+
+/* iOS: Kill switch confirmation - primary button to switch to advanced */
+"_kill_switch_confirm_switch" = "Prepnúť";
+
+/* iOS: Warning shown before disconnecting / signing out while Advanced kill switch is active */
+"_kill_switch_advanced_disconnect_warning" = "Pokročilý kill switch je zapnutý. Ak budete pokračovať, dôjde k odpojeniu od internetu.";
+
+/* iOS: Home map overlay title while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_title" = "Pokročilý kill switch zapnutý";
+
+/* iOS: Persistent home banner message while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_message" = "Pripojte sa k VPN pre obnovenie vášho internetového pripojenia.";
+
+/* iOS: Login screen banner shown while Advanced kill switch is blocking internet */
+"_kill_switch_login_blocking" = "Pokročilý Kill Switch blokuje vaše pripojenie k internetu.";
+
+/* iOS: Confirmation banner shown after disabling kill switch from the login screen */
+"_kill_switch_disabled_confirmation" = "Kill Switch je deaktivovaný.";
+
+/* iOS: Body of the alert shown when a user tries to sign in / sign up / continue as guest while Advanced kill switch is blocking */
+"_kill_switch_turn_off_to_get_online" = "Ak sa chcete opäť pripojiť k internetu, musíte vypnúť Kill Switch.";
+
+/* iOS: Primary button of the kill-switch-blocking alert; turns the kill switch off */
+"_kill_switch_turn_off" = "Vypnúť Kill Switch";
+
+/* iOS: Sign-out confirmation title while Advanced kill switch is active (%@ is the username) */
+"_kill_switch_logout_advanced_title" = "Odhlásiť sa z %@?";
+
+/* iOS: Sign-out confirmation body while Advanced kill switch is active */
+"_kill_switch_logout_advanced_body" = "Dôjde k odpojeniu od VPN.\nPokročilý Kill Switch je zapnutý. Ak budete pokračovať, dôjde k odpojeniu od internetu.";
+
+/* iOS: Title of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_title" = "Kill Switch nemohol zostať aktívny";
+
+/* iOS: Body of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_body" = "Došlo k odhláseniu, ale Kill Switch sa nepodarilo ponechať aktívny, takže vaše zariadenie môže byť vystavené riziku. Otvorte Proton VPN a pripojte sa znovu, aby ste zostali pod ochranou.";
+
+/* macOS: title of the confirmation shown when disconnecting with Advanced kill switch active */
+"_kill_switch_disconnect_advanced_title" = "Odpojiť od VPN?";
+
+/* macOS: title of the quit confirmation shown while a VPN session is active */
+"_kill_switch_quit_title" = "Ukončiť Proton VPN?";
+
+/* macOS: quit confirmation body (Standard / non-advanced kill switch) */
+"_kill_switch_disconnected_from_vpn" = "Dôjde k odpojeniu od VPN.";
+
+/* MacOS: Settings -> Port forwarding: name of field. */
+"_port_forwarding" = "Presmerovanie portu";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn on */
+"_port_forwarding_status_on" = "Presmerovanie portov zapnuté";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn off */
+"_port_forwarding_status_off" = "Presmerovanie portov vypnuté";
+
+/* iOS Settings: toggle name */
+"_always_on_vpn" = "Trvalá sieť VPN";
+
+/* iOS Settinsg screen: always-on description under the switch */
+"_always_on_vpn_tooltip_ios" = "Trvalá sieť VPN rýchlo a automaticky obnoví bezpečné VPN pripojenie. Pre vašu bezpečnosť je táto funkcia vždy zapnutá.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_auto_connect" = "Automaticky pripojiť";
+
+/* MacOS: Settings -> Connection: description. */
+"_auto_connect_tooltip" = "Pri spustení aplikácie budete pripojený k vybranému profilu.";
+
+/* MacOS: Settings -> Connection: description. */
+"_quick_connect_tooltip" = "Tlačidlo rýchleho pripojenia vás pripojí k vybranému profilu";
+
+/* MacOS: Settings -> General: name of field. */
+"_start_minimized" = "Spúšťať minimalizované";
+
+/* MacOS: Settings -> General: name of field. */
+"_system_notifications" = "Systémové notifikácie";
+
+/* MacOS: Settings -> General: name of field. */
+"_early_access" = "Skorší prístup";
+
+/* MacOS: Settings -> General: description. */
+"_early_access_tooltip" = "Buďte prvý, kto získa najnovšie aktualizácie. Pamätajte, že skoré verzie môžu byť menej stabilné.";
+
+/* MacOS: Settings -> General: name of field. */
+"_unprotected_network" = "Upozornenie na nechránené siete";
+
+/* MacOS: Settings -> General: description */
+"_unprotected_network_tooltip" = "Dostávajte upozornenia, keď Proton VPN zistí, že ste sa pripojili k nechránenej sieti.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_dns_leak_protection" = "Ochrana proti úniku DNS";
+
+/* MacOS: Settings -> Connection: description. */
+"_dns_leak_protection_tooltip" = "Zabrániť úniku podrobností o dotazoch DNS tretím stranám. Vždy zapnuté.";
+
+/* MacOS: Settings -> Port forwarding notifications */
+"_settings_port_forwarding_notifications_title" = "Notifikácie presmerovania portov";
+
+/* MacOS: Settings -> Port forwarding notifications settings explained */
+"_settings_port_forwarding_notifications_info" = "Nechajte si zaslať upozornenie, keď sa zmení číslo vášho aktívneho portu";
+
+/* iOS Settings: table section cell */
+"_security_keys" = "Bezpečnostné kľúče";
+
+/* iOS Settings: table section header */
+"_security_options" = "Bezpečnostné nastavenia";
+
+/* iOS Settings -> Connection: name of field. */
+"_subscription_plan" = "Plán predplatného";
+
+/* iOS plan selection: header */
+"_choose_plan" = "Vyberte predplatné";
+
+"_protocol" = "Protokol";
+
+/* iOS Settings -> Protocol: screen title */
+"_vpn_protocol" = "VPN protokol";
+
+"_openvpn" = "OpenVPN";
+
+/* iOS Settings -> Protocol: IKEv2 option */
+"_ikev2" = "IKEv2";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: TCP option */
+"_tcp" = "TCP";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: UDP option */
+"_udp" = "UDP";
+
+/* iOS Settings -> Protocol -> WireGuard: TLS option */
+"_tls" = "TLS";
+
+/* iOS Settings -> Protocol: WireGuard option */
+"_wireguard" = "WireGuard";
+
+/* Settings -> Protocol: WireGuard TLS Option called "Stealth". Should not be translated. */
+"_wireguard_tls" = "Proton Stealth";
+
+/* MacOS menu item; iOS setting screen item */
+"_view_logs" = "Zobraziť logy";
+
+/* iOS logs screen title */
+"_logs" = "Záznamy";
+
+/* iOS Settings: applications logs row */
+"_application_logs" = "Logy aplikácie";
+
+/* iOS Settings: WireGuard logs row */
+"_wireguard_logs" = "Logy WireGuard";
+
+/* iOS Settings: ProTUN logs row */
+"_protun_logs" = "ProTUN záznamy";
+
+/* iOS Settings: Troubleshooting logs row */
+"_create_troubleshooting_file" = "Vytvoriť súbor na riešenie problémov";
+
+/* Report bug screen title; iOS settings screen: item; */
+"_report_bug" = "Nahlásiť problém";
+
+"_allow_lan_title" = "Povoliť pripojenie k sieti LAN";
+
+/* Description of the Allow LAN connections feature */
+"_allow_lan_info" = "V prípade aktívneho Kill Switch sa môžete pripojiť k zariadeniam vo vašej lokálnej sieti (napríklad k tlačiarni alebo k zariadeniu NAS).";
+
+"_allow_lan_note" = "Pamätajte, že na uplatnenie tejto zmeny je potrebné reštartovať pripojenie.";
+
+/* Title of alert shown if user tries to enable KillSwitch when Allow LAN or split tunneling is on */
+"_turn_ks_on_title" = "Zapnúť Kill Switch?";
+
+/* [mac] Description text of alert shown if user tries to enable KillSwitch when split tunneling is on */
+"_turn_ks_on_description_macos_st_conflict" = "• Týmto zakážete split tunneling";
+
+/* Title of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_title" = "Zapnúť rozdelené tunelovanie?";
+
+/* Description text of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_description" = "Toto vypne kill switch.";
+
+/* Title of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_title" = "Nie je možné povoliť rozdelené tunelovanie";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_description" = "Rozdelené tunelovanie nie je kompatibilné s protokolom IKEv2.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_profile_alert_description" = "Rozdelené tunelovanie nie je kompatibilné s protokolom IKEv2. Ak chcete používať rozdelené tunelovanie, zmeňte protokol svojho profilu alebo sa odpojte od profilu.";
+
+/* Description of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_description" = "Rozdelené tunelovanie nie je kompatibilné s protokolom vášho profilu (IKEv2). Pripojením sa rozdelené tunelovanie deaktivuje. Viac informácií";
+
+/* The text inside the IKEv2 & Split Tunneling conflict alert. It will be displayed as a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_link" = "Zistiť viac";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_alert_title" = "Pripojiť sa pomocou protokolu IKEv2?";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_name_alert_title" = "Pripojiť k %@?";
+
+/* %@ is a plan name e.g. Get Plus Plan */
+"_get_plan" = "Získajte plán %@";
+
+/* Account plan description */
+"_free_countries" = "3 krajiny";
+
+/* Account plan description */
+"_all_countries" = "60+ krajín";
+
+/* %@ is a speed description e.g. Speed: Highest */
+"_speed" = "%@ rýchlosť";
+
+/* Value of speed in _speed */
+"_medium" = "Stredná";
+
+/* Value of speed in _speed */
+"_high" = "Vysoká";
+
+/* Value of speed in _speed */
+"_highest" = "Najvyššia";
+
+/* Features of account plan */
+"_plus_plan_features" = "Plus servery\nSecure Core\nTor servery";
+
+/* Used instead of price for free plans. */
+"_free" = "Zdarma";
+
+/* Alert message during In App Purchase */
+"_do_you_want_to_activate_subscription_for" = "Chcete aktivovať zakúpené predplatné pre ";
+
+/* Label in Plan information */
+"_most_popular" = "Najpopulárnejšie";
+
+/* Button in plan selection */
+"_select_plan" = "Vyberte plán";
+
+/* Plan information */
+"_advanced_features" = "+ Pokročilé funkcie";
+
+/* Plan information */
+"_adblocker_netshield_feature" = "Blokátor reklám (NetShield)";
+
+/* Text description in plan selection screen */
+"_plans_footer" = "Po potvrdení zakúpenia plateného plánu sa z vášho účtu iTunes stiahne zobrazená suma, ktorá zahŕňa dane a dodatočné poplatky za platformu (ktoré neúčtuje priamo spoločnosť Proton). Po uskutočnení nákupu budete automaticky zaradený do vybraného plánu na obdobie 1 roka, po ktorom si ho môžete obnoviť alebo zrušiť, a to buď online, alebo prostredníctvom našej aplikácie pre iOS.";
+
+/* Per year. Appended to plan price. */
+"_per_year" = " / rok";
+
+/* Per month. Appended to plan price. */
+"_per_month" = " / mesiac";
+
+/* Text, that appears next to a subscription payment option which is only valid for web purchase. */
+"_web_only_feature" = "Len web";
+
+/* %@1 is the next payment date; %@2 the price per %@3 from that date, i.e., $11.99 / mo. %@3 is either `_per_month` or `_per_year`. */
+"_introductory_price_footer" = "Uvítacia ponuka. Automatické obnovenie %1$@ za %2$@%3$@.";
+
+/* iOS plan feature */
+"_feature_server_count" = "Pripojiť k serverom v";
+
+/* iOS plan feature */
+"_feature_speed" = "Rýchlosť";
+
+/* iOS plan feature */
+"_feature_connections" = "Súbežné VPN pripojenia";
+
+/* iOS plan feature */
+"_feature_secure_streaming" = "Bezpečné streamovanie";
+
+/* iOS plan feature */
+"_feature_tor" = "TOR cez VPN";
+
+/* iOS plan feature */
+"_feature_secure_core" = "Secure Core";
+
+/* MacOS welcome screen: title */
+"_welcome_title" = "VITAJTE NA PALUBE!";
+
+"_no_thanks" = "Nie, ďakujem.";
+
+"_welcome_description" = "Ďakujeme, že používate Proton VPN.";
+
+/* Plus word that is put inside `enjoyForFree` translation instead of %@ */
+"_plus" = "Plus";
+
+/* MacOS: Used ir trial welcome and trial expired screens */
+"_p2p_servers" = "P2P servery";
+
+"_5_connections" = "5 pripojení";
+
+/* Mac: Used in several Trial screens */
+"_multiple_countries" = "Viacero krajín";
+
+/* MAC: is inserted into _free_trial_expired_title insteadof %@ */
+"_expired" = "SKONČILA";
+
+/* %@ is always 'EXPIRED' e.g. YOUR FREE TRIAL EXPIRED */
+"_free_trial_expired_title" = "Vaša skúšobná verzia %@";
+
+/* %@ is always 'Proton VPN Plus' e.g. Your account has been downgraded to Proton VPN Free.\nHere's what you will miss from Proton VPN Plus: A list of Plus plan-only features follows this text */
+"_free_trial_expired_description" = "Váš účet bol preradený do Proton VPN Free.\nTu sa dozviete, čo vám bude chýbať %@:";
+
+/* Cancel button in trial modals used in both iOS and MacOS */
+"_maybe_later" = "Možno neskôr";
+
+/* Upgrade button in trial modals used in both iOS and MacOS */
+"_upgrade_now" = "Predplaťte si to teraz";
+
+/* MacOS: Button in Upgrade screen */
+"_upgrade_my_plan" = "Inovovať môj plán";
+
+/* MacOS: \Trial about to expire\ screen title */
+"_free_trial_about_to_expire_title" = "Vaša skúšobná verzia čoskoro skončí!";
+
+/* %@ is always 'Proton VPN Plus' e.g. Upgrade to Proton VPN Plus and continue enjoying these features: I list of Plus plan-only features follows this text */
+"_free_trial_about_to_expire_description" = "Inovujte na %@ a pokračujte vo využívaní týchto funkcií:";
+
+"_5_connections_description" = "Pripojte až 5 zariadení\nsúčasne";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_core_description" = "Mimoriadne bezpečné servery\nhostované nami";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_title" = "Viacero serverov";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_description" = "Stovky serverov\npo celom svete";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_title" = "Bezpečné streamovanie";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_description" = "Bezpečné streamovanie vášho\nobľúbeného obsahu";
+
+/* iOS: Table header in settings screen */
+"_extensions" = "Rozšírenia";
+
+/* iOS: 1. Menu point in settings screen. 2. Widget description screen title. */
+"_widget" = "Widget";
+
+/* Menu point in settings screen */
+"_usage_statistics" = "Štatistiky používania";
+
+/* iOS widget: text for not-logged-in user */
+"_log_in_to_use_widget" = "Ak chcete začať, prihláste sa";
+
+"_vpnstatus_not_loggedin" = "Nemáte aktívne prihlásenie do siete Proton VPN. Otvorte aplikáciu Proton VPN a prihláste sa.";
+
+/* Bug report attachments */
+"_report_attachments" = "Prílohy";
+
+/* iOS bug report: header before logs description */
+"_report_logs" = "Logy VPN";
+
+/* iOS bug report: description of log selection switch */
+"_report_logs_description" = "Zapnutím tejto funkcie sa do tejto správy pridajú protokoly VPN na strane klienta.";
+
+/* iOS bug report: Title before report bug form */
+"_report_report" = "Nahlásiť správu";
+
+/* iOS bug report: Placeholder for email form field */
+"_report_placeholder_email" = "Kontaktný email";
+
+/* Bug report: Placeholder for text form field */
+"_report_placeholder_message" = "Vaša správa...";
+
+/* Bug report: Send report button text */
+"_report_send" = "Odoslať hlásenie";
+
+/* Bug report: Success message after report was sent */
+"_report_success" = "Ďakujeme Vám za nahlásenie";
+
+/* Mac bug report: email field label */
+"_report_field_email" = "Email:";
+
+/* Mac bug report: feedback field label */
+"_report_field_feedback" = "Čo sa pokazilo?";
+
+/* Mac bug report: steps field label */
+"_report_field_steps" = "Čo sú presné kroky, ktoré ste vykonali?";
+
+/* Mag bug report: textfields placeholder */
+"_report_field_placeholder" = "Začnite písať...";
+
+/* Mag bug report: attach logs checkbox */
+"_report_attachments_checkbox" = "Zahrnúť logy aplikácie a podorobnosti o systéme";
+
+/* Main mac app menu item */
+"_menu_about" = "O aplikácii Proton VPN";
+
+/* Main mac app menu item */
+"_menu_check_updates" = "Skontrolovať aktualizácie...";
+
+/* Main mac app menu item */
+"_menu_preferences" = "Nastavenia";
+
+/* Main mac app menu item */
+"_menu_hide_self" = "Skryť Proton VPN";
+
+/* Main mac app menu item */
+"_menu_hide_others" = "Skryť ostatné";
+
+/* Main mac app menu item */
+"_menu_show_all" = "Zobraziť všetko";
+
+/* Main mac app menu item */
+"_menu_logout" = "Odhlásiť sa";
+
+/* Main mac app menu item */
+"_menu_quit" = "Ukončiť Proton VPN";
+
+/* Main mac app menu item */
+"_menu_window" = "Okno";
+
+/* Main mac app menu item */
+"_menu_minimize" = "Minimalizovať";
+
+"_subscription_will_expire" = "Váš plán vyprší dňa %@.";
+
+"_subscription_will_renew" = "Váš plán sa automaticky obnoví dňa %@.";
+
+"_subscription_description" = "Môžete si zakúpiť viac kreditov a automaticky tak predĺžiť svoj aktuálny plán. Na konci aktuálneho predplatného sa tieto kredity použijú na pokračovanie vášho plánu.";
+
+"_subscription_button" = "Predĺžiť plán o 1 rok \n%@.";
+
+"_subscription_extended_success" = "Úspešne ste si zakúpili kredity na predĺženie aktuálneho plánu.";
+
+/* Button on alert after a problem with internet connection */
+"_ne_troubleshoot" = "Riešenie problémov";
+
+/* Title of connection troubleshooting screen */
+"_troubleshoot_title" = "Riešenie problémov";
+
+"_troubleshooting_file" = "Súbor na riešenie problémov";
+
+"_troubleshoot_item_alt_title" = "Povoliť alternatívne smerovanie";
+
+"_troubleshoot_item_alt_description" = "V prípade, že sú stránky Proton blokované, toto nastavenie umožňuje aplikácii vyskúšať alternatívne smerovanie siete na prístup k Protonu, čo môže byť užitočné pri obchádzaní brán firewall alebo problémov so sieťou. Pre vyššiu spoľahlivosť odporúčame ponechať toto nastavenie zapnuté. \nZistiť viac";
+
+"_troubleshoot_item_alt_link1" = "Zistiť viac";
+
+"_troubleshoot_item_nointernet_title" = "Žiadne internetové pripojenie";
+
+"_troubleshoot_item_nointernet_description" = "Uistite sa, prosím, že vaše internetové pripojenie funguje.";
+
+"_troubleshoot_item_isp_title" = "Problém s poskytovateľom internetových služieb (ISP)";
+
+"_troubleshoot_item_isp_description" = "Skúste pripojenie k Protonu z inej siete (alebo použite Tor).";
+
+"_troubleshoot_item_isp_link1" = "Tor";
+
+"_troubleshoot_item_gov_title" = "Vládne blokovanie";
+
+"_troubleshoot_item_gov_description" = "Vaša krajina možno blokuje prístup k službe Proton. Skúste na prístup k Protonu použiť Tor.";
+
+"_troubleshoot_item_gov_link1" = "Tor";
+
+"_troubleshoot_item_antivirus_title" = "Zasahovanie antivírusu";
+
+"_troubleshoot_item_antivirus_description" = "Dočasne zakážte alebo odstráňte Váš antivírusový program.";
+
+"_troubleshoot_item_proxy_title" = "Rušenie proxy/firewallom";
+
+"_troubleshoot_item_proxy_description" = "Zakážte všetky Proxy servery alebo brány Firewall, alebo sa obráťte na správcu siete.";
+
+"_troubleshoot_item_proton_title" = "Proton je nedostupný.";
+
+"_troubleshoot_item_proton_description" = "Stav nášho systému nájdete v časti Stav Protonu.";
+
+"_troubleshoot_item_proton_link1" = "Proton Status";
+
+"_troubleshoot_item_other_title" = "Stále nenachádzam riešenie";
+
+"_troubleshoot_item_other_description" = "Kontaktujte nás priamo prostredníctvom nášho formulára podpory, emailu (%@) alebo Twitteru.";
+
+"_troubleshoot_item_other_link1" = "formulár podpory";
+
+"_troubleshoot_item_other_link2" = "email";
+
+"_troubleshoot_item_other_link3" = "Twitter";
+
+/* Netshield statistics, the text for the count of bytes of data saved. Text appears in vertical orientation, so we need the next line symbol (\n). This can be a 3 words max text, each separated by \n. This will be preceded by the amount of data. Examples are "1 MB data saved", "56.9 GB data saved" */
+"_netshield_stats_data_saved" = "ušetrených\ndát";
+
+/* Settings -> Netshield, Status -> NetShield: Long description of the feature, displayed below netshield levels for premium users. Contains a link to https://protonvpn.com/support/netshield */
+"_netshield_feature_description" = "Chráňte sa pred reklamami, malvérom a sledovacími nástrojmi na webových stránkach a v aplikáciách. Ak sa webové stránky nenačítajú, skúste vypnúť NetShield. \nZistiť viac";
+
+/* Link with more info in the NetShield Feature description */
+"_netshield_feature_description_alt_link" = "Zistiť viac";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_upsell_title" = "Prehliadanie bez reklám pomocou služby NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_upsell_subtitle" = "Blokovanie reklám, sledovačov a malvéru na webových stránkach a v aplikáciách";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_business_upsell_title" = "Blokovanie reklám pomocou služby NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_business_upsell_subtitle" = "Po inovácii na službu VPN Business";
+
+/* Settings -> Netshield: name of field. */
+"_netshield_title" = "NetShield";
+
+"_netshield_title_tooltip" = "Blokovanie reklám, sledovačov a malvéru";
+
+/* Settings -> Netshield, Status -> NetShield: Off */
+"_netshield_off" = "Vypnuté";
+
+/* Status -> Netshield: On */
+"_netshield_on" = "Zapnuté";
+
+/* Settings -> Netshield: Block malware */
+"_netshield_level1" = "Blokovanie malvéru";
+
+/* Settings -> Netshield: Block malware, ads, trackers */
+"_netshield_level2" = "Blokovanie malvéru, reklám a sledovačov";
+
+/* Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_netshield_level3" = "Blokovať reklamy, sledovače, malvér a obsah pre dospelých";
+
+"_netshield_alert_reconnect_description_on" = "Vaše pripojenie sa reštartuje, aby sa zmenil režim NetShield.\nPoznámka: Ak sa niektoré stránky nenačítajú, skúste NetShield vypnúť.";
+
+"_netshield_alert_reconnect_description_off" = "Vaše pripojenie sa reštartuje, aby sa zmenil režim NetShield.";
+
+"_netshield_alert_upgrade_description" = "NetShield zvyšuje vaše súkromie blokovaním reklám a sledovacích prvkov.";
+
+/* Netshield section title in iOS connection screen */
+"_netshield_section_title" = "Blokovanie malvéru a reklám";
+
+/* Title of the screen with news and offers. */
+"_news_title" = "Novinky";
+
+/* Text appears in the welcome offer banner. Indicates the time left before offer expires. Examples: "Ending in 34 minutes", "Ending in 4 days", "Ending in 1 hour" */
+"_offer_ending_" = "Končí o %@";
+
+/* Text appears in main view with the assigned port */
+"_pf_active_port_status" = "Aktívny port:";
+
+/* Text appears in port forwarding view with the assigned port */
+"_pf_active_port_number" = "Číslo aktívneho portu";
+
+/* Text appears as hint when hovering mouse over the assigned port number */
+"_pf_copy_port_number" = "Kopírovať číslo portu";
+
+/* Text appears as popup after copy action */
+"_pf_copied" = "Skopírované";
+
+/* Text appears in port forwarding view during loading */
+"_pf_loading" = "Načítavanie...";
+
+/* Text appears under active port number indicating relative date */
+"_pf_updated" = "Posledná aktualizácia: %@";
+
+/* Text appears in port forwarding view when any error is present */
+"_pf_error" = "Nedostupné";
+
+"_quick_settings_title" = "Rýchle nastavenia";
+
+"_quick_settings_secureCore_description" = "Smerujte vaše najcitlivejšie dáta cez naše najbezpečnejšie servery v krajinách rešpektujúcich súkromie.";
+
+"_quick_settings_netShield_description" = "Prehliadajte internet bez reklám a malvéru";
+
+"_quick_settings_killSwitch_description" = "Vypne internet v prípade prerušenia VPN pripojenia, aby sa zabránilo náhodnému úniku IP adresy. Vaša IP adresa môže byť nakrátko viditeľná pri prechode medzi servermi.";
+
+/* Text for Port forwarding quick setting in the app */
+"_quick_settings_portForwarding_description" = "Zlepšuje rýchlosť sťahovania torrentov a hranie hier tým, že umožňuje priame P2P pripojenia cez určený port.";
+
+"_quick_settings_secureCore_note" = "Secure Core môže znížiť rýchlosť VPN";
+
+"_quick_settings_netShield_note" = "Pokiaľ sa webové stránky nenačítavajú, skúste vypnúť NetShield";
+
+"_quick_settings_killSwitch_note" = "Ak sa nemôžete pripojiť k zariadeniam vo vašej lokálnej sieti, skúste v Nastaveniach povoliť pripojenia cez LAN.";
+
+"_quick_settings_portForwarding_note" = "Zadajte číslo aktívneho portu do aplikácie BitTorrent, aby ste zvýšili rýchlosť P2P";
+
+"_quick_settings_portForwarding_warningNote" = "Pripojte sa k P2P serveru na zvýšenie rýchlosti sťahovania torrentov";
+
+"_quick_settings_portForwarding_errorNote" = "Nie je možné získať číslo aktívneho portu. Reštartujte pripojenie a skúste to znova.";
+
+"_quick_settings_get_plus" = "Zakúpiť Plus";
+
+"_applying_settings_" = "Aplikovanie nastavení";
+
+"_reestablish_vpn_connection_" = "Obnovovanie pripojenia VPN.";
+
+"_ip_will_not_be_exposed" = "Vaša IP adresa nebude odhalená.";
+
+"_cancel_reconnection" = "Tento krok zruší akýkoľvek pokus o opätovné pripojenie a nechá vás odpojeného.";
+
+/* Quick Settings -> Netshield: Don't block */
+"_quick_settings_netshield_option_off" = "Neblokovať";
+
+/* Quick Settings -> Netshield: Block malware only */
+"_quick_settings_netshield_option_level1" = "Blokovať iba malvér";
+
+/* Quick Settings -> Netshield: Block malware, ads, & trackers */
+"_quick_settings_netshield_option_level2" = "Blokovanie malvéru, reklám a sledovačov";
+
+/* Quick Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_quick_settings_netshield_option_level3" = "Blokovať reklamy, sledovače, malvér a obsah pre dospelých";
+
+"_upgrade_required_securecore_description" = "Secure Core je k dispozícii s plánom Plus. Aktualizujte teraz, aby ste mohli presmerovať prevádzku cez naše najbezpečnejšie servery v krajinách, ktoré chránia súkromie.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection_header" = "Kill switch chráni vašu IP adresu";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection" = "Vaše internetové pripojenie sa obnoví hneď, ako sa Proton VPN znovu pripojí k serveru.\nAk chcete používať internet bez ochrany VPN a kill switchu, zrušte opätovné pripojenie k serveru.";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold1" = "bez";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold2" = "Ochrana Kill Switch";
+
+/* MacOS: connection screen - cancel button */
+"_kill_switch_reconnection_cancel" = "Zrušenie opätovného pripojenia";
+
+/* Title for Smart Protocol in Settings */
+"_smart_protocol_title" = "Smart Protocol";
+
+/* Shortened title for Smart Protocol on Settings configuration */
+"_smart_title" = "Smart";
+
+/* Description for Smart Protocol in Settings */
+"_smart_protocol_description" = "Zapnite funkciu Smart Protocol, ktorá umožní automatické používanie protokolu a portu, ktorý ponúka najlepšie pripojenie.";
+
+/* Title for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_title" = "Je potrebné opätovné pripojenie";
+
+/* Body for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_body" = "Vaše pripojenie sa reštartuje, aby sa zmenil režim Smart Protocol.";
+
+"_sysex_tutorial_title_setup" = "Nastaviť Proton VPN";
+
+"_sysex_tutorial_title_enable" = "Povoliť systémové rozšírenia pre pokračovanie";
+
+"_sysex_tutorial_title_enable_proton" = "Povoliť systémové rozšírenia Proton VPN";
+
+"_sysex_tutorial_how_to_enable" = "Ako povoliť rozšírenia";
+
+"_sysex_tutorial_subtitle_app" = "Ak chcete používať Proton VPN, musíte na svojom počítači Mac povoliť nasledujúce systémové rozšírenia:";
+
+"_sysex_tutorial_subtitle_st" = "Ak chcete používať rozdelené tunelovanie, musíte na počítači Mac povoliť nasledujúce systémové rozšírenia:";
+
+"_sysex_tutorial_subtitle_wg" = "Ak chcete používať WireGuard, musíte na svojom počítači Mac povoliť nasledujúce systémové rozšírenia:";
+
+"_sysex_tutorial_subtitle_features" = "Ak chcete používať určité funkcie VPN (a väčšinu protokolov), musíte mať na svojom počítači Mac povolené systémové rozšírenia Proton VPN.";
+
+"_sysex_tutorial_step_click_open" = "Kliknite na **Otvoriť sieťové rozšírenia.**";
+
+"_sysex_tutorial_step_click_security" = "Kliknite na **Otvoriť nastavenia systému** a prejdite do časti **Súkromie a bezpečnosť → Bezpečnosť.**";
+
+"_sysex_tutorial_step_click_allow" = "Mala by sa zobraziť správa „Systémový softvér z aplikácie ProtonVPN bol blokovaný.“. Kliknite na **Povoliť**.";
+
+"_sysex_tutorial_step_turn_on_both_done" = "Zapnite prepínače **WireGuard** a **rozdelené tunelovanie**, potom kliknite na **Hotovo**.";
+
+"_sysex_tutorial_step_turn_on_st_done" = "Zapnite prepínač **rozdelené tunelovanie** a kliknite na **Hotovo**.";
+
+"_sysex_tutorial_step_turn_on_wg_done" = "Zapnite prepínač **WireGuard** a potom kliknite na **Hotovo**.";
+
+"_sysex_tutorial_step_turn_on_extensions_done" = "Zapnite rozšírenia, ktoré potrebujete, potom kliknite na **Hotovo**.";
+
+"_sysex_tutorial_step_turn_on_extensions_ok" = "Zapnite rozšírenia, ktoré potrebujete, potom kliknite na **OK**.";
+
+"_sysex_tutorial_step_turn_on_both_ok" = "Zapnite prepínače **WireGuard** a **rozdelené tunelovanie**, potom kliknite na **OK**.";
+
+"_sysex_tutorial_step_turn_on_st_ok" = "Zapnite prepínač **rozdelené tunelovanie**, potom kliknite na **OK**.";
+
+"_sysex_tutorial_step_turn_on_wg_ok" = "Zapnite prepínač **WireGuard** a potom kliknite na **OK**.";
+
+"_sysex_tutorial_step_authenticate" = "Na vyžiadanie sa overte pomocou hesla alebo Touch ID.";
+
+"_sysex_tutorial_step_authenticate_details" = "Ak sa objaví výzva, overte sa pomocou Touch ID alebo hesla. Na niektorých zariadeniach môže byť potrebné kliknúť aj na tlačidlo **Podrobnosti**.";
+
+"_sysex_tutorial_feature_wg" = "Aktivuje protokol WireGuard VPN. Potrebujete ho na pripojenie k väčšine serverov VPN.";
+
+"_sysex_tutorial_feature_st" = "Umožňuje vylúčiť dôveryhodné aplikácie z vášho VPN pripojenia. Funkcia Plus.";
+
+"_sysex_tutorial_button_open" = "Otvoriť rozšírenia siete";
+
+"_sysex_open_system_settings" = "Otvoriť systémové nastavenia";
+
+"_sysex_tutorial_didnt_work" = "Nefunguje?";
+
+"_sysex_tutorial_need_help" = "Potrebujete pomôcť?";
+
+"_sysex_settings_description" = "Proton VPN vyžaduje načítanie systémového rozšírenia, aby bolo možné využívať protokoly Smart Protocol, OpenVPN a WireGuard.";
+
+"_sysex_enabled_title" = "Nastavenie bolo dokončené";
+
+"_sysex_enabled_description" = "Nastavenia sú dokončené. Teraz môžete surfovať na internete rýchlejšie pomocou najlepších technológií VPN.";
+
+/* The app was unable to enable system extensions on the device, which are required for connecting using WireGuard. */
+"_sysex_cannot_enable" = "Nie je možné povoliť rozšírenie systému";
+
+/* This is the main description for an error message involving system extension installation. System extensions are required for connecting using WireGuard, Stealth, and other protocols. The second half of the string is a more specific description according to the kind of error that occurred. */
+"_sysex_error_description" = "Vyskytla sa chyba počas povoľovania rozšírení systému: %@";
+
+/* This error subcase when installing system extensions means that the system was unable to verify the system extension code signature. Reinstalling the app is known to help resolve this problem. */
+"_sysex_error_description_subcase_code_signature_invalid" = "Preinštalujte aplikáciu a skúste to znova, prosím.";
+
+/* This error subcase when installing system extensions means that the user tried to enable system extensions while the application was not run from a supported location. One such supported location is the /Applications folder. */
+"_sysex_error_description_subcase_bad_location" = "uistite sa, prosím, že je aplikácia správne nainštalovaná v priečinku /Aplikácie.";
+
+/* This error subcase when installing system extensions means that the user's device, likely through an MDM policy, disallows installation of system extensions of this (or any) type. */
+"_sysex_error_description_subcase_forbidden_by_system_policy" = "Aktuálna systémová politika zakazuje aktiváciu rozšírení na vašom zariadení.";
+
+/* This error subcase when installing system extensions means that the user was asked to allow system extension installation and either denied or ignored the prompt. */
+"_sysex_error_description_subcase_authorization_required" = "vyžaduje sa vaše povolenie na pokračovanie.";
+
+/* This error subcase when installing system extensions is for all other unexpected/uncommon cases. */
+"_sysex_error_description_subcase_default" = "kontaktujte našu podporu, prosím.";
+
+"_vpnauth_certfail_title" = "Automatické pripojenie zlyhalo";
+
+"_vpnauth_certfail_description" = "Skúste sa pripojiť v aplikácii.";
+
+"_vpnauth_too_many_certs_title" = "Chyba overenia";
+
+"_vpnauth_too_many_certs_description" = "Dosiahli ste maximálny počet zmien nastavenia. Skúste to znova o niekoľko minút.";
+
+"_from_server_title" = "Zo servera:";
+
+"_to_server_title" = "Na server:";
+
+"_update_billing" = "AKTUALIZOVAŤ MOJE FAKTURAČNÉ ÚDAJE";
+
+"_upgrade_again" = "AKTUALIZOVAŤ ZNOVA";
+
+"_delinquent_title" = "Váš VPN účet má nezaplatené faktúry";
+
+"_delinquent_description" = "Prístup k prémiovým funkciám získate opäť po uhradení nezaplatených faktúr.";
+
+"_delinquent_reconnection_description" = "Po ich zaplatení budete mať opäť prístup k prémiovým funkciám. Nateraz sa znova pripájame k najrýchlejšiemu dostupnému serveru bezplatného plánu.";
+
+"_maximum_device_title" = "Dosiahli ste maximálny počet zariadení";
+
+"_maximum_device_reached_description" = "Pre pripojenie k tomuto zariadeniu, odpojte prosím iné zariadenie.";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Odpojte, prosím, iné zariadenie na pripojenie tohto alebo navýšte na %@";
+
+"_reconnect_title" = "Obnovujeme pripojenie k najrýchlejšiemu dostupnému serveru.";
+
+"_subscription_expired_title" = "Vaše VPN predplatné vypršalo";
+
+"_subscription_expired_description" = "Vaše predplatné bolo znížené.";
+
+"_subscription_expired_reconnection_description" = "Vaše predplatné bolo znížené, takže vás prepájame na najrýchlejší dostupný server.";
+
+"_subscription_upgrade_title" = "Znovu navýšte tarif pre využitie všetkých funkcií:";
+
+"_subscription_upgrade_option3" = "Pokročilé funkcie: NetShield, Secure Core, Tor, P2P";
+
+"_tier_free" = "Zdarma";
+
+"_tier_plus" = "Plus";
+
+"_tier_visionary" = "Visionary";
+
+"_information_title" = "Informácia";
+
+"_features_title" = "Funkcie";
+
+"_performance_title" = "Výkon";
+
+"_smart_routing_title" = "Smart Routing";
+
+"_streaming_title" = "Streamovanie";
+
+"_p2p_title" = "P2P/BitTorrent";
+
+"_tor_title" = "Tor";
+
+"_server_load_title" = "Vyťaženie servera";
+
+"_streaming_servers_description" = "Ak chcete začať streamovanie, pripojte sa k serveru Plus v tejto krajine.";
+
+"_streaming_servers_note" = "Poznámka: Ak chcete zabezpečiť zobrazenie nového obsahu, vypnite službu určovania polohy a vymažte vyrovnávaciu pamäť streamovacích aplikácií.";
+
+"_streaming_servers_extra" = "a viac";
+
+"_feature_free_servers" = "Bezplatné servery";
+
+"_feature_free_servers_description" = "Bezpečnosť a súkromie pre každého. Bezplatné servery nemajú žiadne dátové limity a nikdy zámerne nespomalíme rýchlosť vášho prehliadania.";
+
+"_feature_smart_routing_description" = "Táto technológia umožňuje aplikácii Proton VPN poskytovať vyššiu rýchlosť a bezpečnosť v ťažko dostupných krajinách.";
+
+"_feature_streaming_description" = "Plus servery podporujú streamovanie (Netflix, Disney+, atď.) kdekoľvek na svete.";
+
+"_feature_p2p_description" = "Tieto servery poskytujú najvyššie výkony pre BitTorrent a zdieľanie súborov.";
+
+"_feature_tor_description" = "Veďte všetku internetovú prevádzku cez sieť Tor. Pomalšie, ale viac súkromnejšie.";
+
+"_performance_load_description" = "Servery s vysokým vyťažením sú pomalšie ako servery s nízkym vyťažením.";
+
+"_performance_load_low" = "Nízka";
+
+"_performance_load_medium" = "Stredná";
+
+"_performance_load_high" = "Vysoká";
+
+"_locations_all" = "Všetky lokality (%@)";
+
+"_locations_free" = "Bezplatné umiestnenia";
+
+"_locations_plus" = "Plus umiestnenia";
+
+"_locations_gateways" = "Brány";
+
+/* Header of the connections list for free users */
+"_connections_free" = "Bezplatné pripojenia";
+
+/* Header of the countries list for free users */
+"_connections_free_with_count" = "Bezplatné pripojenia (%@)";
+
+/* Header of the countries list for paid users */
+"_connections_paid_with_count" = "Plus umiestnenia (%@)";
+
+/* Gateways info modals title (both iOS and macOS) */
+"_gateways_modal_title" = "Čo je to brána?";
+
+/* Gateways info modals text (both iOS and macOS) */
+"_gateways_modal_text" = "Brána VPN je zabezpečené pripojenie, ktoré poskytuje kontrolovaný prístup k dátam a službám vašej spoločnosti prostredníctvom vyhradených serverov";
+
+"_vpn_accelerator_title" = "VPN Accelerator";
+
+"_vpn_accelerator_change_title" = "Zmeniť VPN Accelerator";
+
+/* Tooltip on Connection Settings for Accelerator toggle, we temporary added a second % at the end of the string to avoid a SwiftGen error that removes single % characters, should be replaced in all languages */
+"_vpn_accelerator_description" = "VPN Accelerator poskytuje sadu jedinečných technológií zvyšujúcich výkon, ktoré môžu zrýchliť VPN pripojenie až o 400%%.\nViac informácií";
+
+/* Link with more info in the VPN Accelerator description */
+"_vpn_accelerator_description_alt_link" = "Zistiť viac";
+
+"_action_requires_reconnect" = "Na uplatnenie tejto zmeny je potrebné reštartovať pripojenie";
+
+/* Settings page row title */
+"_plutonium_title" = "Split tunneling (experimentálne)";
+
+/* IP entry validation error */
+"_plutonium_validation_error" = "Zadajte platnú IPv4 adresu";
+
+/* IP entry validation error */
+"_plutonium_address_exists" = "Adresa už bola pridaná";
+
+/* Button title for adding IP to the list */
+"_plutonium_add_button" = "Pridať";
+
+/* Header title of all available apps section */
+"_plutonium_all_apps" = "Všetky aplikácie";
+
+/* Empty list title, appears when no elements are present */
+"_plutonium_none" = "Žiadne";
+
+/* Description when user didn't include any apps in the list */
+"_plutonium_no_apps" = "Nie sú vybrané žiadne aplikácie";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_exclude_mode" = "Režim vylúčenia";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_include_mode" = "Režim zahrnutia";
+
+/* Header of the excluded apps list */
+"_plutonium_exclusion_list_apps" = "Vylúčené aplikácie";
+
+/* Header of the excluded apps list */
+"_plutonium_inclusion_list_apps" = "Chránené aplikácie";
+
+/* Text appears when user makes any configuration changes that require reconnection */
+"_plutonium_reconnection_notice" = "Zmeny sa uplatnia po opätovnom pripojení";
+
+/* Title of a button that opens a panel for file selection */
+"_plutonium_import_apps_title" = "Importovať aplikácie";
+
+/* Subtitle of a button that opens a panel for file selection. Part 1 of 2. The whole string reads: "Drag and drop here or browse apps". Remember to leave an space at the end of string */
+"_plutonium_import_apps_subtitle_1" = "Ťahajte a pustite sem alebo ";
+
+/* Subtitle of a button that opens a panel for file selection. Part 2 of 2. The whole string reads: "Drag and drop here or browse apps" */
+"_plutonium_import_apps_subtitle_2" = "prechádzajte aplikáciami";
+
+/* Split tunneling upsell view title */
+"_plutonium_upsell_title" = "Získajte to najlepšie z oboch svetov";
+
+/* Description of an empty list of IPs */
+"_plutonium_empty_ip_list_content" = "Zatiaľ žiadne IP adresy";
+
+/* Split tunneling upsell view subtitle */
+"_plutonium_upsell_subtitle" = "Rozdeľte svoju prevádzku na VPN tunely a iné ako VPN pomocou rozdeleného tunelovania.";
+
+/* Split tunneling feature description */
+"_plutonium_customize_connection" = "Vylúčiť vybrané aplikácie z vášho VPN pripojenia.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_exclude_mode_description" = "Umožniť pripojenie vybraných aplikácií bez VPN ochrany.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_include_mode_description" = "Pomocou VPN sa pripájajú len vybrané aplikácie. Všetka ostatná prevádzka je nechránená.";
+
+/* Description of the included apps list */
+"_plutonium_exclude_mode_apps" = "These apps connect without VPN protection.";
+
+/* Description of the included apps list */
+"_plutonium_include_mode_apps" = "Only these apps are protected by VPN.";
+
+/* Header of the excluded ips list */
+"_plutonium_exclude_mode_ips" = "Vylúčené IP adresy";
+
+/* Header of the included ips list */
+"_plutonium_include_mode_ips" = "Chránené IP adresy";
+
+/* macOS main menu: Help -> Split tunneling logs row */
+"_plutonium_logs" = "Protokoly rozdeleného tunelovania";
+
+"_local_agent_server_error_title" = "Chyba servera";
+
+"_local_agent_server_error_message" = "Na serveri došlo k chybe. Pripojte sa k inému serveru.";
+
+"_local_agent_policy_violation_error_title" = "Porušenie pravidiel";
+
+"_local_agent_policy_violation_error_message" = "Nemáte povolené pripojiť sa k serveru. Vyberte si iný server alebo aktualizujte svoj plán.";
+
+/* Shown on the Welcome screen as the screen headline */
+"_welcome_headline" = "Chráňte sa online";
+
+/* Shown on the Welcome screen as the longer screen text */
+"_welcome_body" = "Vysokorýchlostná švajčiarska VPN, ktorá chráni vaše súkromie šifrovaním vášho internetového pripojenia.";
+
+"_force_upgrade_title" = "Je potrebná aktualizácia aplikácie";
+
+"_force_upgrade_message" = "Verzia aplikácie Proton VPN, ktorú práve používate, už nie je podporovaná. Aktualizujte ju na najnovšiu verziu.";
+
+"login_fetch_vpn_data" = "Nastavenie vášho VPN prístupu";
+
+"login_summary_button" = "Začať používať Proton VPN";
+
+/* Also used for disabling kill switch in the 'NetworkExtension + KillSwitch on T2 Macs' case below */
+"_wgks_ks_off" = "Vypnúť Kill Switch";
+
+/* NetworkExtension + KillSwitch on T2 Macs */
+"_neks_t2_title" = "Upozornenie na stabilitu Kill Switch";
+
+/* Hyperlink to the "T2 Security Chip" page on Apple's website. String must also appear in the `_neks_t2_description' localized string. */
+"_neks_t2_hyperlink" = "Bezpečnostný čip T2";
+
+"_neks_t2_description" = "Používanie Kill Switch je na tomto zariadení nestabilné.\n\nVaše zariadenie má bezpečnostný čip T2, čo môže viesť k problémom so stabilitou systému, ak Proton VPN používa funkciu Kill Switch v systéme macOS.";
+
+"_neks_t2_connect" = "Aj tak povoliť";
+
+"_subuser_alert_description" = "Ak chcete používať Proton VPN, povoľte VPN pripojenia k vášmu účtu alebo akémukoľvek inému podúčtu.";
+
+/* Button title in a modal informing the user that he needs to log in again */
+"_subuser_alert_login_button" = "Prihláste sa znovu";
+
+/* Modal title */
+"no_connections_available" = "K dispozícii nie sú žiadne VPN pripojenia";
+
+/* Modal subtitle */
+"no_servers_subtitle" = "Požiadajte svojho správcu, aby pre váš účet povolil prístup cez VPN.";
+
+/* Modal subtitle */
+"servers_loading_error_subtitle" = "Nepodarilo sa nám načítať zoznam serverov.";
+
+/* Modal help text */
+"no_servers_help_string" = "Ak váš správca potrebuje pomoc s povolením prístupu cez VPN, pošlite mu **[tieto pokyny.](%@)**";
+
+/* Modal help text */
+"no_servers_contact_us" = "Potrebujete pomoc? **[Kontaktujte nás](%@)**";
+
+/* Moderate NAT feature title in Settings */
+"_moderate_nat_title" = "Moderate NAT";
+
+/* Explanation for the Moderate NAT feature shown next to the feature in Settings */
+"_moderate_nat_explanation" = "Moderate NAT zakáže náhodné mapovanie lokálnych adries. To môže mierne znížiť bezpečnosť, ale umožňuje to aplikáciám typu peer-to-peer, ako sú napríklad online hry, nadväzovať priame spojenia. \nDozvedieť sa viac";
+
+/* Link at the end of Moderate NAT feature explanation. Must match the explanation value */
+"_moderate_nat_explanation_link" = "Zistiť viac";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_enable_title" = "Povoliť Moderate NAT";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_change_title" = "Povoliť Moderate NAT";
+
+/* Clickable label title in the onboarding screen for mac */
+"_settings_mac_telemetry_learn_more" = "Zistiť viac";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_usage_stats" = "Zdieľajte anonymné štatistiky používania. Pomáha nám to prekonať blokovanie VPN a zlepšiť výkon aplikácie.";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_crash_reports" = "Zdieľajte anonymné hlásenia o nehodách. Pomôže nám to opraviť chyby, odhaliť firewally a vyhnúť sa blokovaniu VPN.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_usage_stats_title" = "Zdieľať anonymné štatistiky používania";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_usage_stats_tooltip" = "Údaje o používaní nám pomáhajú obchádzať blokovanie VPN a vylepšovať výkon aplikácie.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_crash_reports_title" = "Zdieľať anonymné hlásenia o zlyhaní";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_crash_reports_tooltip" = "Hlásenia o pádoch nám pomáhajú opravovať chyby, detekovať firewally a vyhýbať sa blokovaniu VPN.";
+
+/* Section title in Settings */
+"_advanced" = "Pokročilé";
+
+/* Error message shown when the user clicks Create Account in the macOS app but the Proton website is not reachable */
+"proton_website_unreachable" = "Webová stránka Proton VPN môže byť dočasne nedostupná z dôvodu sieťových obmedzení. Na vytvorenie nového konta Proton použite mobilnú aplikáciu.";
+
+/* Title for the Two-factor authentication screen */
+"two_factor_authentication" = "Dvojstupňové overenie";
+
+/* Placeholder for the Two Factor text field */
+"two_factor_code" = "Kód pre dvojstupňové overenie";
+
+/* Title for the button to switch to entering two-factor code */
+"use_two_factor_code" = "Použiť kód pre dvojstupňové overenie";
+
+/* Placeholder for the Recovery code text field */
+"recovery_code" = "Kód pre obnovenie";
+
+/* Title for the button to switch to entering recovery code */
+"use_recovery_code" = "Použiť kód pre obnovenie";
+
+/* Button to confirm two-factor or recovery code in login */
+"authenticate" = "Overiť";
+
+/* Error message shown when tryng to log in with an unsupported method */
+"login_unsupported_state" = "Nesprávny spôsob prihlásenia. Kontaktujte prosím podporu.";
+
+/* Error message shown when setting a VPN feature like VPN Accelerator is not possible at the moment */
+"vpn_feature_cannot_be_set_error" = "%@ nastavenie nebolo možné zmeniť. Skúste to prosím neskôr alebo sa pripojte k inému serveru";
+
+/* Home tab in bottom menu */
+/* Home tab in bottom menu [Redesign_2023] */
+"_home_tab" = "Domov";
+
+/* Countries tab in bottom menu [Redesign_2023] */
+"_countries_tab" = "Krajiny";
+
+/* Settings tab in bottom menu [Redesign_2023] */
+"_settings_tab" = "Nastavenia";
+
+/* The header shown at the top of the application in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_header" = "Nie ste chránení";
+
+/* The accessibility label given for the header at the top of the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_label" = "Surfujete bez ochrany z %@.";
+
+/* The hint that the screen reader will provide to voiceover users for the header in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_hint" = "VPN je odpojená. Pripojte sa k serveru a surfujte na internete bezpečne.";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents */
+"_connection_card_accessibility_fastest" = "Najrýchlejšia dostupná krajina";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents when secure core is enabled */
+"_connection_card_accessibility_fastest_sc" = "Najrýchlejšia dostupná krajina so Secure Core";
+
+/* The hint that the screen reader will provide to voiceover users for the random connection item in recents */
+"_connection_card_accessibility_random" = "Náhodný server";
+
+/* The hint that the screen reader will provide to voiceover users for a random connection item in recents when secure core is enabled */
+"_connection_card_accessibility_random_sc" = "Náhodná krajina so Secure Core";
+
+/* The hint that the screen reader will provide to voiceover users for showing the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_showAddress" = "Dvojitým ťuknutím zobrazíte svoju IP adresu";
+
+/* The hint that the screen reader will provide to voiceover users for hiding the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_hideAddress" = "Dvojitým ťuknutím ukryjete svoju IP adresu";
+
+/* The hint that the screen reader will provide to voiceover users for closing the Connection Details screen */
+"_connection_details_accessibility_close" = "Zatvoriť obrazovku s detailami pripojenia";
+
+/* Connection card in home tab: Interactive title for paid users - when tapped, expands the bottom sheet allowing the default connection to be customised. */
+"_connection_card_default_connection" = "Predvolené pripojenie";
+
+/* Connection card in home tab: "Safely browsing from... <country name>" [Redesign_2023] */
+"_connection_card_safely_browsing_from" = "Bezpečné surfovanie z";
+
+/* Connection card in home tab: "Last connected to... <country name>" [Redesign_2023] */
+"_connection_card_last_connected_to" = "Naposledy pripojené k";
+
+/* Connection card in home tab: Connection card in home tab: shown while the app determines what state the VPN is in. */
+"_connection_card_loading" = "Načítavanie...";
+
+/* Connection card in home tab: "Connecting to <country name>" [Redesign_2023] */
+"_connection_card_connecting_to" = "Pripájanie k...";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_connecting_to" = "Pripája sa ku %@.";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_last_connected_to" = "Posledné pripojenie ste mali k %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from" = "Surfujete bezpečne z %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. 1st %@ is a country name, second %@ is Server Number and last %@ is used protocol. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from_fullDetails" = "Bezpečne surfujete z krajiny %1$@ servera %2$@ pomocou %3$@.";
+
+/* Connection card in home tab. VoiceOver connection label for accessibility users. Shown while the app determines what state the VPN is in. */
+"_connection_card_accessibility_loading" = "Načítavanie";
+
+/* Title of the bottom sheet on the home screen, which contains choices for selecting your default connection (fastest, most recent, or specific recent connection) */
+"home_default_connection_title" = "Vyberte vaše predvolené pripojenie";
+
+/* Name of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_name" = "Najrýchlejší v krajine";
+
+/* Description of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_description" = "Najlepší server na základe vašej polohy";
+
+/* Name of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_name" = "Nedávne";
+
+/* Description of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_description" = "Vaše naposledy použité pripojenie";
+
+/* The section of upsell carousel in the Home tab. [Redesign_2023] */
+"_home_recents_upsell_section" = "Objavte VPN Plus";
+
+/* The section of recent connections in the Home tab. [Redesign_2023] */
+"_home_recents_recent_section" = "Nedávne";
+
+/* Tooltip text for the pin/unpin/remove actions in the recents list. [Redesign_2023] */
+"_home_recents_options_button_help" = "Akcie";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_plus_server" = "Server je dostupný s VPN Plus";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_server_under_maintenance" = "Na serveri prebieha údržba";
+
+/* Title of the "Random" recent connection item */
+"home_recents_random_server_title" = "Náhodná krajina";
+
+/* For buttons / navigation links which open a help menu or tooltip. [Redesign_2023] */
+"_action_help" = "Nápoveda";
+
+/* For buttons which have an action that connects to a server. [Redesign_2023] */
+"_action_connect" = "Pripojiť";
+
+/* For buttons which have an action that removes an item. [Redesign_2023] */
+"_action_remove" = "Odstrániť";
+
+/* For buttons which have an action that disconnects from a server. [Redesign_2023] */
+"_action_disconnect" = "Odpojiť";
+
+/* For buttons which have an action that cancels connecting to a server. [Redesign_2023] */
+"_connection_card_action_cancel" = "Zrušiť";
+
+/* Home screen: Connection card hint on hover (macOS) [Redesign_2023] */
+"_show_connection_details_button_hint" = "Zobraziť podrobnosti pripojenia";
+
+/* Home screen: pin this connection in the recents view. [Redesign_2023] */
+"_action_home_pin" = "Pripnúť";
+
+/* Home screen: unpin this connection from the recents view. [Redesign_2023] */
+"_action_home_unpin" = "Odopnúť";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. Followed by images of flags representing some of the countries free users can connect to, and the count of additional countries beyond those. [Redesign_2023] */
+"home_fastest_connection_selection_description" = "Automatický výber z";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. %@ represents the number of countries free users can be connected to, in addition the ones represented by the flags preceding this number. [Redesign_2023] */
+"home_fastest_connection_additional_country_count" = "+%@";
+
+/* Secure core: connected to a country via another country. %@ is the country through which we are transiting to get to the final destination. [Redesign_2023] */
+"_secure_core_via_country" = "cez %@";
+
+/* Secure core: connected to a country via the fastest hop. */
+"_secure_core_via_fastest" = "cez najrýchlejšiu krajinu";
+
+/* Connection status title when user is not connected to a VPN [Redesign_2023] */
+"connection_status_unprotected" = "Nie ste chránení";
+
+/* Connection status when zero peer killswitch is enabled */
+"connection_status_disconnectedByKillswitch" = "Odpojené kvôli Kill Switch";
+
+/* Connection status title when user is initiating connection to a VPN [Redesign_2023] */
+"connection_status_protecting" = "Vaša digitálna identita je chránená";
+
+/* Connection status title when user is connected to a VPN [Redesign_2023] */
+"connection_status_protected" = "Chránené";
+
+/* Connection status title while VPN status is unknown */
+"connection_status_loading" = "Načítavanie";
+
+/* Button title when user is on lower tier than the server requires [Redesign_2023] */
+"upsell_get_plus" = "Získajte Plus";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - advertisements blocked */
+"netshield_stats_hint_ads" = "Webové stránky obsahujúce reklamy používajú súbory cookies a sledovače na to, aby vás lepšie zacielili.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - trackers stopped */
+"netshield_stats_hint_trackers" = "Sledovače sú webové stránky tretích strán, ktoré zhromažďujú, uchovávajú a predávajú informácie o vašej webovej aktivite.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - data saved */
+"netshield_stats_hint_data" = "Odhadované množstvo reklám, sledovačov a malvéru, ktoré NetShield zablokoval.";
+
+"_netshield_stats_data_saved" = "ušetrených\ndát";
+
+/* The count of trackers/ads blocked in thousands */
+"_netshield_stats_blocked_K" = "%@ K";
+
+/* The count of trackers/ads blocked in millions */
+"_netshield_stats_blocked_M" = "%@ M";
+
+/* The count of trackers/ads blocked in billions */
+"_netshield_stats_blocked_G" = "%@ B";
+
+/* The count of trackers/ads blocked in trillions */
+"_netshield_stats_blocked_T" = "%@T";
+
+/* The count of trackers/ads blocked in quadrillions */
+"_netshield_stats_blocked_P" = "%@ Q";
+
+/* The count of trackers/ads blocked in sextillions */
+"_netshield_stats_blocked_E" = "%@E";
+
+/* Connection details screen: Title before connection details table (macOS and iOS) [Redesign_2023] */
+"_connection_details_title" = "Podrobnosti pripojenia";
+
+/* Connection details screen: Connected for (macOS and iOS) [Redesign_2023] */
+"_connection_details_connected_for" = "Pripojené";
+
+/* Connection details screen: Country (macOS and iOS) [Redesign_2023] */
+"_connection_details_country" = "Krajina";
+
+/* Connection details screen: City (macOS and iOS) [Redesign_2023] */
+"_connection_details_city" = "Mesto";
+
+/* Connection details screen: Server (macOS and iOS) [Redesign_2023] */
+"_connection_details_server" = "Server";
+
+/* Connection details screen: Server load (macOS and iOS) [Redesign_2023] */
+"_connection_details_server_load" = "Vyťaženie servera";
+
+/* Connection details screen: Protocol (macOS and iOS) [Redesign_2023] */
+"_connection_details_protocol" = "Protokol";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_my" = "Moja IP";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_vpn" = "VPN IP";
+
+/* Connection details screen: IP view - text shown instead of IP when app can't determine the IP address (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_unavailable" = "Nedostupné";
+
+/* Connection details screen: Tor feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_tor" = "Tor";
+
+/* Connection details screen: Tor feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_tor" = "K lokalitám .onion sa môžete pripojiť pomocou bežného prehliadača.";
+
+/* Connection details screen: P2P feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_p2p" = "P2P";
+
+/* Connection details screen: P2P feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_p2p" = "Na tomto serveri je povolené peer-to-peer zdieľanie súborov.";
+
+/* Connection details screen: Smart Routing title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_smart_routing" = "Smart Routing";
+
+/* Connection details screen: Smart routing description (macOS and iOS). %@1 is the hosting country of the server, and %@2 is where the traffic will appear to be originating from. */
+"_connection_details_feature_description_smart_routing" = "Servery sa fyzicky nachádzajú v lokalite %1$@, ale bude to vyzerať, že surfujete z lokality %2$@.";
+
+/* Connection details screen: Secure core title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_secure_core" = "Secure Core";
+
+/* Connection details screen: Secure core description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_secure_core" = "Vaša aktivita je šifrovaná za 2 vysoko zabezpečenými VPN servermi.";
+
+/* Connection details screen: Streaming feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_streaming" = "Streamovanie";
+
+/* Connection details screen: Streaming feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_streaming" = "Tento server je optimalizovaný na pozeranie TV a filmov.";
+
+/* Connection details screen: Title of the section that lists VPN connection features (like P2P, Tor, etc.) (macOS and iOS) [Redesign_2023] */
+"_connection_details_features_title" = "Funkcie";
+
+/* Connection details screen: Info button text, that show more info about given VPN feature (macOS and iOS) [Redesign_2023] */
+"_connection_details_info_button" = "Info";
+
+/* Title of the deprecated protocol alert. Shown when the user attempts to connect to a profile with OpenVPN */
+"_alert_protocol_deprecated_title" = "Protokol je nedostupný";
+
+/* Body of the deprecated protocol alert on MacOS. Shown when the user attempts to connect to a profile with OpenVPN. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). The 'Learn More' text is a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple */
+"_alert_protocol_deprecated_body_macos" = "Tento profil používa protokol, ktorý je zastaraný a už nie je podporovaný. Kliknutím na tlačidlo \"Aktualizovať\" sa prepnete na používanie predvoleného protokolu Smart. Viac informácií";
+
+/* The text inside the deprecated protocol alert that should be displayed as a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple (MacOS only) */
+"_alert_protocol_deprecated_link_text" = "Zistiť viac";
+
+/* Body of the deprecated protocol alert on iOS. Shown when the user attempts to connect to a profile with OpenVPN or IKEv2. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). */
+"_alert_protocol_deprecated_body_ios" = "Tento profil používa protokol, ktorý je zastaraný a už nie je podporovaný. Kliknutím na tlačidlo \"Aktualizovať\" sa prepnete na používanie predvoleného protokolu Smart.";
+
+/* Text for the 'Enable Smart protocol' action of the deprecated protocol alert. The alert is shown when the user attempts to quick connect, or connect to a profile that uses a deprecated protocol. This action enables Smart protocol, but does not continue the connection. */
+"_alert_protocol_deprecated_enable_smart" = "Aktualizácia";
+
+/* Text for the 'Learn more' action of the deprecated protocol alert on iOS. When tapped, opens https://protonvpn.com/blog/remove-vpn-protocols-apple in the device browser */
+"_alert_protocol_deprecated_learn_more" = "Zistiť viac";
+
+/* Text for the 'Close' action of the deprecated protocol alert. */
+"_alert_protocol_deprecated_close" = "Zavrieť";
+
+/* Title at the top of the Settings tab [Redesign_2023] */
+"_settings_title" = "Nastavenia";
+
+/* Title of the 'Account' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_account" = "Účet";
+
+/* Title of the 'Features' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_features" = "Funkcie";
+
+/* Title of the 'Connection' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_connection" = "Pripojenie";
+
+/* Title of the 'General' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_general" = "Všeobecné";
+
+/* Title of the 'Support' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_support" = "Podpora";
+
+/* Title of the 'Improve Proton' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_improve_proton" = "Vylepšite Proton";
+
+/* Title of the NetShield cell in the Settings tab [Redesign_2023] */
+"_settings_title_netshield" = "NetShield";
+
+/* Title of the KillSwitch cell in the Settings tab [Redesign_2023] */
+"_settings_title_kill_switch" = "Kill Switch";
+
+/* Title of the Protocol cell in the Settings tab [Redesign_2023] */
+"_settings_title_protocol" = "Protokol";
+
+/* Title of the VPN Accelerator cell in the Settings tab [Redesign_2023] */
+"_settings_title_vpn_accelerator" = "VPN Accelerator";
+
+/* Title of the Advanced Settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_advanced" = "Pokročilé nastavenia";
+
+/* Title of the Theme cell in the Settings tab [Redesign_2023] */
+"_settings_title_theme" = "Vzhľad";
+
+/* Title of the Beta Access cell in the Settings tab [Redesign_2023] */
+"_settings_title_beta_access" = "Beta prístup";
+
+/* Title of the Widget cell in the Settings tab [Redesign_2023] */
+"_settings_title_widget" = "Widget";
+
+/* Title of the Support Center cell in the Settings tab [Redesign_2023] */
+"_settings_title_support_center" = "Centrum podpory";
+
+/* Title of the Report an Issue cell in the Settings tab [Redesign_2023] */
+"_settings_title_report_issue" = "Nahlásiť problém";
+
+/* Title of the Debug Logs cell in the Settings tab [Redesign_2023] */
+"_settings_title_debug_logs" = "Záznamy o chybách";
+
+/* Title of the Help us fight censorship cell in the Settings tab [Redesign_2023] */
+"_settings_title_censorship" = "Pomôžte nám bojovať s cenzúrou";
+
+/* Title of the Rate Proton VPN cell in the Settings tab [Redesign_2023] */
+"_settings_title_rate" = "Ohodnoťte Proton VPN";
+
+/* Title of the Restore default settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_restore_default_settings" = "Obnoviť východzie nastavenia";
+
+/* Title of the Sign Out cell in the Settings tab [Redesign_2023] */
+"_settings_title_sign_out" = "Odhlásiť sa";
+
+/* Text describing the app version in the footer of the Settings tab. %@ will be replaced by a version number in the form of 5.0.0 (1234567890) [Redesign_2023] */
+"_settings_app_version" = "Verzia aplikácie: %@";
+
+/* Title of the "Sign in to another device" cell in the Settings tab */
+"_settings_title_qr_code_sign_in" = "Prihlásiť sa do iného zariadenia";
+
+/* Represents the ON state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_on" = "Zap.";
+
+/* Represents the OFF state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_off" = "Vyp.";
+
+/* Represents the ON state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_on" = "Zap.";
+
+/* Represents the OFF state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_off" = "Vyp.";
+
+/* Represents a value of Auto for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_auto" = "Automaticky";
+
+/* Represents a value of dark mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_dark" = "Tmavý";
+
+/* Represents a value of light mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_light" = "Svetlý";
+
+/* Represents a value of Auto for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view. An asterisk is appended to this string to point to a disclaimer below, clarifying that the app theme will be based on the system theme [Redesign_2023] */
+"_settings_theme_label_auto" = "Automaticky*";
+
+/* Represents a value of dark mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_dark" = "Tmavý";
+
+/* Represents a value of light mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_light" = "Svetlý";
+
+/* UDP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_udp" = "Rýchlosť (UDP)";
+
+/* TCP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_tcp" = "Spoľahlivosť (TCP)";
+
+/* Description of the smart protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_smart" = "Automaticky vyberie najlepší protokol pre vaše pripojenie.";
+
+/* Description of the WireGuard (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_udp" = "Rýchly, bezpečný a efektívny. WireGuard je energeticky účinnejší ako ostatné protokoly.";
+
+/* Description of the WireGuard (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tcp" = "Rýchly, bezpečný a efektívny. WireGuard je ťažké odhaliť a zablokovať.";
+
+/* Description of the Stealth (WireGuard TLS) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tls" = "Prekonáva blokovanie VPN tým, že skrýva vaše pripojenie VPN pred cenzormi. Tento protokol je odolný voči DPI (hĺbková kontrola paketov), ale nemusí byť taký rýchly ako iné protokoly. Stealth je určený výhradne pre Proton VPN.";
+
+/* Description of the OpenVPN (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_udp" = "Zavedený, dobre otestovaný a bezpečný. Oproti iným protokolom je OpenVPN menej energeticky úsporný.";
+
+/* Description of the OpenVPN (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_tcp" = "Zavedený, dobre otestovaný a bezpečný. OpenVPN je spoľahlivý v zlých sieťových podmienkach, ale nemusí byť tak rýchly ako iné protokoly.";
+
+/* Description of the IKEv2 protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_ikev2" = "Rýchle, bezpečné a stabilné - ale cenzori ich ľahšie odhalia a zablokujú.";
+
+/* Text displayed next to the title of the cell of the recommended protocol in Protocol Settings. Displayed in uppercase, with a border around it. [Redesign_2023] */
+"_settings_protocol_tag_recommended" = "ODPORÚČANÉ";
+
+/* Text displayed next to the titles of cells of any new protocols in Protocol Settings. Displayed in uppercase, with a border around it.  [Redesign_2023] */
+"_settings_protocol_tag_new" = "NOVÉ";
+
+/* Footer at the bottom of the Protocol Settings screen. Formatted with markdown, to embed a hyperlink to https://protonvpn.com/blog/whats-the-best-vpn-protocol/ [Redesign_2023] */
+"_settings_protocol_footer" = "VPN protokol určuje spôsob prenosu údajov medzi VPN serverom a vaším zariadením. **[Ďalšie informácie](https://protonvpn.com/blog/whats-the-best-vpn-protocol/)**";
+
+/* Title of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_title" = "VPN pripojenie je aktívne";
+
+/* Body of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_body" = "Zmena protokolov ukončí aktuálnu reláciu VPN.";
+
+/* Cancel button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_cancel" = "Zrušiť";
+
+/* Confirmation button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_continue" = "Pokračovať";
+
+/* Error title warning the user that one of the device's interfaces has a badly-configured local network. This can result in traffic leaks if the user is not careful. */
+"_bad_interface_ip_range_alert_title" = "Nesprávne sieťové rozhranie";
+
+/* Error message indicating that one of the device's interfaces to the local network is poorly configured, which can result in traffic leaks if Kill Switch is not enabled. %@1 is the name of the bad network interface, %@2 is the IP and network prefix assigned to that interface in CIDR notation (an example would be 10.0.1.3/24). */
+"_prompt_kill_switch_due_to_bad_interface_ip_range" = "Vaša miestna sieť môže byť nebezpečná (rozhranie '%@' má IP a prefix '%@'). Vaše údaje sa môžu odosielať nešifrovane cez miestnu sieť. Aktiváciou funkcie Kill Switch sa táto prevádzka zablokuje. Pripojenia k miestnym periférnym zariadeniam budú prerušené.";
+
+/* Section header with count */
+"cities_section_title" = "Mestá (%@)";
+
+/* Section header with count */
+"states_section_title" = "Štáty (%@)";
+
+/* Title of the search screen */
+"search_title" = "Hľadať";
+
+/* Title of the Search screen infographic */
+"search_subtitle" = "Vyhľadať ľubovoľné umiestnenie";
+
+/* Section header in search */
+"search_countries" = "Krajiny";
+
+/* Sample countries the user can search for */
+"search_countries_sample" = "Švajčiarsko, Spojené štáty, Taliansko...";
+
+/* Section header in search */
+"search_cities" = "Mestá";
+
+/* Section header in search */
+"search_states" = "Štáty";
+
+/* Sample cities the user can search for */
+"search_cities_sample" = "New York, Londýn, Tokio...";
+
+/* Section header in Search */
+"search_servers" = "Servery";
+
+/* Sample servers the user can search for */
+"search_servers_sample" = "JP#50, CA#3, IT#14...";
+
+/* Section header in search */
+"search_us_regions" = "Regióny US";
+
+/* Sample US regions the user can search for */
+"search_us_regions_sample" = "Kalifornia, Florida, Colorado...";
+
+/* Title shown when nothing is found in search */
+"search_no_results_title" = "Neboli nájdené žiadne výsledky";
+
+/* Subtitle shown when nothing is found in search */
+"search_no_results_subtitle" = "Skúste iné kľúčové slovo, prosím";
+
+/* Header for the recent searches section in search */
+"search_recent_header" = "Nedávno zobrazené";
+
+/* Button to clear recent searches history */
+"search_recent_clear" = "Vyčistiť";
+
+/* Title for the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_title" = "Vaša história vyhľadávania bude stratená. Pokračovať?";
+
+/* Cancel button title in the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_cancel" = "Zrušiť";
+
+/* Confirmation button title in alert asking for confirmation before deleting recent searches */
+"search_recent_clear_continue" = "Pokračovať";
+
+/* Placeholder text showing in the search bar on the search screen */
+"search_bar_placeholder" = "Krajina, mesto alebo server";
+
+/* Subtitle for the upsell banner shown to free users in search */
+"search_upsell_subtitle" = "Viac umiestnení = viac odblokovaného obsahu + extra bezpečnosť + vyššia rýchlosť";
+
+/* Section header in search */
+"search_secure_core_countries" = "Secure Core krajiny";
+
+/* Section header in search */
+"search_results_countries" = "Krajiny";
+
+/* Section header in search */
+"search_results_cities" = "Mestá";
+
+/* Section header in search */
+"_free_servers" = "Bezplatné servery";
+
+/* Section header in search */
+"_plus_servers" = "Servery Plus";
+
+/* Section header in search (RTL/LTR) */
+"search_results_countries_count" = "Krajiny (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_cities_count" = "Mestá (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_secure_core_countries_count" = "Krajiny so Secure Core (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_free_servers_count" = "Bezplatné servery (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_plus_servers_count" = "Plus servery (%d)";
+
+/* Upgrade plan button title */
+"modals_get_plus" = "Aktualizovať";
+
+/* Dismiss upsell screen button title */
+"modals_upsell_stay_free" = "Teraz nie";
+
+/* Subtitle of All Countries, NetShield and Secure Core upsell screens */
+"modals_upsell_features_subtitle" = "Po navýšení na tarif Plus";
+
+/* Title of the Moderate NAT upsell screen */
+"modals_upsell_moderate_nat_title" = "Zvýšte úroveň svojich herných zážitkov";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle" = "Odomknite NAT typu 2 s VPN Plus";
+
+/* Bold part of the subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle_bold" = "NAT typu 2";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_gaming" = "Zlepšite výkon online hier a videohovorov";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_direct_connections" = "NAT typu 2 (mierny) optimalizuje rýchlosť a stabilitu tým, že umožňuje priame pripojenie medzi zariadeniami";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_streaming" = "Streamujte svoje obľúbené filmy";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_highSpeed" = "Prehliadajte najvyššími rýchlosťami (10 Gbps)";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_netshield" = "Blokujte reklamy a malvér s NetShieldom";
+
+/* Title of the NetShield upsell screen */
+"modals_upsell_net_shield_title" = "Vychutnajte si prehliadanie bez reklám s NetShieldom";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_ads" = "Blokovanie reklám a trackerov";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_malware" = "Ochrana zariadenia pred malvérom";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_highSpeed" = "Prehliadanie najvyššími rýchlosťami";
+
+/* Title of the Secure Core upsell screen */
+"modals_upsell_secure_core_title" = "Zdvojnásobte šifrovanie pomocou Secure Core";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_route" = "Smerovanie cez mimoriadne bezpečné servery vo Švajčiarsku, Švédsku a na Islande";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_layer" = "Pridajte ďalšiu úroveň šifrovania k vášmu VPN pripojeniu";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_attacks" = "Chráňte sa pred sieťovými útokmi";
+
+/* Title of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_title" = "Prehliadajte ešte vyššou rýchlosťou";
+
+/* Subtitle of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_subtitle" = "Odomknite rýchlejšie a menej vyťažené servery s rýchlosťou až 10 Gbps.";
+
+/* Subtitle of the Customization scren */
+"modals_new_upsell_customization_subtitle" = "Pristupujte k zariadeniam v lokálnej sieti (LAN) s VPN Plus.";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_new_upsell_moderate_nat_subtitle" = "Vylepšite online hranie a videohovory pomocou NAT typu 2.";
+
+/* Title of Netshield upsell screen */
+"modals_new_upsell_netshield_title" = "Užívajte si prehliadanie bez reklám";
+
+/* Subtitle of Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle" = "Blokujte reklamy, sledovacie programy a škodlivý softvér pomocou nástroja NetShield.";
+
+/* The bold portion of the subtitle of the Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle_bold" = "NetShield";
+
+/* Title of Secure Core upsell screen */
+"modals_new_upsell_secure_core_title" = "Zdvojnásobte svoju ochranu";
+
+/* Subtitle of Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle" = "Pridajte ďalšiu vrstvu šifrovania k vášmu VPN pripojeniu pomocou Secure Core.";
+
+/* The bold portion of the subtitle of the Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle_bold" = "Secure Core";
+
+/* Title of All Countries upsell screen */
+"modals_new_upsell_all_countries_title" = "Prístup ku všetkým krajinám";
+
+/* The bold portion of the subtitle of All Countries upsell screen */
+"modals_new_upsell_all_countries_subtitle_bold" = "VPN Plus";
+
+/* Title of Country upsell screen */
+"modals_new_upsell_country_title" = "Chcete sa pripojiť ku konkrétnej krajine?";
+
+/* Subtitle of Country upsell screen */
+"modals_new_upsell_country_subtitle" = "Odomknite výber krajiny s VPN Plus.";
+
+/* Subtitle of Profiles upsell screen */
+"modals_new_upsell_profiles_subtitle" = "Odomknite profily s VPN Plus.";
+
+/* Title of the Secure Core discouragement screen */
+"modals_discourage_secure_core_title" = "Poznámka k rýchlosti...";
+
+/* Subtitle of the Secure Core discouragement screen */
+"modals_discourage_secure_core_subtitle" = "Secure Core ponúka najvyššiu úroveň zabezpečenia a súkromia, ale môže znížiť rýchlosť internetu. Pokiaľ potrebujete vyšší výkon, môžete Secure Core vypnúť.";
+
+/* Turn off Secure Core discouragement screen */
+"modals_discourage_secure_core_dont_show" = "Nezobrazovať znova";
+
+/* Positive user action on Secure Core discouragement screen */
+"modals_discourage_secure_core_activate" = "Aktivovať Secure Core";
+
+/* Title of the New Brand screen */
+"new_plans_brand_title" = "Aktualizovaný Proton, jednotná ochrana";
+
+/* Subtitle of the New Brand screen */
+"new_plans_brand_subtitle" = "Predstavujeme nový vzhľad Protonu.\nMnoho služieb, jedno poslanie. Vitajte na internete, kde je súkromie prvoradé.";
+
+/* Title of "done" button in New Brand screen */
+"new_plans_brand_got_it" = "Rozumiem";
+
+/* Common button title */
+"modals_common_cancel" = "Zrušiť";
+
+/* Common button title */
+"modals_common_learn_more" = "Zistiť viac";
+
+/* Common button title */
+"modals_common_next" = "Ďalej";
+
+/* Common button title */
+"modals_common_get_started" = "Začíname";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Odpojte, prosím, iné zariadenie na pripojenie tohto alebo navýšte na %@";
+
+/* Description of user account update screen */
+"maximum_device_limit" = "Pre pripojenie k tomuto zariadeniu, odpojte prosím iné zariadenie.";
+
+/* Title of streaming upsell modal */
+"upsell_streaming_title" = "Streamovanie v 4K";
+
+/* Subtitle of streaming upsell modal */
+"upsell_streaming_subtitle" = "Vychutnajte si svoje obľúbené filmy a televízne programy odkiaľkoľvek na svete.";
+
+/* Title of p2p support upsell modal */
+"upsell_p2pSupport_title" = "Odomknite peer-to-peer (P2P) sťahovanie a zdieľanie súborov";
+
+/* Subtitle of p2p support upsell modal */
+"upsell_p2pSupport_subtitle" = "Zlepšite rýchlosť odosielania a sťahovania a zároveň skryte svoju IP adresu.";
+
+/* Title of port forwarding upsell modal */
+"upsell_pfSupport_title" = "Zvýšiť rýchlosť P2P";
+
+/* Subtitle of port forwarding support upsell modal */
+"upsell_pfSupport_subtitle" = "Zvýšte výkon pri peer-to-peer (P2P) zdieľaní súborov pomocou VPN Plus.";
+
+/* Title of devices upsell modal */
+"upsell_devices_title" = "Chráňte až 10 zariadení súčasne";
+
+/* Subtitle of devices upsell modal */
+"upsell_devices_subtitle" = "Proton VPN je k dispozícii na 8 rôznych platformách.";
+
+/* Title of torOverVPN upsell modal */
+"upsell_torOverVPN_title" = "Pristupujte k sieti Tor jedným ťuknutím";
+
+/* Subtitle of torOverVPN upsell modal */
+"upsell_torOverVPN_subtitle" = "Pripojte sa k skrytým službám a \"onion\" webom pomocou bežného prehliadača.";
+
+/* Title of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_title" = "Prehliadanie pri ešte vyšších rýchlostiach (až do 10 Gb/s)";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_faster_servers" = "Získajte prístup k rýchlejším, menej vyťaženým serverom.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds" = "Zvýšte rýchlosť pripojenia až o 400%% pomocou nástroja VPN Accelerator.";
+
+/* Bold part of the feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds_bold" = "VPN Accelerator.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_distant_servers" = "Vyššia rýchlosť a stabilita pri pripojení k vzdialeným serverom.";
+
+/* Title of Customization upsell modal */
+"upsell_customization_title" = "Odomknite pokročilé prispôsobenie VPN";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_access_LAN" = "Prístup k zariadeniam v lokálnej sieti (LAN)";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_access_LAN_bold" = "lokálna sieť (LAN)";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_profiles" = "Uloženie často používaných pripojení pomocou profilov";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_profiles_bold" = "profily";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_quick_connect" = "Získajte rýchlejší prístup ku svojim profilom pomocou Rýchleho pripojenia";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_quick_connect_bold" = "Rýchle pripojenie";
+
+/* Title of Profiles upsell modal */
+"upsell_profiles_title" = "Získajte rýchly prístup k častým spojeniam";
+
+/* Subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle" = "Sprístupnenie profilov s VPN Plus";
+
+/* First bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_1" = "profily";
+
+/* Second bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_2" = "VPN Plus";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_location" = "Uložiť váš preferovaný server, mesto alebo krajinu.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_protocols" = "Nastavte si vlastné protokoly a prémiové funkcie VPN.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_auto_connect" = "Nastavte automatické pripojenie pre ešte rýchlejší prístup.";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_any_location" = "Vyberte si ľubovoľnú lokalitu";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_even_higher_speed" = "Ešte vyššia rýchlosť VPN";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_geoblocked_content" = "Prístup k obsahu s geografickým blokovaním";
+
+/* Feature of Country upsell modal */
+"upsell_countries_higher_speeds" = "Ešte vyššia rýchlosť VPN";
+
+/* Feature of Country upsell modal */
+"upsell_countries_money_back" = "30-dňová záruka vrátenia peňazí";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_title" = "Chcete si vybrať konkrétnu krajinu?";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_subtitle" = "Odomknite výber krajiny s VPN Plus";
+
+/* Bold part of the feature of Country upsell modal */
+"upsell_country_feature_subtitle_bold" = "výber krajiny";
+
+/* Title of the "What's new" screen */
+"modals_whats_new" = "Čo je nové";
+
+/* Button Title of the "What's new" screen */
+"modals_whats_new_button_title" = "Pozrite sa";
+
+/* Title of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_title" = "Nový vzhľad, tá istá ochrana";
+
+/* Subtitle of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_subtitle" = "Vylepšili sme náš dizajn a presunuli niektoré veci, aby sa aplikácia ľahšie používala.";
+
+/* Title of recents related content of the "What's new" screen */
+"modals_whats_new_recents_title" = "Predstavujeme posledné novinky";
+
+/* Subtitle of recents related content of the "What's new" screen */
+"modals_whats_new_recents_subtitle" = "Teraz je ešte jednoduchšie znova sa pripojiť k obľúbeným serverom. Zobrazte najnovšie pripojenia na domovskej obrazovke alebo ich pripnite pre rýchly prístup.";
+
+/* Title of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_title" = "Brány boli presunuté";
+
+/* Subtitle of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_subtitle" = "K vyhradeným serverom vašej organizácie môžete teraz pristupovať z hlavného menu.";
+
+/* Displayed when the user clicks "Connect to Random Server" after they've just clicked it. */
+"upsell_specific_location_subtitle" = "Získajte neobmedzené zmeny s VPN Plus";
+
+/* Displayed when the user clicks "Change server" after they've just changed it. */
+"upsell_specific_location_subtitle2" = "V službe Proton Free môžete meniť servery niekoľkokrát za hodinu. So službou VPN Plus môžete meniť servery neobmedzene.";
+
+/* Displayed when the user clicks "Connect to Random Server" too many times in a given time interval. */
+"upsell_specific_location_title" = "Momentálne ste dosiahli maximálny počet bezplatných zmien servera.";
+
+/* The button text that will appear when the user has waited for the countdown and can proceed without upgrading. */
+"upsell_specific_location_change_server_button_title" = "Zmeniť server";
+
+/* The name of one of the features in the Welcome screen that the user sees after upgrading */
+"welcome_upgrade_advanced_features" = "Pokročilé bezpečnostné funkcie";
+
+/* The title of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_title_plus" = "Vitajte vo VPN Plus";
+
+/* The title of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_title_unlimited" = "Vitajte v Proton Unlimited";
+
+/* The title of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_title_fallback" = "Gratulujeme!";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_subtitle_plus" = "Vychutnajte si ďalšie funkcie ochrany súkromia, vyšší výkon a prispôsobenie VPN na novej úrovni.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited" = "Odomkli ste všetky prémiové funkcie Proton VPN, Mailu, Kalendára, Jednotky a Passu — a 500 GB celkového úložiska.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited with markdown */
+"welcome_upgrade_subtitle_Unlimited_markdown" = "Odomkli ste všetky prémiové funkcie Proton VPN, Mailu, Kalendára, Jednotky a Pass — a **500 GB** celkového úložiska.";
+
+/* The bold portion of the subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited_bold" = "500 GB";
+
+/* The subtitle of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_subtitle_fallback" = "Aktualizovali ste si predplatné. Užívajte si pokročilé funkcie ochrany osobných údajov a výkon na vyššej úrovni.";
+
+/* Welcome to Proton screen shown during onboarding. Title label. */
+"welcome_to_proton_title" = "Víta vás Proton VPN";
+
+/* Welcome to Proton screen shown during onboarding. Subtitle label. */
+"welcome_to_proton_subtitle" = "Surfujte v súkromí, získajte prístup k blokovanému obsahu a užívajte si digitálnu slobodu.";
+
+/* Welcome to Proton screen shown during onboarding. Banner title label. */
+"welcome_to_proton_banner_title" = "Certifikovaná sieť VPN bez logov";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle" = "Vaša aktivita v sieti VPN je chránené švajčiarskymi zákonmi o ochrane osobných údajov. Nikdy vás nebudeme sledovať online ani zdieľať vaše informácie s tretími stranami.";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle_redesign" = "Nikdy nebudeme zaznamenávať vašu aktivitu na internete ani zdieľať vaše informácie s tretími stranami.";
+
+/* Onboarding Get Started screen. Statistics Toggle title. */
+"onboarding_get_started_statistics_toggle_title" = "Zdieľať anonymné štatistiky používania";
+
+/* Onboarding Get Started screen. Statistics Toggle subtitle. */
+"onboarding_get_started_statistics_toggle_subtitle" = "Údaje o používaní nám pomáhajú obchádzať blokovanie VPN a vylepšovať výkon aplikácie.";
+
+/* Onboarding Get Started screen. Crashes Toggle title. */
+"onboarding_get_started_crashes_toggle_title" = "Zdieľať anonymné hlásenia o zlyhaní";
+
+/* Onboarding Get Started screen. Crashes Toggle subtitle. */
+"onboarding_get_started_crashes_toggle_subtitle" = "Hlásenia o pádoch nám pomáhajú opravovať chyby, detekovať firewally a vyhýbať sa blokovaniu VPN.";
+
+/* Title of paid plans list. */
+"upsell_plans_list_title" = "Zvýšte svoje súkromie";
+
+/* Subtitle of paid plans list. */
+"upsell_plans_list_subtitle" = "Získajte pokročilé funkcie ochrany súkromia a vyššiu rýchlosť s VPN Plus.";
+
+/* Header of paid plans list where there are more than 1 plan option to pick from. */
+"upsell_plans_list_section_header" = "Vyberte svoj plán";
+
+/* Main Button of paid plans list allowing user to start payments process. */
+"upsell_plans_list_validate_button" = "Získajte VPN Plus";
+
+"onboarding_usage_stats_title" = "Zdieľať anonymné štatistiky používania";
+
+"onboarding_usage_stats_description" = "Údaje o používaní nám pomáhajú obchádzať blokovanie VPN a vylepšovať výkon aplikácie.";
+
+"onboarding_crash_reports_title" = "Zdieľať anonymné hlásenia o zlyhaní";
+
+"onboarding_crash_reports_description" = "Hlásenia o pádoch nám pomáhajú opravovať chyby, detekovať firewally a vyhýbať sa blokovaniu VPN.";
+
+"onboarding_footer" = "Tieto štatistiky neobsahujú vašu IP adresu a nemôžu byť použité na vašu identifikáciu. Nikdy ich nebudeme zdieľať s tretími stranami.";
+
+"onboarding_footer_learn_more" = "Zistiť viac";
+
+/* Modal that lists countries in which servers are available to free users: Title */
+"free_connections_modal_title" = "Bezplatné pripojenia";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_description" = "Proton Free vás automaticky pripojí k najrýchlejšiemu dostupnému serveru. Zvyčajne je to server, ktorý je najbližšie k vašej polohe.";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_servers_description" = "Proton Free vás automaticky pripojí k najrýchlejšiemu dostupnému bezplatnému serveru z našich %@ bezplatných krajín. Obvykle sa jedná o server, ktorý je najbližšie k vašej polohe.";
+
+/* Modal that lists countries in which servers are available to free users: banner with CTA */
+"free_connections_modal_banner" = "Získajte celosvetové pokrytie s VPN Plus";
+
+/* Text on upsell banner in country list */
+"_free_banner_text" = "Získajte celosvetové pokrytie s VPN Plus";
+
+/* Title of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_title" = "Nie je to krajina, ktorú ste chceli?";
+
+/* Subtitle of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_subtitle" = "Aktualizujte a vyberte si ľubovoľný server";
+
+/* Text of banner shown on macOS apps to upsell users who want to select a country */
+"_wrong_country_banner_text" = "Nie je to krajina, ktorú ste chceli? Prejdite na vyšší variant a vyberte si ľubovoľný server";
+
+/* ReportBugwindow title */
+"_br_window_title" = "Nahlásiť problém";
+
+/* ReportBug 1st step title */
+"_br_1_title" = "V čom je problém?";
+
+/* ReportBug 2nd step (Quick fixes) title */
+"_br_2_title" = "Rýchle opravy";
+
+/* ReportBug 2nd step (Quick fixes) subtitle */
+"_br_2_subtitle" = "Tieto tipy by mohli pomôcť vyriešiť váš problém rýchlejšie.";
+
+/* ReportBug 2nd step (Quick fixes) text under the list of suggestions */
+"_br_2_footer" = "Nefungovalo to?";
+
+/* ReportBug 2nd step (Quick fixes) button to go to the next step */
+"_br_2_button_next" = "Kontaktujte nás";
+
+/* ReportBug 2nd step (Quick fixes) cancel button */
+"_br_2_button_cancel" = "Zrušiť";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_send" = "Odoslať hlásenie";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_sending" = "Odosielanie";
+
+/* ReportBug 3rd step (form) email field name */
+"_br_3_email" = "Email";
+
+/* ReportBug 3rd step (form) username field name */
+"_br_3_username" = "Používateľské meno";
+
+/* ReportBug 3rd step (form) field to ask for includeing logs */
+"_br_3_logs_field" = "Odoslať záznam chýb";
+
+/* ReportBug 3rd step (form) logs description */
+"_br_3_logs_description" = "Záznamy sú typ súboru, ktorý nám zobrazuje akcie, ktoré ste vykonali a ktoré viedli k chybe. Vždy ich použijeme iba na pomoc našim inžinierom pri oprave chýb.";
+
+/* ReportBug 3rd step (form): message shown if user disabled logs */
+"_br_3_logs_disabled" = "Záznamy o chybách nám pomôžu zistiť príčinu vášho problému. Ak ich nezahrniete, možno ich nebudeme môcť úplne prešetriť.";
+
+/* ReportBug success window: title text */
+"_br_success_title" = "Ďakujeme za vašu spätnú väzbu";
+
+/* ReportBug success window: subtitle text */
+"_br_success_subtitle" = "Ozveme sa vám hneď, ako to bude možné.";
+
+/* ReportBug success window: button */
+"_br_success_button" = "Rozumiem";
+
+/* ReportBug success window: title text */
+"_br_failure_title" = "Hlásenie nebolo odoslané";
+
+/* ReportBug success window: retry button */
+"_br_failure_button_retry" = "Skúsiť znova";
+
+/* ReportBug success window: troubleshoot button */
+"_br_failure_button_troubleshoot" = "Riešenie problémov";
+
+/* Title of the view nudging users to update before filling Bug Report */
+"_update_view_title" = "Aktualizovať Proton VPN";
+
+/* Description text of the view nudging users to update before filling Bug Report */
+"_update_view_description" = "Je pravdepodobnejšie, že budete mať problémy so staršími verziami Proton VPN.";
+
+/* Action button of the view nudging users to update before filling Bug Report */
+"_update_view_button" = "Aktualizovať";
+
+/* Change mailbox password cell title */
+"_change_mailbox_password" = "Zmeniť heslo k poštovej schránke";
+
+/* Change password cell title */
+"_change_password" = "Zmeniť heslo";
+
+/* Change password alert message */
+"_password_changed_successfully" = "Heslo bolo úspešne zmenené";
+
+/* Title of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. */
+"_ike_deprecation_alert_title" = "Zapnúť IKEv2?";
+
+/* Body of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message" = "Tento protokol bude čoskoro odstránený. Zvážte prechod na Smart protocol. Zistite viac";
+
+/* Message added to the IKEv2 deprecation alert when Advanced kill switch is enabled: continuing with IKEv2 changes the setting to Standard */
+"_ike_deprecation_alert_kill_switch_downgrade_message" = "Vaše nastavenie Kill Switch sa zmení na Štandardné.";
+
+/* Message added to the IKEv2 deprecation alert when split tunneling is switched on */
+"_disable_plutonium_message" = "Týmto zakážete split tunneling.";
+
+/* Link text for the hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message_link_text" = "Zistiť viac";
+
+/* Button title for 'Continue with IKEv2' */
+"_ike_deprecation_alert_continue_button_title" = "Pokračovať s IKEv2";
+
+/* Button title for 'Enable Smart protocol' */
+"_ike_deprecation_alert_enable_smart_button_title" = "Zapnúť Smart protocol";
+
+/* User is trying to connect to a server that is currently unavailable. (title) */
+"_location_not_available_title" = "Server je nedostupný";
+
+/* User is trying to connect to a server that is currently unavailable. (text) */
+"_location_not_available_text" = "Tento server bol odstránený. Skúste sa pripojiť k inému serveru.";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. (title) */
+"_location_not_available_for_profile_title" = "Pripojenie zlyhalo";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. %@ is the profile name (text) */
+"_location_not_available_for_profile_text" = "Server, ktorý ste vybrali pre '%@', je momentálne nedostupný. Vyberte iný server alebo to skúste neskôr.";
+
+/* User's OS version is no longer actively supported by Proton VPN (alert title) */
+"_operating_system_out_of_date_alert_title" = "Aktualizujte váš softvér";
+
+/* Users' OS version is no longer actively supported by Proton VPN (alert text). %@1 is the name of the platform, like iOS or macOS. %@2 is the minimum version string that supports the next update. */
+"_operating_system_out_of_date_alert_description" = "K dispozícii je nová verzia Proton VPN. Ak chcete získať aktualizáciu, musíte najprv aktualizovať svoje zariadenie na %1$@ %2$@ alebo novšiu verziu.";
+
+/* Home upsell carousel card title */
+"upsell_carousel_worldwide_title" = "Celosvetové pokrytie";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_worldwide_subtitle" = "1700+ umiestnení serverov v 63 krajinách";
+
+/* Home upsell carousel card title */
+"upsell_carousel_faster_browsing_title" = "Rýchlejšie prehliadanie";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_faster_browsing_subtitle" = "Prehliadanie pri ešte vyšších rýchlostiach (až do 10 Gb/s)";
+
+/* Home upsell carousel card title */
+"upsell_carousel_streaming_title" = "Streamovanie";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_streaming_subtitle" = "Pozerajte vaše obľúbené filmy a televízne relácie";
+
+/* Home upsell carousel card title */
+"upsell_carousel_netshield_title" = "NetShield";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_netshield_subtitle" = "Blokujte reklamy, malvér a sledovače";
+
+/* Home upsell carousel card title */
+"upsell_carousel_secure_core_title" = "Secure Core";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_secure_core_subtitle" = "Pridajte ďalšiu úroveň šifrovania k vášmu VPN pripojeniu";
+
+/* Home upsell carousel card title */
+"upsell_carousel_p2p_title" = "P2P podpora";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_p2p_subtitle" = "Sťahujte súbory cez BitTorrent a iné protokoly na zdieľanie súborov";
+
+/* Home upsell carousel card title */
+"upsell_carousel_devices_title" = "Chráňte 10 zariadení";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_devices_subtitle" = "Bezpečnosť a súkromie na všetkých vašich zariadeniach";
+
+/* Home upsell carousel card title */
+"upsell_carousel_tor_title" = "Tor cez VPN";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_tor_subtitle" = "Použite sieť Tor nad vaším VPN pripojením pre väčšie súkromie";
+
+/* Home upsell carousel card title */
+"upsell_carousel_more_title" = "A oveľa viac...";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_more_subtitle" = "Odomknite pokročilé funkcie výkonu a ochrany súkromia";
+
+/* Error message: Catch-all error alert title. */
+"_generic_error_title" = "Chyba";
+
+/* %@1 is description of the error, %@2 is an error code in the format "0x1234ABCD". */
+"_error_code_and_description" = "%1$@\n(Chyba %2$@)";
+
+/* Error message: Catch-all error description. */
+"_generic_error_description" = "Operáciu nebolo možné dokončiť.";
+
+/* Error alert title: a connection error has occurred. */
+"_connection_error_title" = "Chyba pripojenia";
+
+/* Error message: the user chose a server using a protocol that we no longer support, for example, by using an old connection profile. */
+"_connection_error_unexpected_protocol" = "Vybrané pripojenie používa protokol (%@), ktorý už táto aplikácia nepodporuje. Vyberte si iné pripojenie, prosím.";
+
+/* Error message: a problem occurred with certificate authentication, with a number of sub-errors that can occur. */
+"_connection_error_certificate_authentication" = "Pri overovaní so serverom došlo k problému.";
+
+/* Error message: a problem occurred while starting the VPN connection, with a number of sub-errors that can occur. */
+"_connection_error_tunnel_connection" = "Pri spúšťaní VPN sa vyskytol problém.";
+
+/* Error message: a problem occurred after the VPN connection was established, but before the authentication step with the connection agent completed. */
+"_connection_error_local_agent" = "Pri pripájaní sa vyskytla neočakávaná chyba.";
+
+/* Error message: the connection might have been established at one point, but the data is missing in order to display the proper connection state and/or maintain the connection. */
+"_connection_error_intent_missing" = "Nepodarilo sa nám pripojiť k serveru.";
+
+/* Error message: a problem occurred while building the VPN configuration, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration" = "Pri konfigurácii VPN pripojenia došlo k problému.";
+
+/* Error message: the VPN configuration is missing something it needs, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration_invalid" = "Nastal problém s konfiguráciou VPN.";
+
+/* Error message: a problem occurred while setting up the VPN connection, with a number of sub-errors that can occur. They're included in the second part of the string. */
+"_connection_error_preparation" = "Pri príprave pripojenia nastal problém";
+
+/* Error message: the chosen server isn't available anymore. It could have been deleted from the list or gone into maintenance. */
+"_connection_error_server_missing" = "Server, ktorý ste si vybrali, už nie je k dispozícii. Vyberte si iný server, prosím.";
+
+/* Error message: we tried to connect, but something took too long. */
+"_connection_error_timeout" = "Pri pokuse o pripojenie sme narazili na chybu: server neodpovedal včas. Skúste to znova, prosím.";
+
+/* Error message: we tried sending a message to the connection provider, but it responded with an error. */
+"_provider_message_error" = "Nastal problém s pripojením.";
+
+/* The connection status text for widget when unprotected. */
+"widget_unprotected_header" = "Nechránené";
+
+/* Text that appears as subtitle to the widget when user is creating it */
+"widget_tray_description" = "Skontrolujte, či máte pripojenie k VPN, a získajte rýchly prístup k obľúbeným pripojeniam.";
+
+/* Recents section title */
+"widget_recents_title" = "Nedávne";
+
+/* Recents section description */
+"widget_recents_description" = "Tu si zobrazíte históriu pripojení.";
+
+/* What's new screen section title */
+"widget_whats_new_title" = "Widgety sú späť";
+
+/* What's new screen section subtitle */
+"widget_whats_new_subtitle" = "Pripojenie VPN teraz môžete zobraziť a spravovať bez toho, aby ste opustili domovskú obrazovku.";
+
+/* Widget adoption modal title. */
+"_widgetAdoption_modal_title" = "Vyskúšajte widget Proton VPN";
+
+/* Widget adoption modal subtitle. */
+"_widgetAdoption_modal_subtitle" = "Skontrolujte, či máte pripojenie k VPN a získajte prístup k predvoleným a obľúbeným pripojeniam z domovskej obrazovky.";
+
+/* Widget adoption modal instructions header. */
+"_widgetAdoption_modal_instructions_header" = "Ako pridať widget Proton VPN";
+
+/* Widget adoption modal 1st instruction content. */
+"_widgetAdoption_modal_instruction_1" = "Stlačte a podržte kdekoľvek na Domovskej obrazovke";
+
+/* Widget adoption modal 2nd instruction content. */
+"_widgetAdoption_modal_instruction_2" = "Stlačte tlačidlo **Upraviť** a vyberte položku **Pridať widget**.";
+
+/* Widget adoption modal 3rd instruction content. */
+"_widgetAdoption_modal_instruction_3" = "Vyberte alebo vyhľadajte **Proton VPN**";
+
+/* Widget adoption modal 4th instruction content. */
+"_widgetAdoption_modal_instruction_4" = "Vyberte si svoj obľúbený widget z ponuky a potom stlačte **Pridať widget** na potvrdenie.";
+
+/* Widget adoption modal CTA. */
+"_widgetAdoption_modal_instruction_button" = "Rozumiem";
+
+/* iOS: Settings account section card title for guest mode */
+"_make_the_move_to_privacy" = "Prejdite na súkromie";
+
+/* iOS: Settings account section card description for guest mode */
+"_settings_new_account_card_description" = "Získajte správcu hesiel, šifrovaný Mail a Calendar, a 1 GB cloudového úložiska zdarma s Proton účtom.";
+
+/* iOS: Action account button on settings account section in guest mode */
+"_create_account_settings_title" = "Vytvoriť účet";
+
+/* iOS: Alert title for purchase attempt in guest mode */
+"_create_account_first_before_upgrade" = "Pred zvýšením úrovne si musíte vytvoriť účet.";
+
+/* iOS: Alert title for closing account creation flow */
+"_create_account_if_close_no_upgrade" = "Ak si nevytvoríte účet, nebudete môcť zvýšiť úroveň na VPN Plus";
+
+/* iOS: Cancel button on account creation flow */
+"_create_account_cancel_upgrade" = "Zrušiť zvýšenie úrovne";
+
+/* iOS: Continue button on account creation flow */
+"_create_account_continue_creating" = "Pokračovať vo vytváraní účtu";
+
+/* iOS: Alert message after account creation in guest mode */
+"_account_created_title" = "Účet vytvorený";
+
+/* iOS: Alert title for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode" = "Pre pokračovanie si vytvorte účet";
+
+/* iOS: Alert create account button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_create_account_button" = "Vytvoriť účet";
+
+/* iOS: Alert sign in button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_sign_in_button" = "Prihlásiť sa";
+
+/* iOS: Alert cancel button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_cancel_button" = "Zrušiť";
+
+/* Hermes Feature Upsell title within dedicated upsell screen */
+"_hermes_upsell_title" = "Pokročilé prispôsobenie VPN";
+
+/* Hermes Feature Upsell description within dedicated upsell screen */
+"_hermes_upsell_description" = "Pripojiť sa pomocou vlastného DNS servera s VPN Plus.";
+
+/* Hermes Feature Upsell button content within dedicated upsell screen */
+"_hermes_upsell_button" = "Upgradovať";
+
+/* Hermes Feature Title within app settings screens */
+"_hermes_feature_title" = "Vlastné DNS";
+
+/* Hermes Feature Window Title within dedicated Hermes Settings view */
+"_hermes_feature_windowTitle" = "Preferencie";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Vlastné DNS";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Pripojenie k VPN pomocou vlastného systému doménových názvov (DNS) alebo systému názvov domén tretích strán. Zistiť viac";
+
+/* Hermes entities header within dedicated Hermes Settings view */
+"_hermes_entities_header" = "Servery (%@)";
+
+/* Hermes entities Form header within dedicated Hermes Settings view */
+"_hermes_entities_form_header" = "Pridať nový DNS server";
+
+/* Hermes entities Form placeholder within dedicated Hermes Settings view */
+"_hermes_entities_form_placeholder" = "192.0.2.0";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on macOS */
+"_hermes_entities_form_addButton" = "Pridať";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on iOS */
+"_hermes_entities_form_addButton_full" = "Pridať nový DNS server";
+
+/* Hermes entities Form description within dedicated Hermes Settings view */
+"_hermes_entities_form_description" = "Zadajte IPv4 adresu servera";
+
+/* Hermes entities Form validation "Enter Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterAddress" = "Zadajte IPv4 adresu";
+
+/* Hermes entities Form validation "Enter Valid Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterValidAddress" = "Zadajte platnú IPv4 adresu";
+
+/* Hermes entities Form validation "Duplicate" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_duplicate" = "Server už bol pridaný";
+
+/* Hermes entities Form validation "Unexpected Error" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_unexpectedError" = "Vyskytla sa neočakávaná chyba.";
+
+/* Hermes entities double click to copy within dedicated Hermes Settings view */
+"_hermes_entities_copyAction" = "Dvojitým kliknutím skopírujte";
+
+/* Hermes entities footnote with single entity within dedicated Hermes Settings view */
+"_hermes_entities_footnote_single" = "Ak váš vlastný DNS server nefunguje, použije sa predvolené Proton VPN DNS.";
+
+/* Hermes entities footnote with multiple entities within dedicated Hermes Settings view */
+"_hermes_entities_footnote_multiple" = "Pokúsime sa pripojiť k týmto serverom v uvedenom poradí. Ak žiadny z nich nebude fungovať, použije sa DNS siete VPN.";
+
+/* Hermes conflict notification title within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_title" = "Povoliť vlastné DNS?";
+
+/* Hermes conflict notification description within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_description" = "Toto deaktivuje NetShield.";
+
+/* Hermes conflict notification title within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_title" = "Povoliť NetShield?";
+
+/* Hermes conflict notification description within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_description" = "Týmto deaktivujete vlastné DNS.";
+
+/* Hermes conflict notification description within alert when enabling NetShield and should reconnect */
+"_hermes_conflict_netshieldOnAndShouldReconnect_description" = "Toto deaktivuje vlastné DNS. Pre použitie zmien je potrebné znova sa pripojiť.";
+
+/* Hermes conflict notification 'enable and reconnect' action within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_enableAndReconnect" = "Povoliť a opätovne sa pripojiť";
+
+/* Hermes apply changes notification window title on macOS */
+"_hermes_applyChanges_windowTitle" = "Zmeniť nastavenia";
+
+/* Hermes apply changes notification alert title on iOS */
+"_hermes_applyChanges_alertTitle" = "Zmeniť nastavenia";
+
+/* Hermes settings cell client status is on */
+"_hermes_settings_isOn" = "Zap.";
+
+/* Hermes settings cell client status is off */
+"_hermes_settings_isOff" = "Vyp.";
+
+/* Hermes apply changes notification window title */
+"_hermes_applyChanges_description" = "Na uplatnenie tejto zmeny je potrebné reštartovať pripojenie.";
+
+/* This leads to a menu where you can restore previous purchases. */
+"_payments_options" = "Možnosti platby";
+
+/* iOS: restore purchase in account view */
+"_restore_purchase" = "Obnoviť nákup";
+
+/* The detail text dispalyed in the payments options settings menu. */
+"_restore_purchase_detail" = "Ak v aplikácii nemôžete nájsť alebo použiť aktívny plán, ktorý ste si predtým zakúpili, môžete použiť možnosť „Obnoviť nákup“ a znovu aktivovať akékoľvek predchádzajúce predplatné.";
+
+/* Purchase was successfully restored in account settings */
+"_purchase_restored" = "Nákup(y) obnovený. (Názov plánu: %@)";
+
+/* Purchase was successfully restored in account settings */
+"_transaction_recovered" = "Trransakcia(e) obnovená.";
+
+/* No purchases were found or transactions recovered */
+"_payment_restoration_error" = "V súčasnosti nie je možné nájsť žiadne obnoviteľné nákupy.";
+
+/* Current transaction is pending and may need approval from the account managing this one, i.e. from a parent or guardian. */
+"_payment_pending_error" = "Nákup čaká na schválenie a bude k dispozícii po schválení.";
+
+/* There is no transaction log present */
+"_transaction_log_not_available_" = "Záznam transakcie nie je k dispozícii";
+
+/* Transaction log entry in logs */
+"_transaction_log_" = "Záznam transakcie";
+
+/* Footer note that is visible across the whole flow of the PCAP session */
+"_pcap_capture_file_storage" = "Súbor na riešenie problémov je uložený vo vašom zariadení a nie je odosielaný spoločnosti Proton, pokiaľ ho sami nezdieľate. Zachytáva vašu prevádzku cez VPN, ktorá môže zahŕňať aj webové stránky, ktoré navštevujete. [Viac informácií](%@)";
+
+/* Description of the PCAP feature presented to the user before they start the PCAP session */
+"_pcap_capture_feature_description" = "Zrekonštruujte konkrétny problém, s ktorým sa stretávate pri používaní služby Proton VPN, aby vám mohol pomôcť náš tím zákazníckej podpory.\n\nAplikácia vytvorí súbor obsahujúci technické údaje o vašom pripojení cez VPN.";
+
+/* Directions to the user shown on the active PCAP session view */
+"_pcap_capture_session_directions" = "Problém znovu reprodukujte a potom zastavte zaznamenávanie.";
+
+/* Format: mm:ss / mm:ss. Left hand side is the counter, right hand side is the maximum allowed time */
+"_pcap_capture_session_duration" = "%@ / %@";
+
+/* Header of the active PCAP session view */
+"_pcap_capture_session_capturing" = "Zaznamenávanie";
+
+/* Header of the pending PCAP session view */
+"_pcap_capture_session_pending" = "Čaká sa na pripojenie";
+
+/* Button title on the PCAP export view. Presents a share sheet to save the file outside of the app */
+"_pcap_capture_session_export" = "Uložiť súbor";
+
+/* Header of the PCAP export view */
+"_pcap_capture_session_captured" = "Zaznamenaná VPN relácia";
+
+/* `it` refers to the exportable `<date>.pcap` file that is available while user sees this text */
+"_pcap_capture_file_sharing" = "Teraz ho môžete zdieľať s našou zákazníckou podporou tak, že ho priložíte do konverzácie, alebo ho bezpečne uložíte na [Proton Drive](%@) a zdieľate verejný odkaz.";
+
+/* Button title in the PCAP view. Starts the PCAP session */
+"_pcap_capture_session_start" = "Spustiť";
+
+/* Button title in the PCAP view. Stops the PCAP session */
+"_pcap_capture_session_stop" = "Zastaviť";
+
+/* Title of an alert when user starts the PCAP session */
+"_pcap_capture_session_should_start_session" = "Spustiť zaznamenávanie VPN relácie?";
+
+/* Description of an alert when user starts the PCAP session */
+"_pcap_capture_session_issue_reproduction" = "Ak je to možné, použite rovnaké nastavenia a typ pripojenia, aké ste mali v čase, keď sa problém prvýkrát vyskytol.\n\nSnažte sa problém reprodukovať rovnakým spôsobom, ako sa vyskytol po prvýkrát (prehliadanie webu, používanie aplikácie atď.).\n\nKeď sa vám podarí problém reprodukovať, môžete zaznamenávanie ukončiť a súbor poslať tímu zákazníckej podpory.";
+
+/* Description of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_description" = "Súbor sa v aplikácii neuloží. Pred jeho odstránením sa uistite, že ste ho exportovali.";
+
+/* Title of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_title" = "Zahodiť súbor?";
+
+/* Button title in an alert */
+"_pcap_capture_discard_button" = "Zahodiť súbor";
+
+/* Commonly used title of a button */
+"_got_it" = "Rozumiem";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage" = "Nedostatok úložného priestoru";
+
+/* Description of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage_action_description" = "Na spustenie zaznamenávania potrebujete aspoň 200 MB voľného miesta";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_failed" = "Zaznamenávanie zlyhalo";
+
+/* Title of the alert shown when the VPN server refuses one of the user's requested settings */
+"_local_agent_setting_refused_title" = "Nastavenie nie je použité";
+
+/* Alert body shown when the server refuses a named setting. %@ is the setting name, e.g. NetShield */
+"_local_agent_setting_refused_message" = "%@ nie je pre toto pripojenie k dispozícii.";
+
+/* Alert body shown when the server refuses a setting the app doesn't surface as a named control */
+"_local_agent_setting_refused_message_generic" = "Jedno z vašich nastavení nie je pre toto pripojenie k dispozícii, bolo vypnuté.";
+
+/* Question asked by the Net Promoter Score survey modal */
+"nps_modal_title" = "Aká je pravdepodobnosť, že odporučíte Proton VPN svojmu priateľovi?";
+
+/* Title label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_for_sharing" = "Ďakujeme za zdieľanie";
+
+/* Subtitle label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_subtitle" = "Vaša spätná väzba nám pomáha zlepšovať Proton VPN.";
+
+/* Caption under the low end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_lower_bound" = "0 je veľmi nepravdepodobne";
+
+/* Caption under the high end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_upper_bound" = "10 je vysoko pravdepodobne";
+
+/* Label above the optional free-form field of the Net Promoter Score survey */
+"nps_modal_comment_title" = "Dajte nám, prosím, vedieť, prečo ste udelili toto hodnotenie";
+
+/* Caption marking the Net Promoter Score comment field as not required */
+"nps_modal_comment_optional" = "Voliteľné";
+
+/* Button that submits the Net Promoter Score survey answer */
+"nps_modal_submit" = "Zdieľať anonymne";

@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "id": "0C6C4045-21A7-48BC-B7A1-8733C0B21236",
+      "name": "Test Scheme Action",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "codeCoverage": false,
+    "performanceAntipatternCheckerEnabled": true
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:",
+        "identifier": "SettingsTests",
+        "name": "SettingsTests"
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,7 @@
+"NSHumanReadableCopyright" = "Copyright © 2025 Proton Technologies AG. All rights reserved.";
+
+"NSCameraUsageDescription" = "このアプリはQRコードをスキャンする際にカメラを使用します。";
+
+"NSFaceIDUsageDescription" = "このアプリは、機密データを保護するためにFace IDを使用します。";
+
+"NSUserNotificationsUsageDescription" = "アカウントの変更について通知を送信する必要があります。";

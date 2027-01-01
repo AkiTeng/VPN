@@ -1,0 +1,3486 @@
+/* Common word */
+"_cancel" = "Cancelar";
+
+/* Common word */
+"_connect" = "Conectar";
+
+/* Common word */
+"_connected" = "Conectado";
+
+/* Common word */
+"_delete" = "Excluir";
+
+/* Common word */
+"_disconnect" = "Desconectar";
+
+/* Common word */
+"_disconnected" = "Desconectado";
+
+/* Status of VPN connection reported by Siri */
+"_disconnecting" = "Desconectando";
+
+/* Common word */
+"_done" = "Concluído";
+
+/* Common word */
+"_edit" = "Editar";
+
+/* Common word */
+"_ok" = "OK";
+
+/* Common word */
+"_save" = "Salvar";
+
+/* Common word */
+"_unavailable" = "Indisponível";
+
+/* Common word */
+"_success" = "Sucesso";
+
+/* Common word */
+"_not_found" = "Não encontrado";
+
+/* Proton VPN Connected - used in Notifications */
+"_proton_vpn_connected" = "Proton VPN conectado";
+
+/* Description of the expand/collapse button used by accessibility Voice Over */
+"_expand_list_of_servers" = "Expandir lista de servidores";
+
+"_collapse_list_of_servers" = "Fechar lista de servidores";
+
+/* Description of the upsell icon button for VoiceOver */
+"_vpnPlus_upsell_accessibility" = "VPN Plus";
+
+/* Used as a title in alerts/modals */
+"_warning" = "Aviso";
+
+/* Button in many places in both iOS and MacOS apps */
+"_upgrade" = "Fazer upgrade";
+
+/* iOS: Plan selection during plan upgarde, button insettings screen */
+"_upgrade_subscription" = "Upgrade de assinatura";
+
+/* MacOS: Settings -> Account. Button leading to web interface. */
+"_manage_subscription" = "Gerenciar assinatura";
+
+/* iOS & MacOS: text near country or server; MacOS: title of several alerts */
+"_upgrade_required" = "Upgrade necessário";
+
+/* MacOS: voice over indication for a country or server on maintenance */
+"_on_maintenance" = "Em manutenção";
+
+/* iOS & MacOS: text that requires restart connection */
+"_reconnection_required" = "Reconexão necessária";
+
+/* Users must be disconnected to switch accounts. This is the title of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_required" = "Desconectar para continuar";
+
+/* Users must be disconnected to switch accounts. This is the description of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_to_sign_in_description" = "Para iniciar a sessão ou criar uma conta, você precisa estar desconectado da VPN.";
+
+/* Server status in many places in iOS and MacOS apps */
+"_maintenance" = "Manutenção";
+
+/* MacOS: quit application button in custom status menu */
+"_quit" = "Sair";
+
+/* MacOS: alert show before quitting app if VPN is connected */
+"_quit_warning" = "Ao sair do aplicativo, a conexão VPN ativa será desconectada. Deseja continuar?";
+
+/* Common word */
+"_enabled" = "Ativado";
+
+/* Common word */
+"_enable" = "Ativar";
+
+/* Common word */
+"_disabled" = "Desativado";
+
+/* Button in some alerts */
+"_disable" = "Desativar";
+
+/* Button in Kill switch error alert */
+"_report" = "Reportar";
+
+/* Button in Kill switch error alert */
+"_ignore" = "Ignorar";
+
+"_continue" = "Continuar";
+
+/* Button in some alerts */
+"_show_instructions" = "Mostrar instruções";
+
+/* iOS: quick connect widget */
+"_network_unreachable" = "Rede indisponível";
+
+/* Title in no internet alert */
+"_not_connected_to_the_internet" = "Não foi possível estabelecer uma conexão VPN. Você não está conectado à internet.";
+
+/* MacOS: alert before disconnection on protocol and/or SecureCore state change */
+"_vpn_connection_active" = "Conexão VPN ativa";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (title) */
+"_vpn_protocol_not_supported_title" = "Protocolo VPN não suportado";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (text) */
+"_vpn_protocol_not_supported_text" = "O protocolo VPN não está disponível para a conexão selecionado. Para conectar, tente alterar o protocolo ou servidor.";
+
+/* iOS: button in settings screen */
+"_log_out" = "Encerrar sessão";
+
+/* iOS: Logout alert */
+"_log_out_warning" = "O encerramento da sessão irá finalizar sua sessão VPN.";
+
+/* MacOS: Logout alert */
+"_log_out_warning_long" = "Encerrar a sessão do aplicativo irá desconectar a conexão VPN ativa. Você tem certeza que deseja continuar?";
+
+/* Warning text that changing the VPN protocol will require the current VPN session to be disconnected */
+"_change_protocol_disconnect_warning" = "Alterar os protocolos irá encerrar sua sessão de VPN atual.";
+
+/* Slogan text under the logo in may places in iOS and MacOS apps */
+"_loading_screen_slogan" = "Internet segura em qualquer lugar";
+
+/* Main mac app menu item */
+"_report_an_issue" = "Reportar um problema...";
+
+/* Main app menu; User with \Proton VPN\ inside the same main menu as a name for item that opens help page. */
+"_help" = "Ajuda";
+
+/* MacOS: link in login screen */
+"_learn_more" = "Saiba mais";
+
+/* iOS: Status view */
+"_ip" = "IP";
+
+/* Common word */
+"_close" = "Fechar";
+
+/* Changing settings title */
+"_change_settings" = "Mudar configurações";
+
+/* Suggest the user to upgrade account for new features */
+"_get_plus_for_feature" = "Obtenha o Proton VPN Plus para desbloquear este e outros recursos.";
+
+/* Display more information */
+"_more_info" = "Saiba mais";
+
+/* Display less information */
+"_less_info" = "Menos informações";
+
+/* Text addressing to contact costumer support on several sites of the app */
+"_contact_our_support" = "Contate nosso Suporte";
+
+"_turn_on" = "Ligar";
+
+"_not_now" = "Agora não";
+
+"_allow" = "Permitir";
+
+/* %@ is an IP address e.g. IP: 123.45.67.890 */
+"_ip_value" = "IP: %@";
+
+/* %@ is an IP address e.g. Public IP: 123.45.67.890 */
+"_public_ip" = "IP público: %@";
+
+/* Several places in both iOS and Mac apps */
+"_quick_connect" = "Conexão rápida";
+
+/* Title of the change server button */
+"_change_server" = "Alterar servidor";
+
+/* Used in many places in MacOS app */
+"_secure_core" = "Secure Core";
+
+/* Used in MacOS app for Secure core button in quick settings to turn on */
+"_secure_core_status_on" = "Secure Core ativado";
+
+/* Used in MacOS app for Secure core button in quick settings to turn off */
+"_secure_core_status_off" = "Secure Core desligado";
+
+/* %@ is a country e.g. Secure Core Switzerland */
+"_secure_core_country" = "Secure Core %@";
+
+/* Profile create/edit menu */
+"_country" = "País";
+
+"_show_protonvpn" = "Mostrar Proton VPN";
+
+/* Main mac app menu item */
+"_clear_application_data" = "Limpar cache do aplicativo";
+
+/* Main mac app menu item */
+"_system_extension_tutorial_menu_item" = "Tutorial da extensão do sistema";
+
+/* MacOS: connecting overlay */
+"_preparing_connection" = "Verificando a disponibilidade do servidor";
+
+/* iOS: main button in tabbar during connecting to vpn phase */
+"_connecting" = "Conectando";
+
+"_connectingDotDotDot" = "Conectando...";
+
+/* iOS: countries list section header */
+"_countries_free" = "Países gratuitos";
+
+/* iOS: countries list section header */
+"_countries_premium" = "Países premium";
+
+/* MacOS: connecting overlay. %@ is a failure or timeout e.g. Connecting failed */
+"_connecting_vpn" = "Conectando %@";
+
+/* MacOS: connecting overlay. %@ is a country followed by a server e.g. Connecting to Switzerland CH#1. iOS: String in connection status screen. %@ is a country followed by `>> second country` in case it is a connection with SecureCore */
+"_connecting_to" = "Conectando com %@";
+
+"_reconnecting_to" = "Reconectando-se a %@";
+
+/* iOS status view */
+"_connected_to" = "Conectado em";
+
+/* macOS: Text on connection overlay shown after connection timed out */
+"_connection_timed_out" = "Conexão expirada";
+
+/* Text that should be bold in _connection_timed_out string */
+"_connection_timed_out_bold" = "tempo esgotado";
+
+/* %@ is a country followed by a server e.g. Connected to Switzerland CH#1 */
+"_connected_to_vpn" = "Conectado em %@";
+
+/* iOS: connection bar; Main mac app menu item; */
+"_not_connected" = "Não conectado";
+
+/* macOS overlay when reconnecting & text in main window */
+"_you_are_not_protected" = "Você não está protegido";
+
+/* macos header title when authentication is needed */
+"_header_auth_required" = "Autenticação obrigatória";
+
+/* macos header subtitle when authentication is needed */
+"_header_vpn_traffic_blocked" = "VPN traffic is blocked until you authenticate.";
+
+/* MacOS: button in connecting overlay */
+"_try_again" = "Tentar novamente";
+
+"_try_again_without_killswitch" = "Desative o kill switch e tente novamente.";
+
+/* Button in some alerts */
+"_retry" = "Tentar novamente";
+
+/* iOS: section header in countries list */
+"_free_servers" = "Servidores gratuitos";
+
+/* iOS: section header in countries list */
+"_plus_servers" = "Servidores Plus";
+
+/* iOS: section header in countries list */
+"_test_servers" = "Servidores de TESTE";
+
+/* MacOS: connecting overlay */
+"_initializing_connection" = "Inicializando conexão...";
+
+/* MacOS: connecting overlay */
+"_successfully_connected" = "Conectado";
+
+/* MacOS: connecting overlay */
+"_failed" = "não funcionou";
+
+/* Connection error translation. iOS quick connect widget: text shown on error. */
+"_connection_failed" = "Erro na conexão";
+
+/* iOS status view */
+"_security" = "Segurança";
+
+/* iOS status view */
+"_session_time" = "Tempo de sessão";
+
+/* iOS status view */
+"_location" = "Localização";
+
+/* iOS status view */
+"_city" = "Cidade";
+
+/* iOS status view */
+"_technical_details" = "Detalhes técnicos";
+
+/* Main mac app menu item */
+"_open_app_to_log_in" = "Abrir Proton VPN para iniciar sessão...";
+
+/* Main mac app menu item */
+"_upgrade_to_plus" = "Upgrade para o plano Plus";
+
+/* Main mac app menu item */
+"_upgrade_for_secure_core" = "para usar o Secure Core";
+
+"_switch_side_button_on" = "ATIVADO";
+
+"_switch_side_button_off" = "DESATIVADO";
+
+/* MacOS: shown when connection timed out and user has problematic setup involving ikev2 and kill switch on */
+"_timeout_ks_ike_descritpion" = "Outra aplicação pode estar interferindo com o kill switch. Para resolver este problema, mude para o protocolo OpenVPN ou desative o kill switch e tente novamente.";
+
+/* Free tier plan title */
+"free_tier_plan_title" = "Proton VPN Free";
+
+/* Disconnect notification */
+"_kill_switch_blocking_connection" = "O kill switch bloqueia todas as conexões";
+
+/* Disconnect notification */
+"_always_on_will_reconnect" = "A VPN sempre ativa irá reconectá-lo automaticamente";
+
+/* Subtitle of the Notification shown with the port number */
+"_port_forwarding_info_subtitle" = "Número de porta ativo: %@";
+
+/* Explanation of the Notification about port forwarding */
+"_port_forwarding_info_body" = "Vá para o seu fornecedor torrent ou aplicativo P2P e insira este número.";
+
+/* Copy button in the Notification about port forwarding */
+"_port_forwarding_info_copy_button" = "Copiar";
+
+/* Subtitle of the Notification shown when a port mapping request failed */
+"_port_forwarding_error_subtitle" = "Não foi possível recuperar o número ativo da porta";
+
+/* Explanation of the Notification about a failed port mapping request */
+"_port_forwarding_error_body" = "Reinicie sua conexão e tente novamente. Se isso não funcionar, tente um servidor diferente.";
+
+/* MacOS: About window title */
+"_about" = "Sobre";
+
+/* iOS setting: after this word actual version and build number are appended */
+"_version" = "Versão";
+
+/* MacOS: About window */
+"_version_current" = "Versão atual:";
+
+/* MacOS: About window */
+"_release_date" = "Data de lançamento:";
+
+/* MacOS: About window */
+"_changelog" = "Registro de alterações";
+
+/* MacOS: About window */
+"_acknowledgements" = "Reconhecimentos";
+
+/* Used in sign-in, sign-up and in settings */
+"_username" = "Nome de usuário";
+
+/* Used in sign-in, sign-up */
+"_password" = "Senha";
+
+/* Sign-up form */
+"_password_confirm" = "Confirmar senha";
+
+/* Show/hide password switch */
+"_show" = "MOSTRAR";
+
+/* Show/hide password switch */
+"_hide" = "OCULTAR";
+
+/* MacOS: Login button */
+"_login" = "Iniciar sessão";
+
+/* iOS: Login button in several places */
+"_log_in" = "Iniciar sessão";
+
+/* MacOS: label in login and settings screens */
+"_remember_login" = "Lembrar inicio de sessão";
+
+/* MacOS: label in login and settings screens */
+"_start_on_boot" = "Executar ao iniciar";
+
+/* MacOS: button in login screen */
+"_create_account" = "Criar conta";
+
+/* MacOS: button in login screen */
+"_need_help" = "Precisa de ajuda?";
+
+/* MacOS: button in login screen */
+"_reset_password" = "Redefinir senha";
+
+/* MacOS: button in login screen */
+"_common_issues" = "Problemas frequentes ao iniciar a sessão";
+
+/* MacOS: button in login screen */
+"_forgot_username" = "Esqueci meu nome de usuário";
+
+/* MacOS: generic failure message for SSO login */
+"_sso_login_failure" = "Falha ao entrar com SSO. Tente novamente.";
+
+/* iOS: button in login screen */
+"_forgot_password" = "Esqueceu sua senha?";
+
+/* iOS: button in login and onboarding screens */
+"_sign_up" = "Criar conta";
+
+/* MacOS: alert shown during login if already connected to VPN */
+"_warning_vpn_session_is_active" = "A sessão do Proton VPN de outro usuário está ativa neste dispositivo. Deseja continuar com o processo de início de sessão, finalizando a sessão atual. Deseja continuar?";
+
+/* iOS: placeholder for email field in signup and email verification screens */
+"_enter_email_address" = "Digite o endereço de e-mail";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_country_code_placeholder" = "Código";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_number_placeholder" = "Digite o número de telefone";
+
+/* iOS: title of phone country code selection screen */
+"_select_phone_country_code" = "Selecione o código do país";
+
+/* iOS: placeholder in phone country code selection screen */
+"_search_phone_country_code_placeholder" = "Procurar país";
+
+/* iOS: button for switching from sign-up to sign-in screen */
+"_already_have_account" = "Eu já tenho uma conta";
+
+/* iOS: Button in email verification screen */
+"_get_verification_email" = "Receber e-mail de verificação";
+
+/* iOS: Button in SMS verification screen */
+"_get_verification_sms" = "Receber SMS de verificação";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option" = "Selecione uma opção de verificação para continuar:";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option_top_message" = "Para evitar abusos, você deve verificar se é humano.";
+
+/* iOS: human verification option select button */
+"_use_captcha_verification" = "Verificar com CAPTCHA";
+
+/* iOS: human verification option select button */
+"_use_other_email_address" = "Verificar com e-mail";
+
+"_use_sms_verification" = "Verificar com SMS";
+
+/* iOS: human verification option select button */
+"_request_invitation" = "Solicitar ativação manual";
+
+/* iOS: placeholder for code in human verification code form */
+"_enter_verification_code" = "123 456";
+
+/* iOS: button in human verification code form */
+"_submit_verification_code" = "Enviar";
+
+/* iOS: button in human verification code form */
+"_resend_no_code" = "Não recebeu o código?";
+
+/* iOS: button in human verification code form */
+"_resend_code" = "Solicitar novo código";
+
+/* iOS: message after human verification code resending */
+"_resend_success" = "Novo código solicitado";
+
+/* iOS: link inside text under sign-up form */
+"_terms_and_conditions" = "Termos e condições";
+
+/* iOS: text under sign-up form. %@1 is a link with a title of 'Terms and Conditions'; %@2 is a link with a title of 'Privacy Policy' */
+"_terms_and_conditions_disclaimer" = "Ao usar o Proton VPN, você concorda com os nossos%1$@ e %2$@";
+
+/* iOS: link inside text under sign-up form */
+"_privacy_policy" = "Politica de privacidade";
+
+/* iOS: text in human verification code form */
+"_verification_instructions" = "Um código de verificação foi enviado para você. Digite abaixo.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete" = "Instalação concluída";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_free" = "Agora você está registrado com um plano Proton VPN gratuito. Para começar, aproveite sete dias de avaliação do nosso plano Proton VPN Plus gratuitamente.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_plus" = "A sua compra foi concluída. O seu plano do Proton VPN Plus está ativo.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_title" = "Proteja-se online";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_text" = "O Proton VPN está comprometido em proteger e respeitar a sua privacidade. É nossa política primordial coletar o mínimo possível de dados do usuário para garantir uma experiência de usuário privada e anônima no uso do aplicativo, especificamente:\n\n%@ - para iniciar a sessão, ajudar a recuperar uma senha esquecida e enviar atualizações importantes do serviço.\n\n%@ - apenas para relatórios de erros.\n\nO aplicativo do Proton VPN não processa nenhuma informação do usuário além desses dados. Não registamos a sua atividade online nem qualquer informação pessoal identificável. Todos os dados listados acima são armazenados e processados no próprio sistema do Proton VPN, sem que nenhum terceiro tenha acesso a eles.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_user_details" = "Nome de usuário ou endereço de e-mail";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_device_details" = "Seu dispositivo e versão do sistema operacional";
+
+/* iOS: data disclaimer screen button */
+"_data_disclaimer_agree" = "Concordar e continuar";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_show" = "Mostrar mapa";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_hide" = "Ocultar mapa";
+
+/* Description shown together with server info icon */
+"_tor_description" = "Conecta-se a rede TOR";
+
+/* Description shown together with server info icon */
+"_p2p_description" = "Suporta o tráfego P2P";
+
+/* Description shown together with server info icon */
+"_premium_description" = "Servidor premium";
+
+/* Used for SecureCore connection labels. %@ is a country e.g. via Switzerland */
+"_via_country" = "via %@";
+
+/* Used for SecureCore connection labels when connecting to the fastest country. */
+"_via_secure_core" = "vía Secure Core";
+
+/* Used for SecureCore connection labels when connecting to a random country. */
+"_random_via_secure_core" = "Aleatório via Secure Core";
+
+/* Used in several places in iOS to make SecureCore server description, similar to 'viaCountry' translation */
+"_via" = "via";
+
+/* Server load percentage, shown in the sidebar header when connected to a server. Also shown in the tooltip when hovering over a server load icon in the sidebar country list. %@ is a placeholder for the numeric percentage value. */
+"_server_load_percentage" = "%@%% de carga";
+
+/* iOS: Home screen title, tab bar item title; MacOS: TabBar tab title; */
+"_home" = "Início";
+
+/* iOS: Countries screen title, tab bar item title; MacOS: TabBar tab title; */
+"_countries" = "Países";
+
+"_no_servers_to_show" = "Atualmente não há servidores para mostrar aqui.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_plan_does_not_include_secure_core" = "Seu plano não inclui o recurso Secure Core.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_learn_more_about_secure_core" = "Saiba mais sobre o Secure Core";
+
+/* MacOS: placeholder for country search */
+"_search_for_country" = "Procurar por país";
+
+/* MacOS: secure core tooltip */
+"_secure_core_info" = "Fornece proteção adicional contra o comprometimento do servidor VPN através do roteamento de conexões através da nossa rede Secure Core";
+
+/* Text in warning screen before actions that will disconnect VPN */
+"_view_toggle_will_cause_disconnect" = "A ativação do Secure Core encerrará sua conexão atual.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and a Secure Core server exists in the currently-connected country */
+"_view_toggle_on_reconnect_same_country" = "Turning on Secure Core will end your current connection and try to reconnect to the same country.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and no Secure Core server exists in the currently-connected country (fallback). %@ is the localized country name. */
+"_view_toggle_on_reconnect_fastest_fallback" = "Secure Core isn't available in %@. Your VPN will reconnect through the fastest available Secure Core server.";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_load" = "Carga do servidor:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_ip" = "IP do servidor:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_auto_assigned" = "Atribuição automática";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_premium_server" = "Servidor Premium";
+
+/* MacOS profile form: feature selection value */
+"_standard" = "Padrão";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_p2p" = "P2P";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_tor" = "Tor";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_p2p_server" = "Servidor P2P";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_tor_server" = "Servidor Tor";
+
+/* MacOS Profiles Overview: Table column header */
+"_profile" = "Perfil";
+
+/* MacOS: menu item, profiles window main header, sidebar tab title; iOS: Profiles screen title and tabbar item title; */
+"_profiles" = "Perfis";
+
+/* iOS: table header section in profiles screen */
+"_recommended" = "Recomendado";
+
+/* iOS: table header section in profiles screen */
+"_my_profiles" = "Meus perfis";
+
+/* Button */
+"_save_as_profile" = "Salvar como perfil";
+
+/* Button */
+"_delete_profile" = "Excluir perfil";
+
+/* iOS: Success message on profile deletion */
+"_profile_deleted_successfully" = "O perfil foi excluído";
+
+/* iOS: Error message if profile can't be deleted */
+"_profile_deletion_failed" = "Não foi possível excluir o perfil.";
+
+/* MacOS: Buttons in several places; iOS: profile creation screen title */
+"_create_new_profile" = "Criar perfil";
+
+/* MacOS: button in profiles tab in main window */
+"_manage_profiles" = "Gerenciar perfis";
+
+/* MacOS: profiles window title */
+"_profiles_overview" = "Visão geral de perfis";
+
+/* iOS: success message after profile is saved */
+"_profile_created_successfully" = "Novo perfil salvo";
+
+/* iOS: failure message after profile is saved */
+"_profile_creation_failed" = "Não foi possível criar o perfil.";
+
+/* iOS: success message after profile is saved */
+"_profile_edited_successfully" = "Perfil atualizado";
+
+/* MacOS menu item; MacOS Edit tab title; */
+"edit_menu_title" = "Editar";
+
+/* MacOS menu item; MacOS cut item title; */
+"cut_menu_title" = "Recortar";
+
+/* MacOS menu item; MacOS copy item title; */
+"copy_menu_title" = "Copiar";
+
+/* MacOS menu item; MacOS paste item title; */
+"paste_menu_title" = "Colar";
+
+/* MacOS menu item; MacOS delete item title; */
+"delete_menu_title" = "Excluir";
+
+/* MacOS menu item; MacOS select item title; */
+"select_all_menu_title" = "Selecionar tudo";
+
+/* MacOS menu item; MacOS Profiles tab title; */
+"_overview" = "Visão geral";
+
+/* MacOS Profiles Overview: Table column header; MacOS Settings Tab title; */
+"_connection" = "Conexão";
+
+/* MacOS Profiles Overview: Table header for buttons column */
+"_action" = "Ação";
+
+/* Used for both profile description when fastest server option is selected and Plan speed description */
+"_fastest" = "Mais rápido";
+
+/* Profile create/change form */
+"_fastest_available_server" = "Servidor mais rápido disponível";
+
+/* iOS: Predefined profile with fastest connection */
+"_fastest_connection" = "Mais rápido";
+
+/* Profile create/change form and other places describing profile */
+"_random" = "Aleatório";
+
+/* Profile create/change form */
+"_random_available_server" = "Servidor aleatório disponível";
+
+/* iOS: Predefined profile with random server */
+"_random_connection" = "Aleatório";
+
+/* Profile create/change form */
+"_different_server_each_time" = "Servidor diferente a cada conexão";
+
+/* Text used when no active server information is available */
+"_no_description_available" = "Nenhuma descrição disponível";
+
+"_create_profile" = "Criar perfil";
+
+/* Profile create/change form */
+"_profile_settings" = "Configurações de perfil";
+
+/* Profile create/change form */
+"_connection_settings" = "Configurações de conexão";
+
+/* Profile create/change form */
+"_name" = "Nome";
+
+/* Profile create/change form */
+"_enter_profile_name" = "Digite o nome do perfil";
+
+/* Profile create/change form */
+"_color" = "Cor";
+
+"_feature" = "Recurso";
+
+/* Profile create/change form */
+"_use_secure_core" = "Secure Core";
+
+/* Profile create/change form */
+"_select_country" = "Selecionar país";
+
+/* Profile create/change form */
+"_server" = "Servidor";
+
+/* Profile create/change form */
+"_select_server" = "Selecionar servidor";
+
+/* Error in profile create/change form */
+"_profile_name_is_required" = "Digite o nome";
+
+/* Error in profile create/change form */
+"_profile_name_is_too_long" = "O tamanho máximo do nome do perfil é de 25 caracteres";
+
+/* Error when user hasn't selected profile country */
+"_country_selection_is_required" = "Selecione um país";
+
+/* Error when user hasn't selected profile server */
+"_server_selection_is_required" = "Selecione um servidor";
+
+"_profile_name_needs_to_be_unique" = "O perfil com o mesmo nome já existe";
+
+/* MacOS: profile creation cancel alert text */
+"_current_selection_will_be_lost" = "Ao continuar, a seleção atual será perdida. Deseja continuar?";
+
+/* iOS: new profkle can't be created because not all required fields are filled */
+"_check_if_fields_present" = "Verifique se todos os campos estão preenchidos.";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_header" = "Excluir perfil";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_warning" = "O perfil será apagado permanentemente. Deseja continuar?";
+
+/* iOS: new profile screen */
+"_select_profile_color" = "Selecionar cor do perfil";
+
+/* Plan speed */
+"_plan_speed_medium" = "Velocidade média";
+
+/* Plan speed */
+"_plan_speed_high" = "Alta velocidade";
+
+"_plan_speed_fastest" = "Velocidade ultra rápida";
+
+/* Unknown error that has no better description */
+"_error_internal_error" = "Erro de API interno";
+
+/* VPN session is active error */
+"_error_vpn_session_is_active" = "A sessão do Proton VPN está ativa";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_missing" = "Faltam as credenciais do usuário. Não foi possível iniciar sessão";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_expired" = "Credenciais de usuário expiradas. Inicie a sessão.";
+
+/* VPN credentials can't be loaded error */
+"_error_vpn_credentials_missing" = "Está faltando as credenciais de VPN no keychain";
+
+/* Human validation failed */
+"_error_user_failed_human_validation" = "Não foi possível verificar se você é humano. Tente novamente ou compre um plano premium.";
+
+/* Error decoding an object */
+"_error_decode" = "Erro ao decodificar os dados arquivados na classe: %@";
+
+/* Internal application error */
+"_error_email_verification_disabled" = "Verificação por e-mail temporariamente desativada";
+
+/* Error writing to system keychain */
+"_error_keychain_write" = "Proton não conseguiu se comunicar com o seu dispositivo. Tente novamente mais tarde.";
+
+/* Error try to restore user from the session */
+"_error_fetch_session" = "Não foi possível encontrar o usuário da sessão";
+
+/* Network error */
+"_ne_request_timed_out" = "Solicitação de rede expirada";
+
+/* Network error */
+"_ne_unable_to_connect_to_host" = "Serviço indisponível";
+
+/* Network error */
+"_ne_network_connection_lost" = "A conexão com a rede foi perdida";
+
+/* Network error */
+"_ne_not_connected_to_the_internet" = "Não conectado à internet";
+
+/* Network error */
+"_ne_couldnt_reach_server" = "Não foi possível conectar aos servidores do Proton";
+
+/* General title for several error alerts */
+"_error_unknown_title" = "Erro desconhecido";
+
+/* Delinquent user alert */
+"_delinquent_user_title" = "Fatura não paga";
+
+/* Delinquent user alert */
+"_delinquent_user_description" = "A sua conta tem atualmente uma fatura em atraso. Pague todas as faturas pendentes em account.protonvpn.com";
+
+/* Generic sign in error */
+"_error_sign_in_again" = "Desculpe, algo deu errado. Inicie sessão novamente.";
+
+"_p2p_detected_popup_title" = "O tráfego P2P não é permitido neste servidor";
+
+"_p2p_detected_popup_body" = "Sua conexão foi desativada porque você está usando um servidor que não suporta o tráfego peer-to-peer (P2P). O P2P não é suportado em servidores gratuitos ou servidores com o número 100 ou superior.";
+
+"_p2p_forwarded_popup_title" = "Conexão redirecionada";
+
+/* Under maintenance alert */
+"_server_under_maintenance" = "O servidor está em manutenção";
+
+/* macOS: plan upgrade required alert */
+"_upgrade_plan_to_access_server" = "Lamentamos, mas este servidor não está disponível no seu plano de assinatura. Se você quiser acessar mais servidores, considere a possibilidade de fazer um upgrade em sua assinatura.";
+
+/* Under maintenance alert */
+"_all_servers_in_country_under_maintenance" = "Todos os servidores neste país estão em manutenção. Conecte-se a outro país.";
+
+"_all_servers_in_city_under_maintenance" = "Todos os servidores nesta cidade estão em manutenção. Conecte-se a outra cidade.";
+
+"_all_servers_in_state_under_maintenance" = "Todos os servidores neste estado estão em manutenção. Conecte-se a outro estado.";
+
+"_all_servers_in_gateway_under_maintenance" = "Todos os servidores neste gateway estão em manutenção.";
+
+"_unsecure_wifi" = "Conexão WiFi insegura detectada";
+
+"_unsecure_wifi_learn_more" = "Saiba mais";
+
+"_unsecure_wifi_title" = "Wi-Fi inseguro detectado";
+
+"_maintenance_on_server_detected_title" = "O servidor da VPN está em manutenção";
+
+"_maintenance_on_server_detected_subtitle" = "O servidor que você está conectado está em manutenção";
+
+"_maintenance_on_server_detected_description" = "Reconectando você ao servidor mais rápido disponível.";
+
+/* MacOS: Body of alert shown when user changed some settings and connection has to be re-established */
+"_reconnect_on_settings_change_body" = "Sua conexão precisa ser reiniciada para aplicar esta modificação.";
+
+/* Under maintenance alert */
+"_country_servers_under_maintenance" = "Os servidores em %@ estão em manutenção";
+
+/* Under maintenance alert */
+"_all_servers_in_profile_under_maintenance" = "Servidor(es) do perfil estão em manutenção";
+
+/* Under maintenance alert */
+"_all_servers_under_maintenance" = "Todos os servidores estão em manutenção. Isto normalmente significa que existem dificuldades técnicas na parte do Proton VPN ou a sua rede é limitada.";
+
+"_p2p_forwarded_popup_body" = "Sua conexão foi redirecionada automaticamente para outro servidor porque alguns servidores não suportam o tráfego P2P. Isso pode reduzir a velocidade da sua conexão. Use servidores com o ícone P2P para evitar o reencaminhamento.";
+
+"_p2p_forwarded_popup_body_p1" = "Sua conexão foi redirecionada automaticamente para outro servidor porque alguns servidores não suportam o tráfego P2P. Isso pode reduzir a velocidade da sua conexão. Use servidores com o";
+
+"_p2p_forwarded_popup_body_p2" = "o ícone para evitar o reencaminhamento do tráfego.";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_title" = "Erro de conexão";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_body" = "Seu dispositivo não conseguiu encerrar a sessão da VPN anterior. Você precisará reiniciar seu dispositivo antes de estabelecer uma nova conexão VPN.";
+
+"_update_required" = "Atualização necessária";
+
+"_update_required_no_longer_supported" = "Esta versão do Proton VPN não é mais suportada. Atualizeo aplicativo para continuar usando.";
+
+/* Secondary button title in the App update required alert  */
+"_update_required_support" = "Contatar o suporte";
+
+/* Primary button title in the App update required alert  */
+"_update_required_update" = "Atualizar";
+
+"_invalid_refresh_token_please_login" = "Já passou um pouco desde a última vez que você usou o aplicativo Proton VPN. Faça o login novamente.";
+
+"_error_mitm_title" = "Conexão não segura";
+
+"_error_mitm_description" = "Não foi possível validar o certificado TLS ao tentar conectar com a API do Proton VPN. Sua conexão com a internet pode estar sendo monitorada. Para manter seus dados seguros, estamos impedindo que o aplicativo acesse a API do Proton VPN.\nPara iniciar sessão ou acessar sua conta, troque para uma nova rede e tente conectar-se novamente.";
+
+"_error_mitm_vpn_description" = "Não foi possível validar o certificado TLS ao tentar conectar com o servidor VPN. Sua conexão com a internet pode estar sendo monitorada. Para manter seus dados seguros, estamos impedindo que o aplicativo acesse este servidor VPN.\n Selecione outro servidor.";
+
+/* Internal error message when there is a problem with initializing tls and connection cannot be established. */
+"_error_tls_initialisation" = "Erro de inicialização TLS";
+
+/* Internal error message when there is a problem with server certificate and connection cannot be established. */
+"_error_tls_server_verification" = "Não foi possível verificar o certificado do servidor.";
+
+/* Mac: neagent help screen. The numbers refer to a text field and button in an image displayed above this text. Final string with filled in variables looks like this: "You may be asked to provide your computer account password\nto connect to the Proton VPN service. If this request appears,\nenter your Mac password (1) and click ‘Always Allow’ (2)." */
+"_neagent_description" = "Você pode ser solicitado a fornecer sua %@\npara conectar ao serviço do Proton VPN. Se esta solicitação aparecer,\ndigite sua %@ %@ e clique em '%@' %@.";
+
+/* Mac: neagent help screen */
+"_neagent_password" = "senha da conta do computador";
+
+/* Mac: neagent help screen */
+"_mac_password" = "Senha do Mac";
+
+/* Mac: neagent help screen */
+"_neagent_first_step" = "(1)";
+
+/* Mac: neagent help screen name of the Always Allow button the user needs to press in the macOS system dialog asking for account password */
+"_neagent_always_allow" = "Sempre permitir";
+
+/* Mac: neagent help screen */
+"_neagent_second_step" = "(2)";
+
+/* If the app cannot upgrade the user's plan and they must go to the website to upgrade it. Plan upgrade unavailable alert */
+"_upgrade_unavailable_title" = "Upgrade indisponível no app";
+
+/* Plan upgrade unavailable alert */
+"_upgrade_unavailable_body" = "Não é possível fazer upgrade sua assinatura do Proton VPN a partir do aplicativo. Visite account.protonvpn.com para atualizar.";
+
+/* Plan upgrade unavailable alert, with an attached reason. */
+"_upgrade_unavailable_on_testflight" = "Não é possível fazer upgrade sua assinatura do Proton VPN a partir do aplicativo TestFlight. Visite account.protonvpn.com para atualizar.";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_title" = "Limpar cache do aplicativo";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_body" = "Todos os dados do Proton VPN serão excluídos e o aplicativo será encerrado. Você tem certeza que deseja continuar?";
+
+/* iOS: login-screen kill-switch banner action; macOS: killswitch blocking alert button */
+"_kill_switch_disable" = "Desativar";
+
+/* iOS and macOS: Enable kill switch on badly-routed networks */
+"_kill_switch_enable" = "Ativar Kill Switch";
+
+/* MacOS: Settings screen title */
+"_preferences" = "Preferências";
+
+/* iOS: Settings screen title and tab title */
+"_settings" = "Configurações";
+
+/* Account tab button in settings window (MacOS and in several modals (both MacOS and iOS */
+"_account" = "Conta";
+
+/* Alert title for account deletion error */
+"_account_deletion_error" = "Erro";
+
+/* iOS: Message explaining that deleting account closes the VPN connection */
+"_account_deletion_connection_warning" = "A exclusão da conta irá finalizar sua sessão VPN.";
+
+/* MacOS: General tab in setting window */
+"_general" = "Geral";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_type" = "Tipo da conta";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_plan" = "Plano da conta";
+
+"_manage_subscription_on_web" = "Gerencie sua assinatura na página da internet";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_kill_switch" = "Kill switch";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn on */
+"_kill_switch_status_on" = "Kill switch ativado";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn off */
+"_kill_switch_status_off" = "Kill switch está desativado";
+
+/* MacOS: Settings -> Connection. Kill switch functionality description. */
+"_kill_switch_tooltip" = "Bloqueia todo o tráfego de rede quando o túnel VPN é perdido.";
+
+/* iOS: Kill switch settings - header description above the Off/Standard/Advanced options */
+"_kill_switch_header_description" = "Protege seu endereço IP desconectando você da Internet caso você perca sua conexão VPN.";
+
+/* iOS: Kill switch settings - "Off" option title */
+"_kill_switch_mode_off" = "Desativada";
+
+/* iOS: Kill switch settings - "Standard" option title */
+"_kill_switch_mode_standard" = "Padrão";
+
+/* iOS: Kill switch settings - "Advanced" option title */
+"_kill_switch_mode_advanced" = "Avançado";
+
+/* iOS: Kill switch status message when KS isn't protecting a dropped connection (Off, or Standard while disconnected) */
+"_kill_switch_status_exposed" = "Seu endereço IP pode ser exposto se a sua conexão de VPN cair.";
+
+/* iOS: Kill switch settings - status message under the options when Standard is selected and VPN is connected */
+"_kill_switch_status_standard" = "Se a conexão da VPN cair, a conexão com a Internet será interrompida até que a VPN seja restaurada";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): blocks all non-VPN traffic */
+"_kill_switch_status_advanced_blocks_all" = "Bloqueia todo o acesso à Internet quando você não está conectado ao Proton VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): applies even on intentional disconnect */
+"_kill_switch_status_advanced_applies" = "O kill switch avançado se aplica mesmo se você se desconectar intencionalmente da VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN disconnected): internet disabled to protect IP */
+"_kill_switch_status_advanced_disables_internet" = "O kill switch avançado desativa sua internet para proteger seu endereço IP enquanto você não está conectado ao Proton VPN";
+
+/* iOS: Kill switch confirmation - title when enabling Standard from Off */
+"_kill_switch_enable_standard_title" = "Ativar kill switch?";
+
+/* iOS: Kill switch confirmation - title when enabling Advanced from Off */
+"_kill_switch_enable_advanced_title" = "Ativar o Kill switch avançado?";
+
+/* iOS: Kill switch confirmation - title when switching from Standard to Advanced */
+"_kill_switch_switch_advanced_title" = "Alternar para o Kill switch avançado?";
+
+/* macOS: Kill switch popover - "Standard" option row label */
+"_kill_switch_option_standard" = "Kill switch padrão";
+
+/* macOS: Kill switch popover - "Advanced" option row label */
+"_kill_switch_option_advanced" = "Kill switch avançado";
+
+/* macOS: Kill switch popover - explanation shown with the disabled "Advanced" option while the selected protocol (IKEv2) cannot support it */
+"_kill_switch_advanced_unavailable_protocol_description" = "This setting is not available for the protocol you have selected. Please choose another protocol to use Advanced Kill Switch.";
+
+/* macOS: Kill switch confirmation - bullet: enabling KS disables split tunneling (macOS only) */
+"_kill_switch_bullet_split_tunneling" = "Isso desativará o tunelamento dividido";
+
+/* iOS: Kill switch confirmation - bullet: Advanced blocking persists */
+"_kill_switch_bullet_advanced_persists" = "A internet permanece bloqueada mesmo após reinicializações e desconexões intencionais, até que você a desligue";
+
+/* iOS: Kill switch confirmation - bullet: how to get back online with Advanced */
+"_kill_switch_bullet_advanced_recover" = "Para voltar a ficar on-line, conecte-se à VPN ou desative o kill switch avançado";
+
+/* iOS: Kill switch confirmation - bullet: KS activates on the next connection (deferred activation, both modes) */
+"_kill_switch_bullet_deferred" = "Entrará em vigor na próxima vez que você se conectar à VPN";
+
+/* iOS: Kill switch confirmation - primary button to enable */
+"_kill_switch_confirm_enable" = "Ativar";
+
+/* iOS: Kill switch confirmation - primary button to switch to advanced */
+"_kill_switch_confirm_switch" = "Alternar";
+
+/* iOS: Warning shown before disconnecting / signing out while Advanced kill switch is active */
+"_kill_switch_advanced_disconnect_warning" = "O kill switch avançado está ativado. Ao continuar, você perderá a conexão de Internet.";
+
+/* iOS: Home map overlay title while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_title" = "O Kill switch avançado foi ativado.";
+
+/* iOS: Persistent home banner message while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_message" = "Conecte-se à VPN para restaurar sua conexão com a internet.";
+
+/* iOS: Login screen banner shown while Advanced kill switch is blocking internet */
+"_kill_switch_login_blocking" = "O kill switch avançado está bloqueando sua conexão com a internet.";
+
+/* iOS: Confirmation banner shown after disabling kill switch from the login screen */
+"_kill_switch_disabled_confirmation" = "Kill switch está desativado.";
+
+/* iOS: Body of the alert shown when a user tries to sign in / sign up / continue as guest while Advanced kill switch is blocking */
+"_kill_switch_turn_off_to_get_online" = "Para voltar a ficar on-line, você precisa desativar o kill switch.";
+
+/* iOS: Primary button of the kill-switch-blocking alert; turns the kill switch off */
+"_kill_switch_turn_off" = "Desativar kill switch";
+
+/* iOS: Sign-out confirmation title while Advanced kill switch is active (%@ is the username) */
+"_kill_switch_logout_advanced_title" = "Encerrar sessão de %@?";
+
+/* iOS: Sign-out confirmation body while Advanced kill switch is active */
+"_kill_switch_logout_advanced_body" = "You'll be disconnected from VPN.\nAdvanced kill switch is enabled. If you continue, you will be disconnected from the internet.";
+
+/* iOS: Title of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_title" = "Kill switch could not stay active";
+
+/* iOS: Body of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_body" = "You've been signed out, but the kill switch couldn't be kept active, so your device may be exposed. Open Proton VPN and connect again to stay protected.";
+
+/* macOS: title of the confirmation shown when disconnecting with Advanced kill switch active */
+"_kill_switch_disconnect_advanced_title" = "Desconectar da VPN?";
+
+/* macOS: title of the quit confirmation shown while a VPN session is active */
+"_kill_switch_quit_title" = "Sair do Proton VPN?";
+
+/* macOS: quit confirmation body (Standard / non-advanced kill switch) */
+"_kill_switch_disconnected_from_vpn" = "Você será desconectado da VPN.";
+
+/* MacOS: Settings -> Port forwarding: name of field. */
+"_port_forwarding" = "Redirecionamento de porta";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn on */
+"_port_forwarding_status_on" = "Encaminhamento de portas ativado";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn off */
+"_port_forwarding_status_off" = "Encaminhamento de porta desligado";
+
+/* iOS Settings: toggle name */
+"_always_on_vpn" = "VPN sempre ligada";
+
+/* iOS Settinsg screen: always-on description under the switch */
+"_always_on_vpn_tooltip_ios" = "A VPN sempre ativa restaura a conexão VPN de forma rápida e automática. Para sua segurança, este recurso está sempre ligado.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_auto_connect" = "Conexão automática";
+
+/* MacOS: Settings -> Connection: description. */
+"_auto_connect_tooltip" = "Na inicialização do aplicativo, você será conectado ao perfil selecionado";
+
+/* MacOS: Settings -> Connection: description. */
+"_quick_connect_tooltip" = "O botão de conexão rápida irá conecta você ao perfil selecionado";
+
+/* MacOS: Settings -> General: name of field. */
+"_start_minimized" = "Iniciar minimizado";
+
+/* MacOS: Settings -> General: name of field. */
+"_system_notifications" = "Notificações do sistema";
+
+/* MacOS: Settings -> General: name of field. */
+"_early_access" = "Acesso antecipado";
+
+/* MacOS: Settings -> General: description. */
+"_early_access_tooltip" = "Seja o primeiro a receber as últimas atualizações. Lembre-se de que as versões de acesso antecipado podem ser menos estáveis.";
+
+/* MacOS: Settings -> General: name of field. */
+"_unprotected_network" = "Notificar redes desprotegidas";
+
+/* MacOS: Settings -> General: description */
+"_unprotected_network_tooltip" = "Receba uma notificação quando o Proton VPN detectar que você está conectado a uma rede desprotegida.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_dns_leak_protection" = "Proteção de vazamento DNS";
+
+/* MacOS: Settings -> Connection: description. */
+"_dns_leak_protection_tooltip" = "Prevenir o vazamento de detalhes de consultas DNS por terceiros. Sempre ativo.";
+
+/* MacOS: Settings -> Port forwarding notifications */
+"_settings_port_forwarding_notifications_title" = "Notificações de encaminhamento de porta";
+
+/* MacOS: Settings -> Port forwarding notifications settings explained */
+"_settings_port_forwarding_notifications_info" = "Seja notificado quando o número ativo da sua porta for alterado.";
+
+/* iOS Settings: table section cell */
+"_security_keys" = "Chaves de segurança";
+
+/* iOS Settings: table section header */
+"_security_options" = "Opções de segurança";
+
+/* iOS Settings -> Connection: name of field. */
+"_subscription_plan" = "Plano de assinatura";
+
+/* iOS plan selection: header */
+"_choose_plan" = "Escolher assinatura";
+
+"_protocol" = "Protocolo";
+
+/* iOS Settings -> Protocol: screen title */
+"_vpn_protocol" = "Protocolo da VPN";
+
+"_openvpn" = "OpenVPN";
+
+/* iOS Settings -> Protocol: IKEv2 option */
+"_ikev2" = "IKEv2";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: TCP option */
+"_tcp" = "TCP";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: UDP option */
+"_udp" = "UDP";
+
+/* iOS Settings -> Protocol -> WireGuard: TLS option */
+"_tls" = "TLS";
+
+/* iOS Settings -> Protocol: WireGuard option */
+"_wireguard" = "WireGuard";
+
+/* Settings -> Protocol: WireGuard TLS Option called "Stealth". Should not be translated. */
+"_wireguard_tls" = "Proton Stealth";
+
+/* MacOS menu item; iOS setting screen item */
+"_view_logs" = "Visualizar registros";
+
+/* iOS logs screen title */
+"_logs" = "Registros";
+
+/* iOS Settings: applications logs row */
+"_application_logs" = "Registros do aplicativo";
+
+/* iOS Settings: WireGuard logs row */
+"_wireguard_logs" = "Logs do WireGuard";
+
+/* iOS Settings: ProTUN logs row */
+"_protun_logs" = "Registros do ProTUN";
+
+/* iOS Settings: Troubleshooting logs row */
+"_create_troubleshooting_file" = "Criar um arquivo de solução de problemas";
+
+/* Report bug screen title; iOS settings screen: item; */
+"_report_bug" = "Reportar um problema";
+
+"_allow_lan_title" = "Permitir conexões LAN";
+
+/* Description of the Allow LAN connections feature */
+"_allow_lan_info" = "Connect to devices on your local network (such as your printer or NAS drive) when the kill switch is active.";
+
+"_allow_lan_note" = "Observe que sua conexão precisa ser reiniciada para aplicar esta mudança";
+
+/* Title of alert shown if user tries to enable KillSwitch when Allow LAN or split tunneling is on */
+"_turn_ks_on_title" = "Ativar kill switch?";
+
+/* [mac] Description text of alert shown if user tries to enable KillSwitch when split tunneling is on */
+"_turn_ks_on_description_macos_st_conflict" = "• Isso desativará o tunelamento dividido";
+
+/* Title of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_title" = "Ativar tunelamento dividido?";
+
+/* Description text of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_description" = "Isso desativará o kill switch.";
+
+/* Title of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_title" = "Não foi possível habilitar o tunelamento dividido.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_description" = "O tunelamento dividido não é compatível com o protocolo IKEv2.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_profile_alert_description" = "O tunelamento dividido não é compatível com o protocolo IKEv2. Para usar o tunelamento dividido, altere o protocolo do seu perfil ou desconecte-se dele.";
+
+/* Description of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_description" = "Tunelamento dividido não é compatível com o protocolo do seu perfil (IKEv2). Conectar irá desativar o tunelamento dividido. Saiba mais";
+
+/* The text inside the IKEv2 & Split Tunneling conflict alert. It will be displayed as a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_link" = "Saiba mais";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_alert_title" = "Conectar com o protocolo IKEv2?";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_name_alert_title" = "Conectar a %@?";
+
+/* %@ is a plan name e.g. Get Plus Plan */
+"_get_plan" = "Obter plano %@";
+
+/* Account plan description */
+"_free_countries" = "3 países";
+
+/* Account plan description */
+"_all_countries" = "Mais de 60 países";
+
+/* %@ is a speed description e.g. Speed: Highest */
+"_speed" = "Velocidade %@";
+
+/* Value of speed in _speed */
+"_medium" = "Média";
+
+/* Value of speed in _speed */
+"_high" = "Alta";
+
+/* Value of speed in _speed */
+"_highest" = "Máxima";
+
+/* Features of account plan */
+"_plus_plan_features" = "Servidores Plus\nSecure Core\nServidores Tor";
+
+/* Used instead of price for free plans. */
+"_free" = "Gratuito";
+
+/* Alert message during In App Purchase */
+"_do_you_want_to_activate_subscription_for" = "Deseja ativar o plano adquirido para ";
+
+/* Label in Plan information */
+"_most_popular" = "Mais popular";
+
+/* Button in plan selection */
+"_select_plan" = "Selecionar plano";
+
+/* Plan information */
+"_advanced_features" = "+ Recursos avançados";
+
+/* Plan information */
+"_adblocker_netshield_feature" = "Bloqueador de anúncios (NetShield)";
+
+/* Text description in plan selection screen */
+"_plans_footer" = "Após confirmar a compra de um plano pago, a sua conta iTunes será cobrada o valor apresentado, que inclui o plano de serviço, e a taxa de compra no aplicativo da Apple (a Apple cobra uma taxa de aproximadamente 30% sobre as compras feitas através do seu iPhone/iPad). Após a realização da compra, você será automaticamente atualizado para o plano selecionado pelo período de 1 ano, e após esse período você poderá renovar ou cancelar, seja online ou através de nosso aplicativo iOS.";
+
+/* Per year. Appended to plan price. */
+"_per_year" = " / ano";
+
+/* Per month. Appended to plan price. */
+"_per_month" = " / mês";
+
+/* Text, that appears next to a subscription payment option which is only valid for web purchase. */
+"_web_only_feature" = "Apenas na web";
+
+/* %@1 is the next payment date; %@2 the price per %@3 from that date, i.e., $11.99 / mo. %@3 is either `_per_month` or `_per_year`. */
+"_introductory_price_footer" = "Oferta de boas-vindas. Renovação automática em %1$@ às %2$@%3$@.";
+
+/* iOS plan feature */
+"_feature_server_count" = "Conecte-se aos servidores em";
+
+/* iOS plan feature */
+"_feature_speed" = "Velocidade";
+
+/* iOS plan feature */
+"_feature_connections" = "Conexões VPN simultâneas";
+
+/* iOS plan feature */
+"_feature_secure_streaming" = "Streaming seguro";
+
+/* iOS plan feature */
+"_feature_tor" = "Tor com VPN";
+
+/* iOS plan feature */
+"_feature_secure_core" = "Secure Core";
+
+/* MacOS welcome screen: title */
+"_welcome_title" = "BOAS-VINDAS A BORDO";
+
+"_no_thanks" = "Não, obrigado";
+
+"_welcome_description" = "Obrigado por usar o Proton VPN";
+
+/* Plus word that is put inside `enjoyForFree` translation instead of %@ */
+"_plus" = "Plus";
+
+/* MacOS: Used ir trial welcome and trial expired screens */
+"_p2p_servers" = "Servidores P2P";
+
+"_5_connections" = "5 conexões";
+
+/* Mac: Used in several Trial screens */
+"_multiple_countries" = "Vários países";
+
+/* MAC: is inserted into _free_trial_expired_title insteadof %@ */
+"_expired" = "EXPIRADO";
+
+/* %@ is always 'EXPIRED' e.g. YOUR FREE TRIAL EXPIRED */
+"_free_trial_expired_title" = "Sua avaliação gratuita %@";
+
+/* %@ is always 'Proton VPN Plus' e.g. Your account has been downgraded to Proton VPN Free.\nHere's what you will miss from Proton VPN Plus: A list of Plus plan-only features follows this text */
+"_free_trial_expired_description" = "Sua conta foi rebaixada para o Proton VPN Free.\nVeja aqui o que você vai perder do %@:";
+
+/* Cancel button in trial modals used in both iOS and MacOS */
+"_maybe_later" = "Talvez mais tarde";
+
+/* Upgrade button in trial modals used in both iOS and MacOS */
+"_upgrade_now" = "Fazer upgrade agora";
+
+/* MacOS: Button in Upgrade screen */
+"_upgrade_my_plan" = "Fazer upgrade";
+
+/* MacOS: \Trial about to expire\ screen title */
+"_free_trial_about_to_expire_title" = "Sua avaliação gratuita está prestes a expirar!";
+
+/* %@ is always 'Proton VPN Plus' e.g. Upgrade to Proton VPN Plus and continue enjoying these features: I list of Plus plan-only features follows this text */
+"_free_trial_about_to_expire_description" = "Faça upgrade para %@ e continue a desfrutar desses recursos:";
+
+"_5_connections_description" = "Conecte até 5 dispositivos\nat ao mesmo tempo";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_core_description" = "Servidores ultra seguros\nhospedado por nós";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_title" = "Vários servidores";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_description" = "Centenas de servidores\nao redor do mundo";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_title" = "Streaming seguro";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_description" = "Streaming seguro para os seus\nconteúdos favoritos";
+
+/* iOS: Table header in settings screen */
+"_extensions" = "Extensões";
+
+/* iOS: 1. Menu point in settings screen. 2. Widget description screen title. */
+"_widget" = "Widget";
+
+/* Menu point in settings screen */
+"_usage_statistics" = "Estatísticas de uso";
+
+/* iOS widget: text for not-logged-in user */
+"_log_in_to_use_widget" = "Inicie a sessão para começar";
+
+"_vpnstatus_not_loggedin" = "Você não está iniciado sessão no Proton VPN. Abra o aplicativo Proton VPN e inicie a sessão.";
+
+/* Bug report attachments */
+"_report_attachments" = "Anexos";
+
+/* iOS bug report: header before logs description */
+"_report_logs" = "Registros da VPN";
+
+/* iOS bug report: description of log selection switch */
+"_report_logs_description" = "Ao ativar isso, você adicionará os registros da VPN do lado do cliente neste relatório";
+
+/* iOS bug report: Title before report bug form */
+"_report_report" = "Mensagem";
+
+/* iOS bug report: Placeholder for email form field */
+"_report_placeholder_email" = "E-mail de contato";
+
+/* Bug report: Placeholder for text form field */
+"_report_placeholder_message" = "Sua mensagem...";
+
+/* Bug report: Send report button text */
+"_report_send" = "Enviar relatório";
+
+/* Bug report: Success message after report was sent */
+"_report_success" = "Nós lhe agradecemos por seu relatório.";
+
+/* Mac bug report: email field label */
+"_report_field_email" = "E-mail:";
+
+/* Mac bug report: feedback field label */
+"_report_field_feedback" = "O que aconteceu de errado?";
+
+/* Mac bug report: steps field label */
+"_report_field_steps" = "Quais são exatamente os passos que você realizou?";
+
+/* Mag bug report: textfields placeholder */
+"_report_field_placeholder" = "Começe a digitar...";
+
+/* Mag bug report: attach logs checkbox */
+"_report_attachments_checkbox" = "Incluir registros do aplicativo e detalhes do sistema";
+
+/* Main mac app menu item */
+"_menu_about" = "Sobre o Proton VPN";
+
+/* Main mac app menu item */
+"_menu_check_updates" = "Verificar atualizações...";
+
+/* Main mac app menu item */
+"_menu_preferences" = "Preferências";
+
+/* Main mac app menu item */
+"_menu_hide_self" = "Ocultar Proton VPN";
+
+/* Main mac app menu item */
+"_menu_hide_others" = "Ocultar outros";
+
+/* Main mac app menu item */
+"_menu_show_all" = "Mostrar todos";
+
+/* Main mac app menu item */
+"_menu_logout" = "Encerrar sessão";
+
+/* Main mac app menu item */
+"_menu_quit" = "Sair do Proton VPN";
+
+/* Main mac app menu item */
+"_menu_window" = "Janela";
+
+/* Main mac app menu item */
+"_menu_minimize" = "Minimizar";
+
+"_subscription_will_expire" = "O plano atual irá expirar em %@.";
+
+"_subscription_will_renew" = "O plano atual será automaticamente renovado em %@.";
+
+"_subscription_description" = "Você pode comprar mais créditos para estender automaticamente o seu plano atual. No final do período da sua assinatura, estes créditos serão aplicados para prolongar o seu plano.";
+
+"_subscription_button" = "Estender o plano por 1 ano \n%@.";
+
+"_subscription_extended_success" = "Você comprou créditos para estender o seu plano atual.";
+
+/* Button on alert after a problem with internet connection */
+"_ne_troubleshoot" = "Resolução de problemas";
+
+/* Title of connection troubleshooting screen */
+"_troubleshoot_title" = "Solução de problemas";
+
+"_troubleshooting_file" = "Arquivo de solução de problemas";
+
+"_troubleshoot_item_alt_title" = "Permitir redirecionamento alternativo";
+
+"_troubleshoot_item_alt_description" = "Caso os sites da Proton sejam bloqueados, essa configuração permite que o aplicativo tente um roteamento de rede alternativo para se conectar ao Proton, o que pode ser útil para contornar firewalls ou problemas de rede. Recomendamos manter essa configuração ativada para maior confiabilidade. \nSaiba mais";
+
+"_troubleshoot_item_alt_link1" = "Saiba mais";
+
+"_troubleshoot_item_nointernet_title" = "Sem conexão com a internet";
+
+"_troubleshoot_item_nointernet_description" = "Verifique se sua conexão com à internet esteja funcionando corretamente.";
+
+"_troubleshoot_item_isp_title" = "Problema no provedor de serviços internet (ISP)";
+
+"_troubleshoot_item_isp_description" = "Tente conectar ao Proton a partir de uma rede diferente (ou Tor).";
+
+"_troubleshoot_item_isp_link1" = "Tor";
+
+"_troubleshoot_item_gov_title" = "Bloqueio governamental";
+
+"_troubleshoot_item_gov_description" = "Seu país pode estar bloqueando o acesso ao Proton. Tente usar o Tor para acessar o Proton.";
+
+"_troubleshoot_item_gov_link1" = "Tor";
+
+"_troubleshoot_item_antivirus_title" = "Interferência do antivírus";
+
+"_troubleshoot_item_antivirus_description" = "Desative ou remova temporariamente o seu software antivírus.";
+
+"_troubleshoot_item_proxy_title" = "Interferência de Proxy/Firewall";
+
+"_troubleshoot_item_proxy_description" = "Desative quaisquer proxies ou firewalls, ou entre em contato com o administrador da sua rede.";
+
+"_troubleshoot_item_proton_title" = "A Proton está indisponível";
+
+"_troubleshoot_item_proton_description" = "Verifique o status da Proton em nosso sistema.";
+
+"_troubleshoot_item_proton_link1" = "Status da Proton";
+
+"_troubleshoot_item_other_title" = "Ainda não encontrei uma solução";
+
+"_troubleshoot_item_other_description" = "Entre em contato conosco através de nosso formulário de suporte, e-mail (%@), ou Twitter.";
+
+"_troubleshoot_item_other_link1" = "formulário de suporte";
+
+"_troubleshoot_item_other_link2" = "e-mail";
+
+"_troubleshoot_item_other_link3" = "Twitter";
+
+/* Netshield statistics, the text for the count of bytes of data saved. Text appears in vertical orientation, so we need the next line symbol (\n). This can be a 3 words max text, each separated by \n. This will be preceded by the amount of data. Examples are "1 MB data saved", "56.9 GB data saved" */
+"_netshield_stats_data_saved" = "Dados\neconomizados";
+
+/* Settings -> Netshield, Status -> NetShield: Long description of the feature, displayed below netshield levels for premium users. Contains a link to https://protonvpn.com/support/netshield */
+"_netshield_feature_description" = "Proteja-se contra anúncios, malware e rastreadores em sites e aplicativos. Se os sites não carregarem, tente desativar o NetShield.\nSaiba mais";
+
+/* Link with more info in the NetShield Feature description */
+"_netshield_feature_description_alt_link" = "Saiba mais";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_upsell_title" = "Navegue sem anúncios com o NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_upsell_subtitle" = "Bloqueia anúncios, rastreadores e malware em sites e aplicativos";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_business_upsell_title" = "Bloqueie anúncios com NetShield";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_business_upsell_subtitle" = "Quando você fazer upgrade para a VPN Business";
+
+/* Settings -> Netshield: name of field. */
+"_netshield_title" = "NetShield";
+
+"_netshield_title_tooltip" = "Bloquear anúncios, rastreadores e malware";
+
+/* Settings -> Netshield, Status -> NetShield: Off */
+"_netshield_off" = "Desativado";
+
+/* Status -> Netshield: On */
+"_netshield_on" = "Ativado";
+
+/* Settings -> Netshield: Block malware */
+"_netshield_level1" = "Bloqueio de malware";
+
+/* Settings -> Netshield: Block malware, ads, trackers */
+"_netshield_level2" = "Bloquear malware, anúncios e rastreadores";
+
+/* Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_netshield_level3" = "Bloqueie anúncios, rastreadores, malware e conteúdo adulto";
+
+"_netshield_alert_reconnect_description_on" = "Sua conexão será reiniciada para alterar o modo NetShield.\nObs.: Se alguns sites não carregarem, tente desativar o NetShield.";
+
+"_netshield_alert_reconnect_description_off" = "Sua conexão será reiniciada para alterar o modo NetShield.";
+
+"_netshield_alert_upgrade_description" = "NetShield aumenta sua privacidade ao bloquear anúncios e rastreadores.";
+
+/* Netshield section title in iOS connection screen */
+"_netshield_section_title" = "Bloqueador de anúncios e malware";
+
+/* Title of the screen with news and offers. */
+"_news_title" = "Notícias";
+
+/* Text appears in the welcome offer banner. Indicates the time left before offer expires. Examples: "Ending in 34 minutes", "Ending in 4 days", "Ending in 1 hour" */
+"_offer_ending_" = "Termina %@";
+
+/* Text appears in main view with the assigned port */
+"_pf_active_port_status" = "Porta ativa:";
+
+/* Text appears in port forwarding view with the assigned port */
+"_pf_active_port_number" = "Número de porta ativo";
+
+/* Text appears as hint when hovering mouse over the assigned port number */
+"_pf_copy_port_number" = "Copiar número da porta";
+
+/* Text appears as popup after copy action */
+"_pf_copied" = "Copiado";
+
+/* Text appears in port forwarding view during loading */
+"_pf_loading" = "Carregando...";
+
+/* Text appears under active port number indicating relative date */
+"_pf_updated" = "Última atualização: %@";
+
+/* Text appears in port forwarding view when any error is present */
+"_pf_error" = "Indisponível";
+
+"_quick_settings_title" = "Configurações rápidas";
+
+"_quick_settings_secureCore_description" = "Encaminhe os seus dados mais sensíveis através dos nossos servidores mais seguros em países amigos da privacidade.";
+
+"_quick_settings_netShield_description" = "Navegue pela internet sem anúncios e malware.";
+
+"_quick_settings_killSwitch_description" = "Desativa a internet caso a conexão VPN seja interrompida, para evitar o vazamento acidental do IP. Seu IP pode ficar visível por um instante ao trocar de servidor.";
+
+/* Text for Port forwarding quick setting in the app */
+"_quick_settings_portForwarding_description" = "Melhora as velocidades de torrent e jogos, permitindo conexões P2P diretas através de uma porta designada.";
+
+"_quick_settings_secureCore_note" = "O Secure Core pode reduzir a velocidade da VPN";
+
+"_quick_settings_netShield_note" = "Se os sites não carregarem, tente desativar o NetShield";
+
+"_quick_settings_killSwitch_note" = "Se você não conseguir se conectar a dispositivos na sua rede local, tente ativar as conexões LAN em Configurações.";
+
+"_quick_settings_portForwarding_note" = "Insira o número da porta ativa em seu aplicativo BitTorrent para melhorar suas velocidades de P2P";
+
+"_quick_settings_portForwarding_warningNote" = "Conecte-se a um servidor P2P para melhorar as velocidades de torrent.";
+
+"_quick_settings_portForwarding_errorNote" = "Não é possível recuperar o número ativo da porta. Reinicie sua conexão e tente novamente.";
+
+"_quick_settings_get_plus" = "Obter Plus";
+
+"_applying_settings_" = "Aplicando configurações";
+
+"_reestablish_vpn_connection_" = "Restabelecendo conexão com á VPN.";
+
+"_ip_will_not_be_exposed" = "Seu IP não será exposto.";
+
+"_cancel_reconnection" = "Isto irá cancelar qualquer tentativa de reconexão e mantê-lo desconectado";
+
+/* Quick Settings -> Netshield: Don't block */
+"_quick_settings_netshield_option_off" = "Não bloquear";
+
+/* Quick Settings -> Netshield: Block malware only */
+"_quick_settings_netshield_option_level1" = "Bloquear apenas malware";
+
+/* Quick Settings -> Netshield: Block malware, ads, & trackers */
+"_quick_settings_netshield_option_level2" = "Bloquear malware, anúncios e rastreadores";
+
+/* Quick Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_quick_settings_netshield_option_level3" = "Bloqueie anúncios, rastreadores, malware e conteúdo adulto";
+
+"_upgrade_required_securecore_description" = "O Secure Core está disponível no plano Plus. Faça agora o upgrade para direcionar o tráfego através dos nossos servidores mais seguros em países amigos da privacidade.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection_header" = "Kill switch está protegendo seu IP";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection" = "Sua conexão com a Internet será retomada assim que o ProtonVPN se reconectar a um servidor.\nPara usar a Internet sem VPN e proteção kill switch, cancele a reconexão com o servidor.";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold1" = "sem";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold2" = "Proteção de kill switch";
+
+/* MacOS: connection screen - cancel button */
+"_kill_switch_reconnection_cancel" = "Cancelar reconexão";
+
+/* Title for Smart Protocol in Settings */
+"_smart_protocol_title" = "Smart Protocol";
+
+/* Shortened title for Smart Protocol on Settings configuration */
+"_smart_title" = "Smart";
+
+/* Description for Smart Protocol in Settings */
+"_smart_protocol_description" = "Ative o Smart Protocol para usar automaticamente o protocolo e a porta que oferecem a melhor conectividade.";
+
+/* Title for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_title" = "Reconexão requerida";
+
+/* Body for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_body" = "Sua conexão será reiniciada para alterar o modo protocolo inteligente.";
+
+"_sysex_tutorial_title_setup" = "Configurar Proton VPN";
+
+"_sysex_tutorial_title_enable" = "Ativar extensões do sistema para continuar";
+
+"_sysex_tutorial_title_enable_proton" = "Ativar extensões do sistema do Proton VPN";
+
+"_sysex_tutorial_how_to_enable" = "Como ativar extensões";
+
+"_sysex_tutorial_subtitle_app" = "Para usar o Proton VPN, você precisa ativar as seguintes extensões do sistema no seu Mac:";
+
+"_sysex_tutorial_subtitle_st" = "Para usar o tunelamento dividido, você precisa ativar as seguintes extensões de sistema no seu Mac:";
+
+"_sysex_tutorial_subtitle_wg" = "Para usar o WireGuard, você precisa ativar as seguintes extensões do sistema no seu Mac:";
+
+"_sysex_tutorial_subtitle_features" = "Para usar certos recursos da VPN (e a maioria dos protocolos), você precisa ter as extensões de sistema do Proton VPN ativadas no seu Mac.";
+
+"_sysex_tutorial_step_click_open" = "Clique em **Abrir Extensões de Rede.**";
+
+"_sysex_tutorial_step_click_security" = "Clique em **Abrir Configurações do Sistema**, depois vá para **Privacidade e Segurança → Segurança.**";
+
+"_sysex_tutorial_step_click_allow" = "Você deve ver uma mensagem que diz \"O ‘software’ de sistema do aplicativo ProtonVPN foi bloqueado.\". Clique em **Permitir**";
+
+"_sysex_tutorial_step_turn_on_both_done" = "Ative os botões **WireGuard** e **tunelamento dividido**, e depois clique em **Concluído**.";
+
+"_sysex_tutorial_step_turn_on_st_done" = "Ative o botão de **tunelamento dividido**, depois clique em **Concluído**.";
+
+"_sysex_tutorial_step_turn_on_wg_done" = "Ligue o botão **WireGuard**, e então clique em **Concluído**.";
+
+"_sysex_tutorial_step_turn_on_extensions_done" = "Ative as extensões de que você precisa, depois clique em **Concluído**.";
+
+"_sysex_tutorial_step_turn_on_extensions_ok" = "Ative as extensões de que você precisa, depois clique em **OK**.";
+
+"_sysex_tutorial_step_turn_on_both_ok" = "Ative os botões **WireGuard** e **tunelamento dividido**, e depois clique em **OK**.";
+
+"_sysex_tutorial_step_turn_on_st_ok" = "Ative o botão de **tunelamento dividido**, depois clique em **OK**.";
+
+"_sysex_tutorial_step_turn_on_wg_ok" = "Ligue o botão **WireGuard**, e então clique em **OK**.";
+
+"_sysex_tutorial_step_authenticate" = "Autentique-se com senha ou Touch ID se solicitado.";
+
+"_sysex_tutorial_step_authenticate_details" = "Autentique com Touch ID ou senha se solicitado. Em alguns dispositivos, você também pode precisar clicar em um botão que diga **Detalhes**.";
+
+"_sysex_tutorial_feature_wg" = "Ativa o protocolo WireGuard VPN. Você precisa disso para conectar à maioria dos servidores VPN.";
+
+"_sysex_tutorial_feature_st" = "Permite que você exclua aplicativos de confiança da sua conexão VPN. Recurso Plus.";
+
+"_sysex_tutorial_button_open" = "Abrir Extensões de Rede";
+
+"_sysex_open_system_settings" = "Abrir configurações do sistema";
+
+"_sysex_tutorial_didnt_work" = "Não funcionou?";
+
+"_sysex_tutorial_need_help" = "Precisa de ajuda?";
+
+"_sysex_settings_description" = "Proton VPN precisa carregar uma extensão do sistema para impulsionar o Smart Protocol, OpenVPN e o WireGuard.";
+
+"_sysex_enabled_title" = "Configuração concluída";
+
+"_sysex_enabled_description" = "Configuração concluída. Agora você pode navegar na internet mais rápido com as melhores tecnologias de VPN.";
+
+/* The app was unable to enable system extensions on the device, which are required for connecting using WireGuard. */
+"_sysex_cannot_enable" = "Não é possível ativar a extensão do sistema";
+
+/* This is the main description for an error message involving system extension installation. System extensions are required for connecting using WireGuard, Stealth, and other protocols. The second half of the string is a more specific description according to the kind of error that occurred. */
+"_sysex_error_description" = "Ocorreu um erro ao ativar as Extensões do Sistema: %@";
+
+/* This error subcase when installing system extensions means that the system was unable to verify the system extension code signature. Reinstalling the app is known to help resolve this problem. */
+"_sysex_error_description_subcase_code_signature_invalid" = "reinstale o aplicativo e tente novamente.";
+
+/* This error subcase when installing system extensions means that the user tried to enable system extensions while the application was not run from a supported location. One such supported location is the /Applications folder. */
+"_sysex_error_description_subcase_bad_location" = "por favor, certifique-se de que o aplicativo está corretamente instalado na pasta /Aplicativos.";
+
+/* This error subcase when installing system extensions means that the user's device, likely through an MDM policy, disallows installation of system extensions of this (or any) type. */
+"_sysex_error_description_subcase_forbidden_by_system_policy" = "a política atual do sistema proíbe a ativação de extensões em seu dispositivo.";
+
+/* This error subcase when installing system extensions means that the user was asked to allow system extension installation and either denied or ignored the prompt. */
+"_sysex_error_description_subcase_authorization_required" = "sua autorização é necessária para continuar.";
+
+/* This error subcase when installing system extensions is for all other unexpected/uncommon cases. */
+"_sysex_error_description_subcase_default" = "entre em contato com nosso suporte.";
+
+"_vpnauth_certfail_title" = "Falha na conexão automática";
+
+"_vpnauth_certfail_description" = "Tente conectar no aplicativo.";
+
+"_vpnauth_too_many_certs_title" = "Erro de autenticação";
+
+"_vpnauth_too_many_certs_description" = "Você atingiu o número máximo de alterações de configuração. Tente novamente em alguns minutos";
+
+"_from_server_title" = "Do servidor:";
+
+"_to_server_title" = "Para o servidor:";
+
+"_update_billing" = "ATUALIZAR MINHAS COBRANÇAS";
+
+"_upgrade_again" = "ATUALIZE O NOVAMENTE";
+
+"_delinquent_title" = "Sua conta VPN possui faturas pendentes";
+
+"_delinquent_description" = "Você será capaz de acessar os recursos premium novamente após pagar as faturas pendentes.";
+
+"_delinquent_reconnection_description" = "Você conseguirá acessar os recursos premium novamente após estes serem pagos. Por enquanto, estamos reconectando ao servidor mais rápido disponível no plano gratuito.";
+
+"_maximum_device_title" = "Você atingiu o número máximo de dispositivos";
+
+"_maximum_device_reached_description" = "Desconecte outro dispositivo para conectar a este.";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Desconecte outro dispositivo para se conectar a este ou atualize para %@";
+
+"_reconnect_title" = "Estamos reconectando para o servidor mais rápido disponível.";
+
+"_subscription_expired_title" = "A assinatura do seu plano de VPN expirou";
+
+"_subscription_expired_description" = "Sua assinatura foi rebaixada.";
+
+"_subscription_expired_reconnection_description" = "Sua assinatura foi rebaixada, então estamos reconectando para o servidor mais rápido disponível.";
+
+"_subscription_upgrade_title" = "Faça o upgrade novamente para aproveitar todos os recursos:";
+
+"_subscription_upgrade_option3" = "Recursos avançados: NetShield, Secure Core, Tor, P2P";
+
+"_tier_free" = "Gratuito";
+
+"_tier_plus" = "Plus";
+
+"_tier_visionary" = "Visionary";
+
+"_information_title" = "Informação";
+
+"_features_title" = "Recursos";
+
+"_performance_title" = "Desempenho";
+
+"_smart_routing_title" = "Smart Routing";
+
+"_streaming_title" = "Streaming";
+
+"_p2p_title" = "P2P/BitTorrent";
+
+"_tor_title" = "Tor";
+
+"_server_load_title" = "Carga do servidor";
+
+"_streaming_servers_description" = "Conecte-se a um servidor Plus neste país para começar a fazer streaming.";
+
+"_streaming_servers_note" = "Nota: Desative o serviço de localização e limpe o cache dos aplicativos de streaming para garantir que o novo conteúdo apareça.";
+
+"_streaming_servers_extra" = "e mais";
+
+"_feature_free_servers" = "Servidores gratuitos";
+
+"_feature_free_servers_description" = "Segurança e privacidade para todos. Servidores gratuitos sem limites de dados, e nós nunca reduziremos deliberadamente a sua velocidade de navegação.";
+
+"_feature_smart_routing_description" = "Esta tecnologia permite que o Proton VPN ofereça maior velocidade e segurança em países com acesso restrito.";
+
+"_feature_streaming_description" = "Servidores PLUS suportam streaming (Netflix, Disney+, etc) de qualquer lugar do mundo.";
+
+"_feature_p2p_description" = "Esses servidores oferecem o melhor desempenho para BitTorrent e compartilhamento de arquivos.";
+
+"_feature_tor_description" = "Roteie seu tráfego de internet pela rede Tor. Mais lento, mas mais privado.";
+
+"_performance_load_description" = "Servidores com alta carga são mais lentos do que servidores com baixo carregamento.";
+
+"_performance_load_low" = "Baixa";
+
+"_performance_load_medium" = "Média";
+
+"_performance_load_high" = "Alta";
+
+"_locations_all" = "Todas as localizações (%@)";
+
+"_locations_free" = "Localizações Free";
+
+"_locations_plus" = "Localizações Plus";
+
+"_locations_gateways" = "Gateways";
+
+/* Header of the connections list for free users */
+"_connections_free" = "Conexões gratuitas";
+
+/* Header of the countries list for free users */
+"_connections_free_with_count" = "Conexões gratuitas (%@)";
+
+/* Header of the countries list for paid users */
+"_connections_paid_with_count" = "Localizações Plus (%@)";
+
+/* Gateways info modals title (both iOS and macOS) */
+"_gateways_modal_title" = "O que é um gateway?";
+
+/* Gateways info modals text (both iOS and macOS) */
+"_gateways_modal_text" = "Um gateway de VPN é uma conexão segura que oferece acesso controlado aos dados e serviços da sua empresa por meio de servidores dedicados";
+
+"_vpn_accelerator_title" = "VPN Accelerator";
+
+"_vpn_accelerator_change_title" = "Alterar VPN Accelerator";
+
+/* Tooltip on Connection Settings for Accelerator toggle, we temporary added a second % at the end of the string to avoid a SwiftGen error that removes single % characters, should be replaced in all languages */
+"_vpn_accelerator_description" = "O VPN Accelerator ativa um exclusivo conjunto de tecnologias de aprimoramento de desempenho, que podem aumentar as velocidades da VPN em até 400%%.\nSaiba mais";
+
+/* Link with more info in the VPN Accelerator description */
+"_vpn_accelerator_description_alt_link" = "Saiba mais";
+
+"_action_requires_reconnect" = "Sua conexão precisa ser reiniciada para aplicar esta modificação";
+
+/* Settings page row title */
+"_plutonium_title" = "Tunelamento dividido (experimental)";
+
+/* IP entry validation error */
+"_plutonium_validation_error" = "Insira um endereço IPv4 válido";
+
+/* IP entry validation error */
+"_plutonium_address_exists" = "Endereço já adicionado";
+
+/* Button title for adding IP to the list */
+"_plutonium_add_button" = "Adicionar";
+
+/* Header title of all available apps section */
+"_plutonium_all_apps" = "Todos os aplicativos";
+
+/* Empty list title, appears when no elements are present */
+"_plutonium_none" = "Nenhum";
+
+/* Description when user didn't include any apps in the list */
+"_plutonium_no_apps" = "Sem aplicativos selecionados";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_exclude_mode" = "Modo de exclusão";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_include_mode" = "Modo de inclusão";
+
+/* Header of the excluded apps list */
+"_plutonium_exclusion_list_apps" = "Aplicativos excluídos";
+
+/* Header of the excluded apps list */
+"_plutonium_inclusion_list_apps" = "Aplicativos protegidos";
+
+/* Text appears when user makes any configuration changes that require reconnection */
+"_plutonium_reconnection_notice" = "As alterações serão aplicadas quando você se reconectar";
+
+/* Title of a button that opens a panel for file selection */
+"_plutonium_import_apps_title" = "Importar aplicativos";
+
+/* Subtitle of a button that opens a panel for file selection. Part 1 of 2. The whole string reads: "Drag and drop here or browse apps". Remember to leave an space at the end of string */
+"_plutonium_import_apps_subtitle_1" = "Arraste e solte aqui ou ";
+
+/* Subtitle of a button that opens a panel for file selection. Part 2 of 2. The whole string reads: "Drag and drop here or browse apps" */
+"_plutonium_import_apps_subtitle_2" = "procure aplicativos";
+
+/* Split tunneling upsell view title */
+"_plutonium_upsell_title" = "Obtenha o melhor dos dois mundos";
+
+/* Description of an empty list of IPs */
+"_plutonium_empty_ip_list_content" = "Ainda sem endereços IP";
+
+/* Split tunneling upsell view subtitle */
+"_plutonium_upsell_subtitle" = "Divida seu tráfego em túneis VPN e não VPN com tunelamento dividido.";
+
+/* Split tunneling feature description */
+"_plutonium_customize_connection" = "Exclua aplicativos selecionados da sua conexão VPN.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_exclude_mode_description" = "Permitir que aplicativos selecionados se conectem sem a proteção da VPN.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_include_mode_description" = "Apenas aplicativos selecionados se conectarão usando a proteção VPN. O restante do tráfego ficará desprotegido.";
+
+/* Description of the included apps list */
+"_plutonium_exclude_mode_apps" = "These apps connect without VPN protection.";
+
+/* Description of the included apps list */
+"_plutonium_include_mode_apps" = "Only these apps are protected by VPN.";
+
+/* Header of the excluded ips list */
+"_plutonium_exclude_mode_ips" = "Endereços de IP excluídos";
+
+/* Header of the included ips list */
+"_plutonium_include_mode_ips" = "Endereços IP protegidos";
+
+/* macOS main menu: Help -> Split tunneling logs row */
+"_plutonium_logs" = "Registro de tunelamento dividido";
+
+"_local_agent_server_error_title" = "Erro no servidor";
+
+"_local_agent_server_error_message" = "Ocorreu um erro no servidor. Conecte-se a outro servidor.";
+
+"_local_agent_policy_violation_error_title" = "Violação de política";
+
+"_local_agent_policy_violation_error_message" = "Você não tem permissão para se conectar ao servidor. Escolha um servidor diferente ou atualize seu plano.";
+
+/* Shown on the Welcome screen as the screen headline */
+"_welcome_headline" = "Proteja-se online";
+
+/* Shown on the Welcome screen as the longer screen text */
+"_welcome_body" = "VPN suiça de alta velocidade que protege sua privacidade criptografando sua conexão à internet.";
+
+"_force_upgrade_title" = "Atualização do aplicativo necessária";
+
+"_force_upgrade_message" = "A versão do aplicativo Proton VPN que você está usando no momento não é mais compatível. Atualizepara a versão mais recente.";
+
+"login_fetch_vpn_data" = "Configurando seu acesso VPN";
+
+"login_summary_button" = "Iniciar usando o Proton VPN";
+
+/* Also used for disabling kill switch in the 'NetworkExtension + KillSwitch on T2 Macs' case below */
+"_wgks_ks_off" = "Desativar kill switch";
+
+/* NetworkExtension + KillSwitch on T2 Macs */
+"_neks_t2_title" = "Aviso de estabilidade do kill switch";
+
+/* Hyperlink to the "T2 Security Chip" page on Apple's website. String must also appear in the `_neks_t2_description' localized string. */
+"_neks_t2_hyperlink" = "Chip de segurança T2";
+
+"_neks_t2_description" = "O uso do kill switch é instável neste dispositivo.\n\nSeu dispositivo tem um chip de segurança T2, o que pode resultar em problemas de estabilidade do sistema se a funcionalidade kill switch do MacOS for usada pelo Proton VPN.";
+
+"_neks_t2_connect" = "Ativar mesmo assim";
+
+"_subuser_alert_description" = "Para iniciar sua jornada no Proton VPN, ative conexões VPN à sua conta ou a qualquer outra subconta.";
+
+/* Button title in a modal informing the user that he needs to log in again */
+"_subuser_alert_login_button" = "Iniciar sessão novamente";
+
+/* Modal title */
+"no_connections_available" = "Nenhuma conexão VPN disponível";
+
+/* Modal subtitle */
+"no_servers_subtitle" = "Peça ao seu administrador para ativar o acesso à VPN para sua conta.";
+
+/* Modal subtitle */
+"servers_loading_error_subtitle" = "Não foi possível carregar a lista de servidores.";
+
+/* Modal help text */
+"no_servers_help_string" = "Se sua administração precisar de ajuda para ativar o acesso VPN, envie **[estas instruções](%@)**";
+
+/* Modal help text */
+"no_servers_contact_us" = "Precisa de ajuda? **[Entre em contato](%@)**";
+
+/* Moderate NAT feature title in Settings */
+"_moderate_nat_title" = "NAT moderado";
+
+/* Explanation for the Moderate NAT feature shown next to the feature in Settings */
+"_moderate_nat_explanation" = "NAT moderado desativa a aleatoriedade do seu mapeamento de endereço. Isso pode reduzir ligeiramente sua segurança, mas permite que aplicações peer-to-peer como jogos online estabeleçam conexões diretas.\nSaiba mais";
+
+/* Link at the end of Moderate NAT feature explanation. Must match the explanation value */
+"_moderate_nat_explanation_link" = "Saiba mais";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_enable_title" = "Ativar NAT moderado";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_change_title" = "Ativar NAT moderado";
+
+/* Clickable label title in the onboarding screen for mac */
+"_settings_mac_telemetry_learn_more" = "Saiba mais";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_usage_stats" = "Compartilha estatísticas anônimas de uso. Isso nos ajuda a superar bloqueios de VPN e a melhorar o aplicativo.";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_crash_reports" = "Compartilha relatórios de erros anônimos. Isso nos ajuda a corrigir erros, detetar firewalls e evitar bloqueios de VPN.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_usage_stats_title" = "Compartilhar estatísticas anônimas de uso";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_usage_stats_tooltip" = "Dados de uso nos ajudam a superar bloqueios de VPN e a melhorar o aplicativo.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_crash_reports_title" = "Compartilhar relatórios de erros anônimos";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_crash_reports_tooltip" = "Os relatórios de erros nos ajudam a corrigir erros, detectar firewalls e evitar bloqueios de VPN.";
+
+/* Section title in Settings */
+"_advanced" = "Avançado";
+
+/* Error message shown when the user clicks Create Account in the macOS app but the Proton website is not reachable */
+"proton_website_unreachable" = "O site da Proton VPN pode estar temporariamente inacessível devido a restrições de rede. Use o aplicativo móvel para criar uma conta Proton.";
+
+/* Title for the Two-factor authentication screen */
+"two_factor_authentication" = "Autenticação de dois fatores";
+
+/* Placeholder for the Two Factor text field */
+"two_factor_code" = "Código de dois fatores";
+
+/* Title for the button to switch to entering two-factor code */
+"use_two_factor_code" = "Usar código de autenticação de dois fatores";
+
+/* Placeholder for the Recovery code text field */
+"recovery_code" = "Código de recuperação";
+
+/* Title for the button to switch to entering recovery code */
+"use_recovery_code" = "Usar código de recuperação";
+
+/* Button to confirm two-factor or recovery code in login */
+"authenticate" = "Autenticar";
+
+/* Error message shown when tryng to log in with an unsupported method */
+"login_unsupported_state" = "O método de início de sessão não é valido. Entra em contato com o suporte.";
+
+/* Error message shown when setting a VPN feature like VPN Accelerator is not possible at the moment */
+"vpn_feature_cannot_be_set_error" = "Não foi possível alterar a configuração %@. Tente novamente mais tarde ou conecte-se a outro servidor.";
+
+/* Home tab in bottom menu */
+/* Home tab in bottom menu [Redesign_2023] */
+"_home_tab" = "Início";
+
+/* Countries tab in bottom menu [Redesign_2023] */
+"_countries_tab" = "Países";
+
+/* Settings tab in bottom menu [Redesign_2023] */
+"_settings_tab" = "Configurações";
+
+/* The header shown at the top of the application in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_header" = "Você está sem proteção";
+
+/* The accessibility label given for the header at the top of the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_label" = "Você está navegando sem proteção de %@.";
+
+/* The hint that the screen reader will provide to voiceover users for the header in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_hint" = "A VPN está desconectada. Conecte-se a um servidor para navegar na internet com segurança.";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents */
+"_connection_card_accessibility_fastest" = "O país mais rápido disponível";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents when secure core is enabled */
+"_connection_card_accessibility_fastest_sc" = "O país do Secure Core mais rápido disponível";
+
+/* The hint that the screen reader will provide to voiceover users for the random connection item in recents */
+"_connection_card_accessibility_random" = "Um servidor aleatório";
+
+/* The hint that the screen reader will provide to voiceover users for a random connection item in recents when secure core is enabled */
+"_connection_card_accessibility_random_sc" = "Um país do Secure Core aleatório";
+
+/* The hint that the screen reader will provide to voiceover users for showing the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_showAddress" = "Toque duas vezes para mostrar seu endereço IP";
+
+/* The hint that the screen reader will provide to voiceover users for hiding the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_hideAddress" = "Toque duas vezes para ocultar seu endereço IP";
+
+/* The hint that the screen reader will provide to voiceover users for closing the Connection Details screen */
+"_connection_details_accessibility_close" = "Fechar tela de detalhes da conexão";
+
+/* Connection card in home tab: Interactive title for paid users - when tapped, expands the bottom sheet allowing the default connection to be customised. */
+"_connection_card_default_connection" = "Conexão padrão";
+
+/* Connection card in home tab: "Safely browsing from... <country name>" [Redesign_2023] */
+"_connection_card_safely_browsing_from" = "Navegando com segurança de";
+
+/* Connection card in home tab: "Last connected to... <country name>" [Redesign_2023] */
+"_connection_card_last_connected_to" = "Última conexão em";
+
+/* Connection card in home tab: Connection card in home tab: shown while the app determines what state the VPN is in. */
+"_connection_card_loading" = "Carregando…";
+
+/* Connection card in home tab: "Connecting to <country name>" [Redesign_2023] */
+"_connection_card_connecting_to" = "Conectando a...";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_connecting_to" = "Conectando a %@.";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_last_connected_to" = "Você foi conectado pela última vez a %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from" = "Você está navegando com segurança em %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. 1st %@ is a country name, second %@ is Server Number and last %@ is used protocol. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from_fullDetails" = "Você está navegando com segurança em %1$@ no servidor %2$@ usando %3$@.";
+
+/* Connection card in home tab. VoiceOver connection label for accessibility users. Shown while the app determines what state the VPN is in. */
+"_connection_card_accessibility_loading" = "Carregando";
+
+/* Title of the bottom sheet on the home screen, which contains choices for selecting your default connection (fastest, most recent, or specific recent connection) */
+"home_default_connection_title" = "Selecione sua conexão padrão";
+
+/* Name of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_name" = "País mais rápido";
+
+/* Description of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_description" = "O melhor servidor baseado na sua localização";
+
+/* Name of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_name" = "Mais recente";
+
+/* Description of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_description" = "Sua conexão usada mais recentemente";
+
+/* The section of upsell carousel in the Home tab. [Redesign_2023] */
+"_home_recents_upsell_section" = "Descubra VPN Plus";
+
+/* The section of recent connections in the Home tab. [Redesign_2023] */
+"_home_recents_recent_section" = "Recente";
+
+/* Tooltip text for the pin/unpin/remove actions in the recents list. [Redesign_2023] */
+"_home_recents_options_button_help" = "Ações";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_plus_server" = "Servidor disponível com VPN Plus";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_server_under_maintenance" = "Servidor em manutenção";
+
+/* Title of the "Random" recent connection item */
+"home_recents_random_server_title" = "País aleatório";
+
+/* For buttons / navigation links which open a help menu or tooltip. [Redesign_2023] */
+"_action_help" = "Ajuda";
+
+/* For buttons which have an action that connects to a server. [Redesign_2023] */
+"_action_connect" = "Conectar";
+
+/* For buttons which have an action that removes an item. [Redesign_2023] */
+"_action_remove" = "Remover";
+
+/* For buttons which have an action that disconnects from a server. [Redesign_2023] */
+"_action_disconnect" = "Desconectar";
+
+/* For buttons which have an action that cancels connecting to a server. [Redesign_2023] */
+"_connection_card_action_cancel" = "Cancelar";
+
+/* Home screen: Connection card hint on hover (macOS) [Redesign_2023] */
+"_show_connection_details_button_hint" = "Mostrar detalhes da conexão";
+
+/* Home screen: pin this connection in the recents view. [Redesign_2023] */
+"_action_home_pin" = "Fixar";
+
+/* Home screen: unpin this connection from the recents view. [Redesign_2023] */
+"_action_home_unpin" = "Desafixar";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. Followed by images of flags representing some of the countries free users can connect to, and the count of additional countries beyond those. [Redesign_2023] */
+"home_fastest_connection_selection_description" = "Seleção automática de";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. %@ represents the number of countries free users can be connected to, in addition the ones represented by the flags preceding this number. [Redesign_2023] */
+"home_fastest_connection_additional_country_count" = "+%@";
+
+/* Secure core: connected to a country via another country. %@ is the country through which we are transiting to get to the final destination. [Redesign_2023] */
+"_secure_core_via_country" = "via %@";
+
+/* Secure core: connected to a country via the fastest hop. */
+"_secure_core_via_fastest" = "via país mais rápido";
+
+/* Connection status title when user is not connected to a VPN [Redesign_2023] */
+"connection_status_unprotected" = "Você está sem proteção";
+
+/* Connection status when zero peer killswitch is enabled */
+"connection_status_disconnectedByKillswitch" = "Desconectado devido ao Kill Switch";
+
+/* Connection status title when user is initiating connection to a VPN [Redesign_2023] */
+"connection_status_protecting" = "Protegendo sua identidade digital";
+
+/* Connection status title when user is connected to a VPN [Redesign_2023] */
+"connection_status_protected" = "Protegido";
+
+/* Connection status title while VPN status is unknown */
+"connection_status_loading" = "Carregando";
+
+/* Button title when user is on lower tier than the server requires [Redesign_2023] */
+"upsell_get_plus" = "Obter Plus";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - advertisements blocked */
+"netshield_stats_hint_ads" = "Os sites de publicidade usam cookies e rastreadores para atingir você.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - trackers stopped */
+"netshield_stats_hint_trackers" = "Rastreadores são sites de terceiros que coletam, armazenam e vendem informações sobre sua atividade na web.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - data saved */
+"netshield_stats_hint_data" = "Quantidade estimada de anúncios, rastreadores e malware que o NetShield bloqueou.";
+
+"_netshield_stats_data_saved" = "Dados\neconomizados";
+
+/* The count of trackers/ads blocked in thousands */
+"_netshield_stats_blocked_K" = "%@ K";
+
+/* The count of trackers/ads blocked in millions */
+"_netshield_stats_blocked_M" = "%@ M";
+
+/* The count of trackers/ads blocked in billions */
+"_netshield_stats_blocked_G" = "%@ G";
+
+/* The count of trackers/ads blocked in trillions */
+"_netshield_stats_blocked_T" = "%@ T";
+
+/* The count of trackers/ads blocked in quadrillions */
+"_netshield_stats_blocked_P" = "%@ P";
+
+/* The count of trackers/ads blocked in sextillions */
+"_netshield_stats_blocked_E" = "%@ E";
+
+/* Connection details screen: Title before connection details table (macOS and iOS) [Redesign_2023] */
+"_connection_details_title" = "Detalhes da conexão";
+
+/* Connection details screen: Connected for (macOS and iOS) [Redesign_2023] */
+"_connection_details_connected_for" = "Conectado para";
+
+/* Connection details screen: Country (macOS and iOS) [Redesign_2023] */
+"_connection_details_country" = "País";
+
+/* Connection details screen: City (macOS and iOS) [Redesign_2023] */
+"_connection_details_city" = "Cidade";
+
+/* Connection details screen: Server (macOS and iOS) [Redesign_2023] */
+"_connection_details_server" = "Servidor";
+
+/* Connection details screen: Server load (macOS and iOS) [Redesign_2023] */
+"_connection_details_server_load" = "Carga do servidor";
+
+/* Connection details screen: Protocol (macOS and iOS) [Redesign_2023] */
+"_connection_details_protocol" = "Protocolo";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_my" = "Meu IP";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_vpn" = "IP VPN";
+
+/* Connection details screen: IP view - text shown instead of IP when app can't determine the IP address (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_unavailable" = "Indisponível";
+
+/* Connection details screen: Tor feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_tor" = "Tor";
+
+/* Connection details screen: Tor feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_tor" = "Você pode se conectar a sites .onion pelo navegador normal.";
+
+/* Connection details screen: P2P feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_p2p" = "P2P";
+
+/* Connection details screen: P2P feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_p2p" = "O compartilhamento de arquivos peer-to-peer está ativo neste servidor.";
+
+/* Connection details screen: Smart Routing title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_smart_routing" = "Smart Routing";
+
+/* Connection details screen: Smart routing description (macOS and iOS). %@1 is the hosting country of the server, and %@2 is where the traffic will appear to be originating from. */
+"_connection_details_feature_description_smart_routing" = "Os servidores estão localizados fisicamente em %1$@, mas você parece estar navegando em %2$@.";
+
+/* Connection details screen: Secure core title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_secure_core" = "Secure Core";
+
+/* Connection details screen: Secure core description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_secure_core" = "Sua atividade é criptografada através de 2 servidores de VPN altamente seguros.";
+
+/* Connection details screen: Streaming feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_streaming" = "Streaming";
+
+/* Connection details screen: Streaming feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_streaming" = "Esse servidor está otimizado para reprodução de TV e filme.";
+
+/* Connection details screen: Title of the section that lists VPN connection features (like P2P, Tor, etc.) (macOS and iOS) [Redesign_2023] */
+"_connection_details_features_title" = "Recursos";
+
+/* Connection details screen: Info button text, that show more info about given VPN feature (macOS and iOS) [Redesign_2023] */
+"_connection_details_info_button" = "Informação";
+
+/* Title of the deprecated protocol alert. Shown when the user attempts to connect to a profile with OpenVPN */
+"_alert_protocol_deprecated_title" = "Protocolo indisponível";
+
+/* Body of the deprecated protocol alert on MacOS. Shown when the user attempts to connect to a profile with OpenVPN. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). The 'Learn More' text is a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple */
+"_alert_protocol_deprecated_body_macos" = "Este perfil usa um protocolo desatualizado e não é mais suportado. Clique em \"Atualizar\" para alternar para o Smart Protocol padrão. Saiba mais";
+
+/* The text inside the deprecated protocol alert that should be displayed as a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple (MacOS only) */
+"_alert_protocol_deprecated_link_text" = "Saiba mais";
+
+/* Body of the deprecated protocol alert on iOS. Shown when the user attempts to connect to a profile with OpenVPN or IKEv2. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). */
+"_alert_protocol_deprecated_body_ios" = "Este perfil usa um protocolo desatualizado e não é mais compatível. Clique em \"Atualizar\" para alternar para o Smart Protocol padrão.";
+
+/* Text for the 'Enable Smart protocol' action of the deprecated protocol alert. The alert is shown when the user attempts to quick connect, or connect to a profile that uses a deprecated protocol. This action enables Smart protocol, but does not continue the connection. */
+"_alert_protocol_deprecated_enable_smart" = "Atualizar";
+
+/* Text for the 'Learn more' action of the deprecated protocol alert on iOS. When tapped, opens https://protonvpn.com/blog/remove-vpn-protocols-apple in the device browser */
+"_alert_protocol_deprecated_learn_more" = "Saiba mais";
+
+/* Text for the 'Close' action of the deprecated protocol alert. */
+"_alert_protocol_deprecated_close" = "Fechar";
+
+/* Title at the top of the Settings tab [Redesign_2023] */
+"_settings_title" = "Configurações";
+
+/* Title of the 'Account' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_account" = "Conta";
+
+/* Title of the 'Features' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_features" = "Recursos";
+
+/* Title of the 'Connection' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_connection" = "Conexão";
+
+/* Title of the 'General' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_general" = "Geral";
+
+/* Title of the 'Support' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_support" = "Suporte";
+
+/* Title of the 'Improve Proton' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_improve_proton" = "Melhorar a Proton";
+
+/* Title of the NetShield cell in the Settings tab [Redesign_2023] */
+"_settings_title_netshield" = "NetShield";
+
+/* Title of the KillSwitch cell in the Settings tab [Redesign_2023] */
+"_settings_title_kill_switch" = "Kill Switch";
+
+/* Title of the Protocol cell in the Settings tab [Redesign_2023] */
+"_settings_title_protocol" = "Protocolo";
+
+/* Title of the VPN Accelerator cell in the Settings tab [Redesign_2023] */
+"_settings_title_vpn_accelerator" = "VPN Accelerator";
+
+/* Title of the Advanced Settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_advanced" = "Configurações avançadas";
+
+/* Title of the Theme cell in the Settings tab [Redesign_2023] */
+"_settings_title_theme" = "Tema";
+
+/* Title of the Beta Access cell in the Settings tab [Redesign_2023] */
+"_settings_title_beta_access" = "Acesso beta";
+
+/* Title of the Widget cell in the Settings tab [Redesign_2023] */
+"_settings_title_widget" = "Widget";
+
+/* Title of the Support Center cell in the Settings tab [Redesign_2023] */
+"_settings_title_support_center" = "Centro de ajuda";
+
+/* Title of the Report an Issue cell in the Settings tab [Redesign_2023] */
+"_settings_title_report_issue" = "Reportar um problema";
+
+/* Title of the Debug Logs cell in the Settings tab [Redesign_2023] */
+"_settings_title_debug_logs" = "Registros de depuração";
+
+/* Title of the Help us fight censorship cell in the Settings tab [Redesign_2023] */
+"_settings_title_censorship" = "Ajude-nos a combater a censura";
+
+/* Title of the Rate Proton VPN cell in the Settings tab [Redesign_2023] */
+"_settings_title_rate" = "Avaliar Proton VPN";
+
+/* Title of the Restore default settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_restore_default_settings" = "Restaurar configurações padrão";
+
+/* Title of the Sign Out cell in the Settings tab [Redesign_2023] */
+"_settings_title_sign_out" = "Sair da sessão";
+
+/* Text describing the app version in the footer of the Settings tab. %@ will be replaced by a version number in the form of 5.0.0 (1234567890) [Redesign_2023] */
+"_settings_app_version" = "Versão do aplicativo: %@";
+
+/* Title of the "Sign in to another device" cell in the Settings tab */
+"_settings_title_qr_code_sign_in" = "Iniciar sessão em outro dispositivo";
+
+/* Represents the ON state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_on" = "Ligado";
+
+/* Represents the OFF state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_off" = "Desligado";
+
+/* Represents the ON state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_on" = "Ligado";
+
+/* Represents the OFF state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_off" = "Desligado";
+
+/* Represents a value of Auto for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_auto" = "Automático";
+
+/* Represents a value of dark mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_dark" = "Escuro";
+
+/* Represents a value of light mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_light" = "Claro";
+
+/* Represents a value of Auto for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view. An asterisk is appended to this string to point to a disclaimer below, clarifying that the app theme will be based on the system theme [Redesign_2023] */
+"_settings_theme_label_auto" = "Automático*";
+
+/* Represents a value of dark mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_dark" = "Escuro";
+
+/* Represents a value of light mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_light" = "Claro";
+
+/* UDP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_udp" = "Velocidade (UDP)";
+
+/* TCP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_tcp" = "Confiabilidade (TCP)";
+
+/* Description of the smart protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_smart" = "Seleciona automaticamente o melhor protocolo para sua conexão.";
+
+/* Description of the WireGuard (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_udp" = "Rápido, seguro e eficiente. O WireGuard tem mais eficiência de bateria que outros protocolos.";
+
+/* Description of the WireGuard (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tcp" = "Rápido, seguro e eficiente. O WireGuard é difícil de detectar e bloquear.";
+
+/* Description of the Stealth (WireGuard TLS) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tls" = "Supera bloqueios de VPN ocultando sua conexão de VPN da censura. Este protocolo é resistente à DPI (inspeção profunda de pacotes), mas pode não ser tão rápido quanto outros protocolos. O Stealth é exclusivo do Proton VPN.";
+
+/* Description of the OpenVPN (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_udp" = "Estabelecido, bem testado e seguro. O OpenVPN tem menos eficiência de bateria que outros protocolos.";
+
+/* Description of the OpenVPN (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_tcp" = "Estabelecido, bem testado e seguro. O OpenVPN é confiável em más condições de rede, mas pode não ser tão rápido quanto outros protocolos.";
+
+/* Description of the IKEv2 protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_ikev2" = "Rápido, seguro e estável, mas mais facilmente detectável e bloqueável pela censura.";
+
+/* Text displayed next to the title of the cell of the recommended protocol in Protocol Settings. Displayed in uppercase, with a border around it. [Redesign_2023] */
+"_settings_protocol_tag_recommended" = "RECOMENDADO";
+
+/* Text displayed next to the titles of cells of any new protocols in Protocol Settings. Displayed in uppercase, with a border around it.  [Redesign_2023] */
+"_settings_protocol_tag_new" = "NOVO";
+
+/* Footer at the bottom of the Protocol Settings screen. Formatted with markdown, to embed a hyperlink to https://protonvpn.com/blog/whats-the-best-vpn-protocol/ [Redesign_2023] */
+"_settings_protocol_footer" = "Um protocolo de VPN determina como os dados são transferidos entre um servidor de VPN e o seu dispositivo. **[Saiba mais](https://protonvpn.com/blog/whats-the-best-vpn-protocol/)**";
+
+/* Title of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_title" = "Conexão de VPN ativa";
+
+/* Body of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_body" = "Alterar o protocolo encerrará sua sessão atual de VPN.";
+
+/* Cancel button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_cancel" = "Cancelar";
+
+/* Confirmation button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_continue" = "Continuar";
+
+/* Error title warning the user that one of the device's interfaces has a badly-configured local network. This can result in traffic leaks if the user is not careful. */
+"_bad_interface_ip_range_alert_title" = "Interface de rede incorreta";
+
+/* Error message indicating that one of the device's interfaces to the local network is poorly configured, which can result in traffic leaks if Kill Switch is not enabled. %@1 is the name of the bad network interface, %@2 is the IP and network prefix assigned to that interface in CIDR notation (an example would be 10.0.1.3/24). */
+"_prompt_kill_switch_due_to_bad_interface_ip_range" = "Sua rede local pode não ser segura (a interface '%@' possui o IP e o prefixo '%@'). Seus dados podem ser enviados sem criptografia pela rede local. A ativação do Kill Switch bloqueará esse tráfego. As conexões com periféricos locais serão interrompidas.";
+
+/* Section header with count */
+"cities_section_title" = "Cidades (%@)";
+
+/* Section header with count */
+"states_section_title" = "Estados (%@)";
+
+/* Title of the search screen */
+"search_title" = "Procurar";
+
+/* Title of the Search screen infographic */
+"search_subtitle" = "Pesquisar qualquer localização";
+
+/* Section header in search */
+"search_countries" = "Países";
+
+/* Sample countries the user can search for */
+"search_countries_sample" = "Suíça, Estados Unidos, Itália...";
+
+/* Section header in search */
+"search_cities" = "Cidades";
+
+/* Section header in search */
+"search_states" = "Estados";
+
+/* Sample cities the user can search for */
+"search_cities_sample" = "Nova York, Londres, Tóquio...";
+
+/* Section header in Search */
+"search_servers" = "Servidores";
+
+/* Sample servers the user can search for */
+"search_servers_sample" = "JP#50, CA#3, IT#14...";
+
+/* Section header in search */
+"search_us_regions" = "Regiões dos EUA";
+
+/* Sample US regions the user can search for */
+"search_us_regions_sample" = "Califórnia, Flórida, Colorado...";
+
+/* Title shown when nothing is found in search */
+"search_no_results_title" = "Nenhum resultado encontrado";
+
+/* Subtitle shown when nothing is found in search */
+"search_no_results_subtitle" = "Tente uma palavra-chave diferente.";
+
+/* Header for the recent searches section in search */
+"search_recent_header" = "Visto recentemente";
+
+/* Button to clear recent searches history */
+"search_recent_clear" = "Limpar";
+
+/* Title for the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_title" = "Seu histórico de pesquisa será perdido. Continuar?";
+
+/* Cancel button title in the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_cancel" = "Cancelar";
+
+/* Confirmation button title in alert asking for confirmation before deleting recent searches */
+"search_recent_clear_continue" = "Continuar";
+
+/* Placeholder text showing in the search bar on the search screen */
+"search_bar_placeholder" = "País, cidade ou servidor";
+
+/* Subtitle for the upsell banner shown to free users in search */
+"search_upsell_subtitle" = "Mais localizações significam mais conteúdos desbloqueados, segurança adicional e velocidades mais rápidas.";
+
+/* Section header in search */
+"search_secure_core_countries" = "Países do Secure Core";
+
+/* Section header in search */
+"search_results_countries" = "Países";
+
+/* Section header in search */
+"search_results_cities" = "Cidades";
+
+/* Section header in search */
+"_free_servers" = "Servidores gratuitos";
+
+/* Section header in search */
+"_plus_servers" = "Servidores Plus";
+
+/* Section header in search (RTL/LTR) */
+"search_results_countries_count" = "Países (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_cities_count" = "Cidades (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_secure_core_countries_count" = "Países do Secure Core (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_free_servers_count" = "Servidores gratuitos (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_plus_servers_count" = "Servidores Plus (%d)";
+
+/* Upgrade plan button title */
+"modals_get_plus" = "Atualizar";
+
+/* Dismiss upsell screen button title */
+"modals_upsell_stay_free" = "Agora não";
+
+/* Subtitle of All Countries, NetShield and Secure Core upsell screens */
+"modals_upsell_features_subtitle" = "Ao fazer upgrade para o Plus";
+
+/* Title of the Moderate NAT upsell screen */
+"modals_upsell_moderate_nat_title" = "Leve sua experiência de jogo ao próximo nível";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle" = "Desbloqueie o NAT Tipo 2 com VPN Plus";
+
+/* Bold part of the subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle_bold" = "NAT tipo 2";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_gaming" = "Melhore o desempenho de jogos online e videochamadas";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_direct_connections" = "O NAT tipo 2 (moderado) otimiza a velocidade e a estabilidade ao permitir conexões diretas entre dispositivos";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_streaming" = "Assista aos seus filmes favoritos";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_highSpeed" = "Navegue com velocidade máxima (10 Gbps).";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_netshield" = "Bloqueie anúncios e malware com o NetShield";
+
+/* Title of the NetShield upsell screen */
+"modals_upsell_net_shield_title" = "Desfrute de navegação sem anúncios com o NetShield";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_ads" = "Bloqueie anúncios e rastreadores";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_malware" = "Proteja seu dispositivo contra malware";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_highSpeed" = "Navegue nas velocidades mais altas";
+
+/* Title of the Secure Core upsell screen */
+"modals_upsell_secure_core_title" = "Duplique a criptografia com o Secure Core";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_route" = "Roteie por servidores ultra seguros na Suíça, Suécia e Islândia.";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_layer" = "Adicione outra camada de criptografia à sua conexão VPN";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_attacks" = "Proteja-se contra ataques de rede";
+
+/* Title of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_title" = "Navegue nas velocidades mais altas";
+
+/* Subtitle of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_subtitle" = "Desbloqueie servidores mais rápidos e menos lotados com velocidades de até 10 Gbps.";
+
+/* Subtitle of the Customization scren */
+"modals_new_upsell_customization_subtitle" = "Acesse dispositivos em sua rede local (LAN) com VPN Plus.";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_new_upsell_moderate_nat_subtitle" = "Melhore o desempenho de jogos on-line e videochamadas com NAT tipo 2.";
+
+/* Title of Netshield upsell screen */
+"modals_new_upsell_netshield_title" = "Aproveite a navegação sem anúncios";
+
+/* Subtitle of Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle" = "Bloqueie anúncios, rastreadores e malware com o NetShield.";
+
+/* The bold portion of the subtitle of the Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle_bold" = "NetShield";
+
+/* Title of Secure Core upsell screen */
+"modals_new_upsell_secure_core_title" = "Dobre sua proteção";
+
+/* Subtitle of Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle" = "Adicione outra camada de criptografia à sua conexão VPN com o Secure Core.";
+
+/* The bold portion of the subtitle of the Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle_bold" = "Secure Core";
+
+/* Title of All Countries upsell screen */
+"modals_new_upsell_all_countries_title" = "Acesso a todos os países";
+
+/* The bold portion of the subtitle of All Countries upsell screen */
+"modals_new_upsell_all_countries_subtitle_bold" = "VPN Plus";
+
+/* Title of Country upsell screen */
+"modals_new_upsell_country_title" = "Quer conectar a um país específico?";
+
+/* Subtitle of Country upsell screen */
+"modals_new_upsell_country_subtitle" = "Desbloqueie a  seleção de países  com a VPN Plus.";
+
+/* Subtitle of Profiles upsell screen */
+"modals_new_upsell_profiles_subtitle" = "Desbloqueie perfis com VPN Plus.";
+
+/* Title of the Secure Core discouragement screen */
+"modals_discourage_secure_core_title" = "Uma nota sobre velocidade...";
+
+/* Subtitle of the Secure Core discouragement screen */
+"modals_discourage_secure_core_subtitle" = "O Secure Core oferece o mais alto nível de segurança e privacidade, mas pode reduzir a velocidade da sua internet. Se precisar de mais desempenho, você pode desabilitar o Secure Core.";
+
+/* Turn off Secure Core discouragement screen */
+"modals_discourage_secure_core_dont_show" = "Não mostrar novamente";
+
+/* Positive user action on Secure Core discouragement screen */
+"modals_discourage_secure_core_activate" = "Ativar Secure Core";
+
+/* Title of the New Brand screen */
+"new_plans_brand_title" = "Proton atualizado, proteção unificada";
+
+/* Subtitle of the New Brand screen */
+"new_plans_brand_subtitle" = "Apresentando a aparência renovada da Proton.\nMuitos serviços, uma missão. Boas-vindas a uma internet onde a privacidade é o padrão.";
+
+/* Title of "done" button in New Brand screen */
+"new_plans_brand_got_it" = "Entendi";
+
+/* Common button title */
+"modals_common_cancel" = "Cancelar";
+
+/* Common button title */
+"modals_common_learn_more" = "Saiba mais";
+
+/* Common button title */
+"modals_common_next" = "Próximo";
+
+/* Common button title */
+"modals_common_get_started" = "Começar";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Desconecte outro dispositivo para se conectar a este ou atualize para %@";
+
+/* Description of user account update screen */
+"maximum_device_limit" = "Desconecte outro dispositivo para conectar a este.";
+
+/* Title of streaming upsell modal */
+"upsell_streaming_title" = "Faça streaming em 4K";
+
+/* Subtitle of streaming upsell modal */
+"upsell_streaming_subtitle" = "Aproveite seus filmes e programas favoritos de qualquer lugar do mundo.";
+
+/* Title of p2p support upsell modal */
+"upsell_p2pSupport_title" = "Desbloqueie downloads peer-to-peer (P2P) e compartilhamento de arquivos";
+
+/* Subtitle of p2p support upsell modal */
+"upsell_p2pSupport_subtitle" = "Melhore suas velocidades de upload e download enquanto oculta seu endereço IP.";
+
+/* Title of port forwarding upsell modal */
+"upsell_pfSupport_title" = "Melhore a velocidade P2P";
+
+/* Subtitle of port forwarding support upsell modal */
+"upsell_pfSupport_subtitle" = "Maximize o desempenho de compartilhamento peer-to-peer (P2P) de arquivos com o VPN Plus.";
+
+/* Title of devices upsell modal */
+"upsell_devices_title" = "Proteja 10 dispositivos de uma só vez";
+
+/* Subtitle of devices upsell modal */
+"upsell_devices_subtitle" = "Proton VPN está disponível em 8 plataformas diferentes.";
+
+/* Title of torOverVPN upsell modal */
+"upsell_torOverVPN_title" = "Acesse a rede Tor em um toque";
+
+/* Subtitle of torOverVPN upsell modal */
+"upsell_torOverVPN_subtitle" = "Conecte-se a serviços ocultos e sites onion com seu navegador normal.";
+
+/* Title of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_title" = "Navegue em velocidades ainda mais rápidas (até 10 Gbps)";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_faster_servers" = "Acesse servidores mais rápidos e menos sobrecarregados";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds" = "Aumente a velocidade de conexão em até 400%% com o VPN Accelerator.";
+
+/* Bold part of the feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds_bold" = "VPN Accelerator.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_distant_servers" = "Velocidade e estabilidade aprimoradas ao conectar a servidores distantes";
+
+/* Title of Customization upsell modal */
+"upsell_customization_title" = "Desbloqueie personalizações avançadas de VPN";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_access_LAN" = "Acesse dispositivos em sua rede local (LAN)";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_access_LAN_bold" = "rede de área local (LAN)";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_profiles" = "Salve conexões usadas com frequência com diferentes perfis";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_profiles_bold" = "perfis";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_quick_connect" = "Obtenha um acesso mais rápido aos seus perfis com Quick Connect";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_quick_connect_bold" = "Conexão rápida";
+
+/* Title of Profiles upsell modal */
+"upsell_profiles_title" = "Obtenha acesso rápido às suas conexões frequentes";
+
+/* Subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle" = "Desbloqueie perfis com VPN Plus";
+
+/* First bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_1" = "perfis";
+
+/* Second bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_2" = "VPN Plus";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_location" = "Salve seu servidor, cidade ou país preferidos.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_protocols" = "Defina protocolos personalizados e recursos de VPN premium.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_auto_connect" = "Configure a conexão automática para um acesso ainda mais rápido.";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_any_location" = "Escolha qualquer local";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_even_higher_speed" = "VPN ainda mais rápida";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_geoblocked_content" = "Acesse conteúdos bloqueados geograficamente";
+
+/* Feature of Country upsell modal */
+"upsell_countries_higher_speeds" = "VPN ainda mais rápida";
+
+/* Feature of Country upsell modal */
+"upsell_countries_money_back" = "Garantimos a devolução do seu dinheiro por até 30 dias";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_title" = "Quer escolher um país específico?";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_subtitle" = "Desbloqueie a seleção de país com VPN Plus";
+
+/* Bold part of the feature of Country upsell modal */
+"upsell_country_feature_subtitle_bold" = "seleção de país";
+
+/* Title of the "What's new" screen */
+"modals_whats_new" = "Novidades";
+
+/* Button Title of the "What's new" screen */
+"modals_whats_new_button_title" = "Dê uma olhada";
+
+/* Title of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_title" = "Nova aparência, mesma proteção";
+
+/* Subtitle of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_subtitle" = "Atualizamos o design e mudamos algumas coisas de lugar para deixar o aplicativo mais fácil de usar.";
+
+/* Title of recents related content of the "What's new" screen */
+"modals_whats_new_recents_title" = "Apresentando Recentes";
+
+/* Subtitle of recents related content of the "What's new" screen */
+"modals_whats_new_recents_subtitle" = "Agora é ainda mais fácil reconectar-se aos seus servidores favoritos. Veja suas conexões mais recentes na tela inicial ou fixe-as para acesso rápido.";
+
+/* Title of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_title" = "Os gateways mudaram";
+
+/* Subtitle of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_subtitle" = "Agora você pode acessar os servidores dedicados da sua organização a partir da navegação principal.";
+
+/* Displayed when the user clicks "Connect to Random Server" after they've just clicked it. */
+"upsell_specific_location_subtitle" = "Obtenha alterações ilimitadas com VPN Plus";
+
+/* Displayed when the user clicks "Change server" after they've just changed it. */
+"upsell_specific_location_subtitle2" = "Com o Proton Free, você pode mudar de servidor poucas vezes por hora. Obtenha mudanças ilimitadas de servidor com o VPN Plus.";
+
+/* Displayed when the user clicks "Connect to Random Server" too many times in a given time interval. */
+"upsell_specific_location_title" = "Por enquanto, você alcançou o número máximo de mudanças de servidor grátis.";
+
+/* The button text that will appear when the user has waited for the countdown and can proceed without upgrading. */
+"upsell_specific_location_change_server_button_title" = "Alterar servidor";
+
+/* The name of one of the features in the Welcome screen that the user sees after upgrading */
+"welcome_upgrade_advanced_features" = "Recursos avançados de segurança";
+
+/* The title of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_title_plus" = "Boas-vindas ao VPN Plus";
+
+/* The title of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_title_unlimited" = "Boas-vindas ao Proton Unlimited";
+
+/* The title of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_title_fallback" = "Parabéns!";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_subtitle_plus" = "Aproveite recursos extras de privacidade, desempenho aprimorado e customização de VPN de próximo nível.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited" = "Você desbloqueou todos os recursos premium do Proton VPN, Mail, Calendário, Drive e Pass — e 500 GB de armazenamento total.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited with markdown */
+"welcome_upgrade_subtitle_Unlimited_markdown" = "Você desbloqueou todos os recursos premium do Proton VPN, Mail, Calendário, Drive e Pass — e **500 GB** de armazenamento total.";
+
+/* The bold portion of the subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited_bold" = "500 GB";
+
+/* The subtitle of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_subtitle_fallback" = "Você fez o upgrade da sua assinatura. Desfrute dos recursos avançados de privacidade e do desempenho de próximo nível.";
+
+/* Welcome to Proton screen shown during onboarding. Title label. */
+"welcome_to_proton_title" = "Boas-vindas ao Proton VPN";
+
+/* Welcome to Proton screen shown during onboarding. Subtitle label. */
+"welcome_to_proton_subtitle" = "Navegue com privacidade, acesse conteúdo bloqueado e desfrute da liberdade digital.";
+
+/* Welcome to Proton screen shown during onboarding. Banner title label. */
+"welcome_to_proton_banner_title" = "VPN sem registros certificada";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle" = "Sua atividade de VPN é protegida pelas leis de privacidade suiças. Nunca rastreamos você on-line nem compartilhamos seus dados com terceiros.";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle_redesign" = "Nunca registraremos suas atividades na Internet, nem compartilharemos suas informações com terceiros.";
+
+/* Onboarding Get Started screen. Statistics Toggle title. */
+"onboarding_get_started_statistics_toggle_title" = "Compartilhar estatísticas anônimas de uso";
+
+/* Onboarding Get Started screen. Statistics Toggle subtitle. */
+"onboarding_get_started_statistics_toggle_subtitle" = "Dados de uso nos ajudam a superar bloqueios de VPN e a melhorar o aplicativo.";
+
+/* Onboarding Get Started screen. Crashes Toggle title. */
+"onboarding_get_started_crashes_toggle_title" = "Compartilhar relatórios de erros anônimos";
+
+/* Onboarding Get Started screen. Crashes Toggle subtitle. */
+"onboarding_get_started_crashes_toggle_subtitle" = "Os relatórios de erros nos ajudam a corrigir erros, detectar firewalls e evitar bloqueios de VPN.";
+
+/* Title of paid plans list. */
+"upsell_plans_list_title" = "Faça um upgrade na sua privacidade";
+
+/* Subtitle of paid plans list. */
+"upsell_plans_list_subtitle" = "Obtenha recursos avançados de privacidade e maior velocidade com VPN Plus.";
+
+/* Header of paid plans list where there are more than 1 plan option to pick from. */
+"upsell_plans_list_section_header" = "Selecione seu plano";
+
+/* Main Button of paid plans list allowing user to start payments process. */
+"upsell_plans_list_validate_button" = "Obter VPN Plus";
+
+"onboarding_usage_stats_title" = "Compartilhar estatísticas anônimas de uso";
+
+"onboarding_usage_stats_description" = "Dados de uso nos ajudam a superar bloqueios de VPN e a melhorar o aplicativo.";
+
+"onboarding_crash_reports_title" = "Compartilhar relatórios de erros anônimos";
+
+"onboarding_crash_reports_description" = "Os relatórios de erros nos ajudam a corrigir erros, detectar firewalls e evitar bloqueios de VPN.";
+
+"onboarding_footer" = "Essas estatísticas não contêm seu endereço IP e não podem ser usadas para identificá-lo. Nunca as compartilharemos com terceiros.";
+
+"onboarding_footer_learn_more" = "Saiba mais";
+
+/* Modal that lists countries in which servers are available to free users: Title */
+"free_connections_modal_title" = "Conexões gratuitas";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_description" = "A Proton Free automaticamente se conecta ao servidor grátis mais rápido. Normalmente será o servidor mais próximo da sua localização.";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_servers_description" = "Proton Free conecta você automaticamente ao servidor gratuito mais rápido disponível em nossos %@ países gratuitos. Normalmente, este será o servidor mais próximo da sua localização.";
+
+/* Modal that lists countries in which servers are available to free users: banner with CTA */
+"free_connections_modal_banner" = "Obtenha cobertura global com o VPN Plus";
+
+/* Text on upsell banner in country list */
+"_free_banner_text" = "Obtenha cobertura global com o VPN Plus";
+
+/* Title of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_title" = "Não é o país que você queria?";
+
+/* Subtitle of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_subtitle" = "Faça upgrade para escolher qualquer servidor";
+
+/* Text of banner shown on macOS apps to upsell users who want to select a country */
+"_wrong_country_banner_text" = "Não é o país que você queria? Atualize seu plano para escolher qualquer servidor";
+
+/* ReportBugwindow title */
+"_br_window_title" = "Reportar um problema";
+
+/* ReportBug 1st step title */
+"_br_1_title" = "Qual é o problema?";
+
+/* ReportBug 2nd step (Quick fixes) title */
+"_br_2_title" = "Correções rápidas";
+
+/* ReportBug 2nd step (Quick fixes) subtitle */
+"_br_2_subtitle" = "Essas dicas podem ajudar a resolver mais rapidamente seu problema.";
+
+/* ReportBug 2nd step (Quick fixes) text under the list of suggestions */
+"_br_2_footer" = "Não funcionou?";
+
+/* ReportBug 2nd step (Quick fixes) button to go to the next step */
+"_br_2_button_next" = "Contate-nos";
+
+/* ReportBug 2nd step (Quick fixes) cancel button */
+"_br_2_button_cancel" = "Cancelar";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_send" = "Enviar relatório";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_sending" = "Enviando";
+
+/* ReportBug 3rd step (form) email field name */
+"_br_3_email" = "E-mail";
+
+/* ReportBug 3rd step (form) username field name */
+"_br_3_username" = "Nome de usuário";
+
+/* ReportBug 3rd step (form) field to ask for includeing logs */
+"_br_3_logs_field" = "Enviar registros de erro";
+
+/* ReportBug 3rd step (form) logs description */
+"_br_3_logs_description" = "Um registro é uma categoria de arquivo que nos mostra as ações que você realizou que levaram a um erro. Nós só os usaremos para ajudar nossos engenheiros a corrigir erros.";
+
+/* ReportBug 3rd step (form): message shown if user disabled logs */
+"_br_3_logs_disabled" = "Os registros de erros nos ajudam a resolver seu problema. Se você não os incluir, talvez não possamos investigar completamente.";
+
+/* ReportBug success window: title text */
+"_br_success_title" = "Agradecemos seu comentário.";
+
+/* ReportBug success window: subtitle text */
+"_br_success_subtitle" = "Retornaremos assim que possível.";
+
+/* ReportBug success window: button */
+"_br_success_button" = "Entendi";
+
+/* ReportBug success window: title text */
+"_br_failure_title" = "Seu relatório não foi enviado";
+
+/* ReportBug success window: retry button */
+"_br_failure_button_retry" = "Tente novamente";
+
+/* ReportBug success window: troubleshoot button */
+"_br_failure_button_troubleshoot" = "Solução de problemas";
+
+/* Title of the view nudging users to update before filling Bug Report */
+"_update_view_title" = "Atualizar Proton VPN";
+
+/* Description text of the view nudging users to update before filling Bug Report */
+"_update_view_description" = "É provável você ter problemas em versões mais antigas do Proton VPN.";
+
+/* Action button of the view nudging users to update before filling Bug Report */
+"_update_view_button" = "Atualizar";
+
+/* Change mailbox password cell title */
+"_change_mailbox_password" = "Alterar senha da caixa de correio";
+
+/* Change password cell title */
+"_change_password" = "Alterar senha";
+
+/* Change password alert message */
+"_password_changed_successfully" = "A senha foi alterada.";
+
+/* Title of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. */
+"_ike_deprecation_alert_title" = "Ativar IKEv2?";
+
+/* Body of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message" = "Esse protocolo será removido em breve. Considere trocar para o protocolo Smart. Saiba mais";
+
+/* Message added to the IKEv2 deprecation alert when Advanced kill switch is enabled: continuing with IKEv2 changes the setting to Standard */
+"_ike_deprecation_alert_kill_switch_downgrade_message" = "A configuração do Kill Switch será alterada para Padrão.";
+
+/* Message added to the IKEv2 deprecation alert when split tunneling is switched on */
+"_disable_plutonium_message" = "Isso desativará o tunelamento dividido.";
+
+/* Link text for the hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message_link_text" = "Saiba mais";
+
+/* Button title for 'Continue with IKEv2' */
+"_ike_deprecation_alert_continue_button_title" = "Continuar com IKEv2";
+
+/* Button title for 'Enable Smart protocol' */
+"_ike_deprecation_alert_enable_smart_button_title" = "Ativar Smart Protocol";
+
+/* User is trying to connect to a server that is currently unavailable. (title) */
+"_location_not_available_title" = "Servidor indisponível";
+
+/* User is trying to connect to a server that is currently unavailable. (text) */
+"_location_not_available_text" = "O servidor foi removido. Tente conectar em outro servidor.";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. (title) */
+"_location_not_available_for_profile_title" = "Erro na conexão";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. %@ is the profile name (text) */
+"_location_not_available_for_profile_text" = "O servidor que você selecionou para '%@' está atualmente indisponível. Selecione um servidor diferente ou tente novamente.";
+
+/* User's OS version is no longer actively supported by Proton VPN (alert title) */
+"_operating_system_out_of_date_alert_title" = "Atualize seu software";
+
+/* Users' OS version is no longer actively supported by Proton VPN (alert text). %@1 is the name of the platform, like iOS or macOS. %@2 is the minimum version string that supports the next update. */
+"_operating_system_out_of_date_alert_description" = "Uma nova versão do Proton VPN está disponível. Para obter a atualização, você precisará primeiro atualizar seu dispositivo para %1$@ %2$@ ou versão posterior.";
+
+/* Home upsell carousel card title */
+"upsell_carousel_worldwide_title" = "Cobertura global";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_worldwide_subtitle" = "Mais de 1.700 localizações de servidores em 63 países";
+
+/* Home upsell carousel card title */
+"upsell_carousel_faster_browsing_title" = "Navegação mais rápida";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_faster_browsing_subtitle" = "Navegue em velocidades ainda maiores (até 10 Gbps)";
+
+/* Home upsell carousel card title */
+"upsell_carousel_streaming_title" = "Streaming";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_streaming_subtitle" = "Assista a seus filmes e programas de TV favoritos";
+
+/* Home upsell carousel card title */
+"upsell_carousel_netshield_title" = "NetShield";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_netshield_subtitle" = "Bloqueie anúncios, malware e rastreadores";
+
+/* Home upsell carousel card title */
+"upsell_carousel_secure_core_title" = "Secure Core";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_secure_core_subtitle" = "Adicione mais uma camada de criptografia à sua conexão de VPN";
+
+/* Home upsell carousel card title */
+"upsell_carousel_p2p_title" = "Suporte a P2P";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_p2p_subtitle" = "Baixe arquivos pelo BitTorrent e outros protocolos de compartilhamento de arquivos";
+
+/* Home upsell carousel card title */
+"upsell_carousel_devices_title" = "Proteja até 10 dispositivos";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_devices_subtitle" = "Segurança e privacidade em todos os seus dispositivos";
+
+/* Home upsell carousel card title */
+"upsell_carousel_tor_title" = "Tor com VPN";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_tor_subtitle" = "Use a rede Tor com sua conexão de VPN para ter mais privacidade";
+
+/* Home upsell carousel card title */
+"upsell_carousel_more_title" = "E muito mais...";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_more_subtitle" = "Desbloqueie recursos avançados de desempenho e privacidade";
+
+/* Error message: Catch-all error alert title. */
+"_generic_error_title" = "Erro";
+
+/* %@1 is description of the error, %@2 is an error code in the format "0x1234ABCD". */
+"_error_code_and_description" = "%1$@\n(Erro %2$@)";
+
+/* Error message: Catch-all error description. */
+"_generic_error_description" = "A operação não pôde ser completada.";
+
+/* Error alert title: a connection error has occurred. */
+"_connection_error_title" = "Erro de conexão";
+
+/* Error message: the user chose a server using a protocol that we no longer support, for example, by using an old connection profile. */
+"_connection_error_unexpected_protocol" = "A conexão que você escolheu usa um protocolo (%@) que não é mais suportado por este aplicativo. Escolha uma conexão diferente.";
+
+/* Error message: a problem occurred with certificate authentication, with a number of sub-errors that can occur. */
+"_connection_error_certificate_authentication" = "Ocorreu um problema de autenticação com o servidor.";
+
+/* Error message: a problem occurred while starting the VPN connection, with a number of sub-errors that can occur. */
+"_connection_error_tunnel_connection" = "Ocorreu um problema ao iniciar a VPN.";
+
+/* Error message: a problem occurred after the VPN connection was established, but before the authentication step with the connection agent completed. */
+"_connection_error_local_agent" = "Ocorreu um erro inesperado ao conectar.";
+
+/* Error message: the connection might have been established at one point, but the data is missing in order to display the proper connection state and/or maintain the connection. */
+"_connection_error_intent_missing" = "Não foi possível conectar com o servidor.";
+
+/* Error message: a problem occurred while building the VPN configuration, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration" = "Ocorreu um problema ao configurar a conexão da VPN.";
+
+/* Error message: the VPN configuration is missing something it needs, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration_invalid" = "There was a problem with the VPN configuration.";
+
+/* Error message: a problem occurred while setting up the VPN connection, with a number of sub-errors that can occur. They're included in the second part of the string. */
+"_connection_error_preparation" = "Ocorreu um problema ao preparar a conexão";
+
+/* Error message: the chosen server isn't available anymore. It could have been deleted from the list or gone into maintenance. */
+"_connection_error_server_missing" = "O servidor que você escolheu não está mais disponível. Escolha um servidor diferente.";
+
+/* Error message: we tried to connect, but something took too long. */
+"_connection_error_timeout" = "Encontramos um erro ao tentar conectar: ​​o servidor não respondeu a tempo. Tente novamente.";
+
+/* Error message: we tried sending a message to the connection provider, but it responded with an error. */
+"_provider_message_error" = "Houve um problema com a conexão.";
+
+/* The connection status text for widget when unprotected. */
+"widget_unprotected_header" = "Sem proteção";
+
+/* Text that appears as subtitle to the widget when user is creating it */
+"widget_tray_description" = "Verifique se você está conectado à VPN e tenha acesso rápido às suas conexões favoritas.";
+
+/* Recents section title */
+"widget_recents_title" = "Recentes";
+
+/* Recents section description */
+"widget_recents_description" = "Ver seu histórico de conexão aqui.";
+
+/* What's new screen section title */
+"widget_whats_new_title" = "Os widgets estão de volta";
+
+/* What's new screen section subtitle */
+"widget_whats_new_subtitle" = "Agora você pode visualizar e gerenciar sua conexão VPN sem sair da tela inicial.";
+
+/* Widget adoption modal title. */
+"_widgetAdoption_modal_title" = "Experimente o widget do Proton VPN";
+
+/* Widget adoption modal subtitle. */
+"_widgetAdoption_modal_subtitle" = "Verifique se você está conectado à VPN e acesse suas conexões padrão e favoritas a partir da tela inicial.";
+
+/* Widget adoption modal instructions header. */
+"_widgetAdoption_modal_instructions_header" = "Como adicionar o widget do Proton VPN";
+
+/* Widget adoption modal 1st instruction content. */
+"_widgetAdoption_modal_instruction_1" = "Pressione e mantenha pressionado em qualquer área da sua Tela Inicial";
+
+/* Widget adoption modal 2nd instruction content. */
+"_widgetAdoption_modal_instruction_2" = "Pressione o botão **Editar** e, em seguida, selecione **Adicionar Widget**";
+
+/* Widget adoption modal 3rd instruction content. */
+"_widgetAdoption_modal_instruction_3" = "Selecione ou pesquise por **Proton VPN**";
+
+/* Widget adoption modal 4th instruction content. */
+"_widgetAdoption_modal_instruction_4" = "Escolha seu widget favorito no carrossel e, em seguida, pressione **Adicionar o widget** para confirmar";
+
+/* Widget adoption modal CTA. */
+"_widgetAdoption_modal_instruction_button" = "Entendi";
+
+/* iOS: Settings account section card title for guest mode */
+"_make_the_move_to_privacy" = "Faça a mudança para a privacidade";
+
+/* iOS: Settings account section card description for guest mode */
+"_settings_new_account_card_description" = "Obtenha um gerenciador de senhas, e-mail e calendário criptografados e 1 GB de armazenamento em nuvem gratuitos com uma conta Proton.";
+
+/* iOS: Action account button on settings account section in guest mode */
+"_create_account_settings_title" = "Criar conta";
+
+/* iOS: Alert title for purchase attempt in guest mode */
+"_create_account_first_before_upgrade" = "Você precisa criar uma conta antes de poder fazer upgrade";
+
+/* iOS: Alert title for closing account creation flow */
+"_create_account_if_close_no_upgrade" = "Se você não criar uma conta, não poderá fazer upgrade para o VPN Plus";
+
+/* iOS: Cancel button on account creation flow */
+"_create_account_cancel_upgrade" = "Cancelar upgrade";
+
+/* iOS: Continue button on account creation flow */
+"_create_account_continue_creating" = "Continuar criando conta";
+
+/* iOS: Alert message after account creation in guest mode */
+"_account_created_title" = "Conta criada";
+
+/* iOS: Alert title for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode" = "Crie uma conta para continuar";
+
+/* iOS: Alert create account button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_create_account_button" = "Criar conta";
+
+/* iOS: Alert sign in button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_sign_in_button" = "Iniciar sessão";
+
+/* iOS: Alert cancel button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_cancel_button" = "Cancelar";
+
+/* Hermes Feature Upsell title within dedicated upsell screen */
+"_hermes_upsell_title" = "Personalização avançada da VPN";
+
+/* Hermes Feature Upsell description within dedicated upsell screen */
+"_hermes_upsell_description" = "Conecte-se usando um servidor DNS personalizado com VPN Plus.";
+
+/* Hermes Feature Upsell button content within dedicated upsell screen */
+"_hermes_upsell_button" = "Fazer upgrade";
+
+/* Hermes Feature Title within app settings screens */
+"_hermes_feature_title" = "DNS personalizado";
+
+/* Hermes Feature Window Title within dedicated Hermes Settings view */
+"_hermes_feature_windowTitle" = "Preferências";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "DNS personalizado";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Conecte-se à VPN com um sistema de nome de domínio (DNS) auto-hospedado ou de terceiros. Saiba mais";
+
+/* Hermes entities header within dedicated Hermes Settings view */
+"_hermes_entities_header" = "Servidores (%@)";
+
+/* Hermes entities Form header within dedicated Hermes Settings view */
+"_hermes_entities_form_header" = "Adicionar servidor DNS";
+
+/* Hermes entities Form placeholder within dedicated Hermes Settings view */
+"_hermes_entities_form_placeholder" = "192.0.2.0";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on macOS */
+"_hermes_entities_form_addButton" = "Adicionar";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on iOS */
+"_hermes_entities_form_addButton_full" = "Adicionar servidor DNS";
+
+/* Hermes entities Form description within dedicated Hermes Settings view */
+"_hermes_entities_form_description" = "Insira o endereço IPv4 do servidor";
+
+/* Hermes entities Form validation "Enter Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterAddress" = "Insira um endereço IPv4";
+
+/* Hermes entities Form validation "Enter Valid Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterValidAddress" = "Insira um endereço IPv4 válido";
+
+/* Hermes entities Form validation "Duplicate" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_duplicate" = "Servidor já adicionado";
+
+/* Hermes entities Form validation "Unexpected Error" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_unexpectedError" = "Ocorreu um erro inesperado.";
+
+/* Hermes entities double click to copy within dedicated Hermes Settings view */
+"_hermes_entities_copyAction" = "Dê um clique duplo para copiar";
+
+/* Hermes entities footnote with single entity within dedicated Hermes Settings view */
+"_hermes_entities_footnote_single" = "Se o seu servidor DNS personalizado não funcionar, o DNS VPN padrão da Proton VPN será usado.";
+
+/* Hermes entities footnote with multiple entities within dedicated Hermes Settings view */
+"_hermes_entities_footnote_multiple" = "Tentaremos conectar você a esses servidores em ordem. Se nenhum deles funcionar, o DNS da VPN será usado.";
+
+/* Hermes conflict notification title within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_title" = "Ativar DNS personalizado?";
+
+/* Hermes conflict notification description within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_description" = "Isso desativará o NetShield.";
+
+/* Hermes conflict notification title within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_title" = "Ativar NetShield?";
+
+/* Hermes conflict notification description within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_description" = "Isso desativará o DNS personalizado.";
+
+/* Hermes conflict notification description within alert when enabling NetShield and should reconnect */
+"_hermes_conflict_netshieldOnAndShouldReconnect_description" = "Isso desativará o DNS personalizado. Para aplicar as alterações, será necessária uma reconexão.";
+
+/* Hermes conflict notification 'enable and reconnect' action within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_enableAndReconnect" = "Ativar e reconectar";
+
+/* Hermes apply changes notification window title on macOS */
+"_hermes_applyChanges_windowTitle" = "Mudar configurações";
+
+/* Hermes apply changes notification alert title on iOS */
+"_hermes_applyChanges_alertTitle" = "Mudar configurações";
+
+/* Hermes settings cell client status is on */
+"_hermes_settings_isOn" = "Ligado";
+
+/* Hermes settings cell client status is off */
+"_hermes_settings_isOff" = "Desligado";
+
+/* Hermes apply changes notification window title */
+"_hermes_applyChanges_description" = "Sua conexão precisa ser reiniciada para aplicar esta modificação.";
+
+/* This leads to a menu where you can restore previous purchases. */
+"_payments_options" = "Opções de pagamentos";
+
+/* iOS: restore purchase in account view */
+"_restore_purchase" = "Restaurar compra";
+
+/* The detail text dispalyed in the payments options settings menu. */
+"_restore_purchase_detail" = "Se você não conseguir encontrar ou usar um plano ativo que você comprou anteriormente no aplicativo, você pode usar a opção \"Restaurar Compra\" para reativar quaisquer assinaturas anteriores.";
+
+/* Purchase was successfully restored in account settings */
+"_purchase_restored" = "Compra(s) restaurada(s). (Nome do plano: %@)";
+
+/* Purchase was successfully restored in account settings */
+"_transaction_recovered" = "Transação(s) recuperada(s).";
+
+/* No purchases were found or transactions recovered */
+"_payment_restoration_error" = "Nenhuma compra recuperável pôde ser encontrada no momento.";
+
+/* Current transaction is pending and may need approval from the account managing this one, i.e. from a parent or guardian. */
+"_payment_pending_error" = "A compra está pendente e estará disponível assim que aprovada.";
+
+/* There is no transaction log present */
+"_transaction_log_not_available_" = "Registro da transação não disponível";
+
+/* Transaction log entry in logs */
+"_transaction_log_" = "Registro da transação";
+
+/* Footer note that is visible across the whole flow of the PCAP session */
+"_pcap_capture_file_storage" = "O arquivo de diagnóstico fica armazenado no seu dispositivo e não é enviado para a Proton, a menos que você o compartilhe. Ele captura o tráfego da sua VPN, o que pode incluir os sites que você visita. [Saiba mais](%@)";
+
+/* Description of the PCAP feature presented to the user before they start the PCAP session */
+"_pcap_capture_feature_description" = "Reproduza um problema específico que você esteja enfrentando ao usar o Proton VPN para obter ajuda de nossa equipe de suporte ao cliente.\n\nO aplicativo criará um arquivo contendo detalhes técnicos sobre sua conexão VPN.";
+
+/* Directions to the user shown on the active PCAP session view */
+"_pcap_capture_session_directions" = "Reproduza o problema e, em seguida, interrompa a captura.";
+
+/* Format: mm:ss / mm:ss. Left hand side is the counter, right hand side is the maximum allowed time */
+"_pcap_capture_session_duration" = "%@ / %@";
+
+/* Header of the active PCAP session view */
+"_pcap_capture_session_capturing" = "Capturando";
+
+/* Header of the pending PCAP session view */
+"_pcap_capture_session_pending" = "Conexão pendente";
+
+/* Button title on the PCAP export view. Presents a share sheet to save the file outside of the app */
+"_pcap_capture_session_export" = "Salvar arquivo";
+
+/* Header of the PCAP export view */
+"_pcap_capture_session_captured" = "Capturado sessão de VPN";
+
+/* `it` refers to the exportable `<date>.pcap` file that is available while user sees this text */
+"_pcap_capture_file_sharing" = "You can now share it with our customer support by attaching it in your conversation, or by storing it securely on [Proton Drive](%@) and sharing a public link.";
+
+/* Button title in the PCAP view. Starts the PCAP session */
+"_pcap_capture_session_start" = "Iniciar";
+
+/* Button title in the PCAP view. Stops the PCAP session */
+"_pcap_capture_session_stop" = "Parar";
+
+/* Title of an alert when user starts the PCAP session */
+"_pcap_capture_session_should_start_session" = "Iniciar captura de sessão de VPN?";
+
+/* Description of an alert when user starts the PCAP session */
+"_pcap_capture_session_issue_reproduction" = "If possible, apply the same settings and type of connection you used when you first faced the issue.\n\nAim to reproduce the issue in the same way it first happened (browsing the web, using an app, etc.)\n\nWhen you’ve reproduced the issue, you can stop the capture and share the file with the customer support team.";
+
+/* Description of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_description" = "The file will not be stored in the app. Make sure you’ve exported it before discarding.";
+
+/* Title of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_title" = "Descartar arquivo?";
+
+/* Button title in an alert */
+"_pcap_capture_discard_button" = "Descartar arquivo";
+
+/* Commonly used title of a button */
+"_got_it" = "Entendi";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage" = "Espaço de armazenamento insuficiente";
+
+/* Description of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage_action_description" = "Você precisa de pelo menos 200 MB de espaço disponível para iniciar uma captura";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_failed" = "Falha na captura";
+
+/* Title of the alert shown when the VPN server refuses one of the user's requested settings */
+"_local_agent_setting_refused_title" = "Configuração não aplicada";
+
+/* Alert body shown when the server refuses a named setting. %@ is the setting name, e.g. NetShield */
+"_local_agent_setting_refused_message" = "%@ não é uma configuração disponível para esta conexão.";
+
+/* Alert body shown when the server refuses a setting the app doesn't surface as a named control */
+"_local_agent_setting_refused_message_generic" = "Uma das suas configurações não está disponível para esta conexão e foi desativada.";
+
+/* Question asked by the Net Promoter Score survey modal */
+"nps_modal_title" = "Qual a probabilidade de você recomendar o Proton VPN a um amigo?";
+
+/* Title label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_for_sharing" = "Obrigado por compartilhar";
+
+/* Subtitle label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_subtitle" = "Seu feedback nos ajuda a melhorar o Proton VPN.";
+
+/* Caption under the low end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_lower_bound" = "0 é muito improvável";
+
+/* Caption under the high end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_upper_bound" = "10 é muito provável";
+
+/* Label above the optional free-form field of the Net Promoter Score survey */
+"nps_modal_comment_title" = "Diga-nos por que você deu essa classificação";
+
+/* Caption marking the Net Promoter Score comment field as not required */
+"nps_modal_comment_optional" = "Opcional";
+
+/* Button that submits the Net Promoter Score survey answer */
+"nps_modal_submit" = "Compartilhar anonimamente";

@@ -1,0 +1,103 @@
+//
+//  DependencyContainer.swift
+//  ProtonVPN - Created on 09/09/2019.
+//
+//  Copyright (c) 2019 Proton Technologies AG
+//
+//  This file is part of ProtonVPN.
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+//
+
+import Dependencies
+import Ergonomics
+import Foundation
+import LegacyCommon
+import UIKit
+
+// FUTURETODO: clean up objects that are possible to re-create if memory warning is received
+
+final class DependencyContainer: Container {
+    static var shared: DependencyContainer = .init()
+
+    // Singletons
+    private lazy var navigationService = NavigationService(self)
+    private lazy var appSessionManager = AppSessionManagerImplementation(factory: self)
+
+    // Refreshes app data at predefined time intervals
+    private lazy var refreshTimer: AppSessionRefreshTimer = AppSessionRefreshTimerImplementation(
+        factory: self,
+        refreshIntervals: (
+            full: AppConstants.Time.fullServerRefresh,
+            loads: AppConstants.Time.serverLoadsRefresh,
+            account: AppConstants.Time.userAccountRefresh,
+            streaming: AppConstants.Time.streamingInfoRefresh,
+            partners: AppConstants.Time.partnersInfoRefresh
+        ),
+        delegate: self
+    )
+
+    // Instance of DynamicBugReportManager is persisted because it has a timer that refreshes config from time to time.
+    lazy var dynamicBugReportManager = DynamicBugReportManager()
+
+    // MARK: - Init
+
+    override init() {
+        super.init()
+        // Some classes depend on shared container from vpncore directly
+        Container.sharedContainer = self
+    }
+}
+
+extension DependencyContainer: AppSessionRefreshTimerDelegate {}
+
+// MARK: NavigationServiceFactory
+
+extension DependencyContainer: NavigationServiceFactory {
+    func makeNavigationService() -> NavigationService {
+        navigationService
+    }
+}
+
+// MARK: SettingsServiceFactory
+
+extension DependencyContainer: SettingsServiceFactory {
+    func makeSettingsService() -> SettingsService {
+        navigationService
+    }
+}
+
+// MARK: AppSessionManagerFactory
+
+extension DependencyContainer: AppSessionManagerFactory {
+    func makeAppSessionManager() -> AppSessionManager {
+        appSessionManager
+    }
+}
+
+// MARK: AppSessionRefreshTimerFactory
+
+extension DependencyContainer: AppSessionRefreshTimerFactory {
+    func makeAppSessionRefreshTimer() -> AppSessionRefreshTimer {
+        refreshTimer
+    }
+}
+
+// MARK: - AppSessionRefresherFactory
+
+extension DependencyContainer: AppSessionRefresherFactory {
+    func makeAppSessionRefresher() -> AppSessionRefresher {
+        appSessionManager
+    }
+}

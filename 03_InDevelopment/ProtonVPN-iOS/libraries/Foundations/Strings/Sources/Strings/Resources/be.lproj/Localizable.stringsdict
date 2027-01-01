@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>welcome_screen_feature_devices</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Да %#@VARIABLE@ адначасова</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d прылада</string>
+        <key>few</key>
+        <string>%d прылады</string>
+        <key>many</key>
+        <string>%d прылад</string>
+        <key>other</key>
+        <string>%d прылад</string>
+      </dict>
+    </dict>
+    <key>welcome_screen_feature_servers_countries</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@num_servers@ у %#@num_countries@</string>
+      <key>num_countries</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d краіне</string>
+        <key>few</key>
+        <string>%d краінах</string>
+        <key>many</key>
+        <string>%d краінах</string>
+        <key>other</key>
+        <string>%d краінах</string>
+      </dict>
+      <key>num_servers</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>Больш за %d новы сервер</string>
+        <key>few</key>
+        <string>Больш за %d новыя серверы</string>
+        <key>many</key>
+        <string>Больш за %d новых сервераў</string>
+        <key>other</key>
+        <string>Больш за %d новых сервераў</string>
+      </dict>
+    </dict>
+    <key>modals_upsell_all_countries_feature_multipleDevices</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>one</key>
+        <string>Абараняйце да %d прылады</string>
+        <key>few</key>
+        <string>Абараняйце да %d прылад</string>
+        <key>many</key>
+        <string>Абараняйце да %d прылад</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>Абараняйце да %d прылад</string>
+      </dict>
+    </dict>
+    <key>modals_upsell_all_countries_title</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Атрымайце доступ да %#@num_servers@ у %#@num_countries@</string>
+      <key>num_countries</key>
+      <dict>
+        <key>one</key>
+        <string>%d краіне</string>
+        <key>few</key>
+        <string>%d краінах</string>
+        <key>many</key>
+        <string>%d краінах</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>%d краінах</string>
+      </dict>
+      <key>num_servers</key>
+      <dict>
+        <key>one</key>
+        <string>%d бяспечны сервер</string>
+        <key>few</key>
+        <string>%d бяспечныя серверы</string>
+        <key>many</key>
+        <string>%d бяспечных сервераў</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>%d бяспечных сервераў</string>
+      </dict>
+    </dict>
+    <key>modals_new_upsell_all_countries_subtitle</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Разблакіруйце %#@num_servers@ у %#@num_countries@ з дапамогай VPN Plus.</string>
+      <key>num_countries</key>
+      <dict>
+        <key>one</key>
+        <string>%d краіне</string>
+        <key>few</key>
+        <string>%d краінах</string>
+        <key>many</key>
+        <string>%d краінах</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>%d краінах</string>
+      </dict>
+      <key>num_servers</key>
+      <dict>
+        <key>one</key>
+        <string>больш за %d бяспечны сервер</string>
+        <key>few</key>
+        <string>больш за %d бяспечныя серверы</string>
+        <key>many</key>
+        <string>больш за %d бяспечных сервераў</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>%d бяспечных сервераў</string>
+      </dict>
+    </dict>
+    <key>subscription_upgrade_option1</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Сотні сервераў у %#@num_countries@</string>
+      <key>num_countries</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d краіне</string>
+        <key>few</key>
+        <string>%d краінах</string>
+        <key>many</key>
+        <string>%d краінах</string>
+        <key>other</key>
+        <string>%d краінах</string>
+      </dict>
+    </dict>
+    <key>subscription_upgrade_option2</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Падключайце да %#@num_devices@ адначасова</string>
+      <key>num_devices</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d прылады</string>
+        <key>few</key>
+        <string>%d прылад</string>
+        <key>many</key>
+        <string>%d прылад</string>
+        <key>other</key>
+        <string>%d прылад</string>
+      </dict>
+    </dict>
+    <key>maximum_device_plan_limit_part_2</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string> для адначасовага падключэння да %#@num_devices@.</string>
+      <key>num_devices</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d прыладу</string>
+        <key>few</key>
+        <string>%d прыладах</string>
+        <key>many</key>
+        <string>%d прыладах</string>
+        <key>other</key>
+        <string>%d прыладах</string>
+      </dict>
+    </dict>
+    <key>search_upsell_title</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Атрымайце доступ да %#@num_countries@</string>
+      <key>num_countries</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d краіны</string>
+        <key>few</key>
+        <string>%d краін</string>
+        <key>many</key>
+        <string>%d краін</string>
+        <key>other</key>
+        <string>%d краін</string>
+      </dict>
+    </dict>
+    <key>_vpnauth_too_many_certs_retry_after</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>Вы змяняеце налады занадта часта. Паўтарыце спробу праз %d хвіліну.</string>
+        <key>few</key>
+        <string>Вы змяняеце налады занадта часта. Паўтарыце спробу праз %d хвіліны.</string>
+        <key>many</key>
+        <string>Вы змяняеце налады занадта часта. Паўтарыце спробу праз %d хвілін.</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>other</key>
+        <string>Вы змяняеце налады занадта часта. Паўтарыце спробу праз %d хвілін.</string>
+      </dict>
+    </dict>
+    <key>_countries_count_plus</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>Больш за %d краіну</string>
+        <key>few</key>
+        <string>Больш за %d краіны</string>
+        <key>many</key>
+        <string>Больш за %d краін</string>
+        <key>other</key>
+        <string>Больш за %d краін</string>
+      </dict>
+    </dict>
+    <key>_countries_count</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d краіна</string>
+        <key>few</key>
+        <string>%d краіны</string>
+        <key>many</key>
+        <string>%d краін</string>
+        <key>other</key>
+        <string>%d краін</string>
+      </dict>
+    </dict>
+    <key>_plans_connections</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d падключэнне</string>
+        <key>few</key>
+        <string>%d падключэнні</string>
+        <key>many</key>
+        <string>%d падключэнняў</string>
+        <key>other</key>
+        <string>%d падключэнняў</string>
+      </dict>
+    </dict>
+    <key>_netshield_stats_ads_blocked</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>рэклама
+заблакіравана</string>
+        <key>few</key>
+        <string>рэкламы
+заблакіравана</string>
+        <key>many</key>
+        <string>рэклам
+заблакіравана</string>
+        <key>other</key>
+        <string>рэклам
+заблакіравана</string>
+      </dict>
+    </dict>
+    <key>_netshield_stats_trackers_stopped</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>праграма
+сачэння
+спынена</string>
+        <key>few</key>
+        <string>праграмы
+сачэння
+спынена</string>
+        <key>many</key>
+        <string>праграм
+сачэння
+спынена</string>
+        <key>other</key>
+        <string>праграм
+сачэння
+спынена</string>
+      </dict>
+    </dict>
+    <key>_step_of</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@STEP@ %#@STEPS@</string>
+      <key>STEPS</key>
+      <dict>
+        <key>one</key>
+        <string>з %d</string>
+        <key>few</key>
+        <string>з %d</string>
+        <key>many</key>
+        <string>з %d</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>з %d</string>
+      </dict>
+      <key>STEP</key>
+      <dict>
+        <key>one</key>
+        <string>Крок %d</string>
+        <key>few</key>
+        <string>Крок %d</string>
+        <key>many</key>
+        <string>Крок %d</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>Крок %d</string>
+      </dict>
+    </dict>
+    <key>free_connections_modal_subtitle</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@VARIABLE@</string>
+      <key>VARIABLE</key>
+      <dict>
+        <key>one</key>
+        <string>Размяшчэнні бясплатных сервераў (%d)</string>
+        <key>few</key>
+        <string>Размяшчэнні бясплатных сервераў (%d)</string>
+        <key>many</key>
+        <string>Размяшчэнні бясплатных сервераў (%d)</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>other</key>
+        <string>Размяшчэнні бясплатных сервераў (%d)</string>
+      </dict>
+    </dict>
+    <key>plan_duration_month</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@plan_duration_month@</string>
+      <key>plan_duration_month</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d месяц</string>
+        <key>few</key>
+        <string>%d месяцы</string>
+        <key>many</key>
+        <string>%d месяцаў</string>
+        <key>other</key>
+        <string>%d месяцаў</string>
+      </dict>
+    </dict>
+    <key>upsell_countries_connect_to</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>Падключыцца да %#@num_countries@</string>
+      <key>num_countries</key>
+      <dict>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>other</key>
+        <string>%d краінах</string>
+        <key>one</key>
+        <string>%d краіне</string>
+        <key>few</key>
+        <string>%d краінах</string>
+        <key>many</key>
+        <string>%d краінах</string>
+      </dict>
+    </dict>
+    <key>plan_duration_year</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@plan_duration_year@</string>
+      <key>plan_duration_year</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>%d год</string>
+        <key>few</key>
+        <string>%d гады</string>
+        <key>many</key>
+        <string>%d гадоў</string>
+        <key>other</key>
+        <string>%d гадоў</string>
+      </dict>
+    </dict>
+    <key>plutonium_others</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@plutonium_others@</string>
+      <key>plutonium_others</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>NSStringFormatValueTypeKey</key>
+        <string>d</string>
+        <key>one</key>
+        <string>+ %d іншая</string>
+        <key>few</key>
+        <string>+ %d іншыя</string>
+        <key>many</key>
+        <string>+ %d іншых</string>
+        <key>other</key>
+        <string>+ %d іншых</string>
+      </dict>
+    </dict>
+  </dict>
+</plist>

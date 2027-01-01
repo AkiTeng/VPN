@@ -1,0 +1,232 @@
+//
+//  Created on 18/05/2023.
+//
+//  Copyright (c) 2023 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import ComposableArchitecture
+import Localization
+import SettingsShared
+import Strings
+import SwiftUI
+import Theme
+
+struct SettingsView: View {
+    // Remove default leading indentation and add padding above and below the header
+    private let sectionHeaderInsets = EdgeInsets(top: .themeSpacing12, leading: 0, bottom: .themeSpacing12, trailing: 0)
+
+    @Bindable var store: StoreOf<SettingsFeature>
+
+    init(store: StoreOf<SettingsFeature>) {
+        self.store = store
+    }
+
+    init() {
+        self.store = .init(initialState: .init(
+            netShield: .off,
+            killSwitch: .off,
+            protocolSettings: ProtocolSettingsFeature.State(),
+            theme: .auto
+        )) {
+            SettingsFeature()
+        }
+    }
+
+    struct ChildFeature {
+        let icon: Image
+        let title: String
+        let accessory: Accessory.Style
+    }
+
+    private func makeCell(
+        for feature: SettingsView.ChildFeature,
+        value: LocalizedStringConvertible?,
+        action: SettingsFeature.Action? = nil
+    ) -> SettingsCell {
+        SettingsCell(
+            icon: feature.icon,
+            content: .standard(title: feature.title, value: value?.localizedDescription),
+            accessory: Accessory(style: feature.accessory),
+            onTap: {
+                if let action {
+                    store.send(action)
+                }
+            }
+        )
+    }
+
+    let features = (
+        netShield: ChildFeature(icon: Theme.Asset.icNetshield.swiftUIImage, title: Localizable.settingsTitleNetshield, accessory: .disclosure),
+        killSwitch: ChildFeature(icon: Theme.Asset.icKillswitch.swiftUIImage, title: Localizable.settingsTitleKillSwitch, accessory: .disclosure),
+
+        vpnProtocol: ChildFeature(icon: Theme.Asset.Icons.servers.swiftUIImage, title: Localizable.settingsTitleProtocol, accessory: .disclosure),
+        vpnAccelerator: ChildFeature(icon: Theme.Asset.Icons.rocket.swiftUIImage, title: Localizable.settingsTitleVpnAccelerator, accessory: .disclosure),
+        advanced: ChildFeature(icon: Theme.Asset.Icons.sliders.swiftUIImage, title: Localizable.settingsTitleAdvanced, accessory: .disclosure),
+
+        theme: ChildFeature(icon: Theme.Asset.Icons.circleHalfFilled.swiftUIImage, title: Localizable.settingsTitleTheme, accessory: .disclosure),
+        betaAccess: ChildFeature(icon: Theme.Asset.Icons.keySkeleton.swiftUIImage, title: Localizable.settingsTitleBetaAccess, accessory: .disclosure),
+        widget: ChildFeature(icon: Theme.Asset.Icons.grid2.swiftUIImage, title: Localizable.settingsTitleWidget, accessory: .disclosure),
+
+        supportCenter: ChildFeature(icon: Theme.Asset.Icons.lifeRing.swiftUIImage, title: Localizable.settingsTitleSupportCenter, accessory: .externalLink),
+        reportAnIssue: ChildFeature(icon: Theme.Asset.Icons.bug.swiftUIImage, title: Localizable.settingsTitleReportIssue, accessory: .disclosure),
+        debugLogs: ChildFeature(icon: Theme.Asset.Icons.code.swiftUIImage, title: Localizable.settingsTitleDebugLogs, accessory: .disclosure),
+
+        censorship: ChildFeature(icon: Theme.Asset.Icons.users.swiftUIImage, title: Localizable.settingsTitleCensorship, accessory: .externalLink),
+        rateProtonVPN: ChildFeature(icon: Theme.Asset.Icons.star.swiftUIImage, title: Localizable.settingsTitleRate, accessory: .disclosure),
+
+        restoreDefault: ChildFeature(icon: Theme.Asset.Icons.arrowRotateRight.swiftUIImage, title: Localizable.settingsTitleRestoreDefaultSettings, accessory: .none),
+
+        signOut: ChildFeature(icon: Theme.Asset.Icons.arrowInToRectangle.swiftUIImage, title: Localizable.settingsTitleSignOut, accessory: .none)
+    )
+
+    var body: some View {
+        NavigationStack(path: $store.scope(state: \.path, action: \.path)) {
+            List {
+                listOffsetView // Adding top padding to the List itself breaks navigation title animations
+                accountSection
+                featuresSection
+                connectionSection
+                generalSection
+                supportSection
+                improveProtonSection
+                restoreDefaultsSection
+                signOutSection
+                Section(footer: footerView, content: { EmptyView() })
+            }
+            .hidingScrollBackground
+            .background(Color(.background, .strong).ignoresSafeArea())
+            .navigationBarTitleDisplayMode(.large)
+            .navigationTitle(Localizable.settingsTitle)
+        } destination: { store in
+            switch store.case {
+            case let .netShield(store):
+                NetShieldSettingsView(store: store)
+            case let .killSwitch(store):
+                KillSwitchSettingsView(store: store)
+            case let .protocol(store):
+                ProtocolSettingsView(store: store)
+            case let .theme(store):
+                ThemeSettingsView(store: store)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func section(named name: String? = nil, @ViewBuilder content: @escaping () -> some View) -> some View {
+        if let name {
+            Section(content: content, header: { sectionHeader(named: name) })
+        } else {
+            Section(content: content)
+        }
+    }
+
+    private func sectionHeader(named name: String) -> some View {
+        Text(name)
+            .themeFont(.body2())
+            .foregroundColor(Color(.text, .weak))
+            .textCase(nil) // Disable upper-casing section titles (on by default)
+            .listRowInsets(sectionHeaderInsets)
+    }
+
+    private var listOffsetView: some View {
+        Section(footer: Spacer(), content: { EmptyView() })
+    }
+
+    private var footerView: some View {
+        HStack {
+            Spacer()
+            Text(Localizable.settingsAppVersion(store.appVersion))
+                .themeFont(.caption())
+                .foregroundColor(Color(.text, .weak))
+                .multilineTextAlignment(.center)
+            Spacer()
+        }
+        .padding(.bottom, .themeSpacing32)
+    }
+
+    // MARK: Section Views
+
+    private var accountSection: some View {
+        section(named: Localizable.settingsSectionTitleAccount) {
+            SettingsCell(
+                icon: Asset.avatar.swiftUIImage,
+                content: .multiline(title: "Eric Norbert", subtitle: "eric.norbert@proton.me"),
+                accessory: .disclosure
+            )
+        }
+    }
+
+    private var featuresSection: some View {
+        section(named: Localizable.settingsSectionTitleFeatures) {
+            makeCell(for: features.netShield, value: store.netShield, action: .netShieldTapped)
+            makeCell(for: features.killSwitch, value: store.killSwitch, action: .killSwitchTapped)
+        }
+    }
+
+    private var connectionSection: some View {
+        section(named: Localizable.settingsSectionTitleConnection) {
+            makeCell(for: features.vpnProtocol, value: store.protocolSettings.connectionProtocol, action: .protocolTapped)
+            makeCell(for: features.vpnAccelerator, value: NetShieldSettingsFeature.State.on)
+            makeCell(for: features.advanced, value: nil)
+        }
+    }
+
+    private var generalSection: some View {
+        section(named: Localizable.settingsSectionTitleGeneral) {
+            makeCell(for: features.theme, value: store.theme, action: .themeTapped)
+            makeCell(for: features.betaAccess, value: nil)
+            makeCell(for: features.widget, value: nil)
+        }
+    }
+
+    private var supportSection: some View {
+        section(named: Localizable.settingsSectionTitleSupport) {
+            makeCell(for: features.supportCenter, value: nil)
+            makeCell(for: features.reportAnIssue, value: nil)
+            makeCell(for: features.debugLogs, value: nil)
+        }
+    }
+
+    private var improveProtonSection: some View {
+        section(named: Localizable.settingsSectionTitleImproveProton) {
+            makeCell(for: features.censorship, value: nil)
+            makeCell(for: features.rateProtonVPN, value: nil)
+        }
+    }
+
+    private var restoreDefaultsSection: some View {
+        section {
+            makeCell(for: features.restoreDefault, value: nil)
+        }
+    }
+
+    private var signOutSection: some View {
+        section {
+            makeCell(for: features.signOut, value: nil)
+        }
+    }
+}
+
+#Preview {
+    SettingsView(store: Store(
+        initialState: SettingsFeature.State(
+            netShield: .on,
+            killSwitch: .off,
+            protocolSettings: .init(protocol: .smartProtocol, connectionState: .disconnected, reconnectionAlert: nil),
+            theme: .light
+        ),
+        reducer: { SettingsFeature() }
+    ))
+}

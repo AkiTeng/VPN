@@ -1,0 +1,3486 @@
+/* Common word */
+"_cancel" = "Peruuta";
+
+/* Common word */
+"_connect" = "Yhdistä";
+
+/* Common word */
+"_connected" = "Yhdistetty";
+
+/* Common word */
+"_delete" = "Poista";
+
+/* Common word */
+"_disconnect" = "Katkaise";
+
+/* Common word */
+"_disconnected" = "Ei yhdistetty";
+
+/* Status of VPN connection reported by Siri */
+"_disconnecting" = "Katkaistaan yhteyttä";
+
+/* Common word */
+"_done" = "Valmis";
+
+/* Common word */
+"_edit" = "Muokkaa";
+
+/* Common word */
+"_ok" = "OK";
+
+/* Common word */
+"_save" = "Tallenna";
+
+/* Common word */
+"_unavailable" = "Ei käytettävissä";
+
+/* Common word */
+"_success" = "Suoritettu";
+
+/* Common word */
+"_not_found" = "Ei löytynyt";
+
+/* Proton VPN Connected - used in Notifications */
+"_proton_vpn_connected" = "Proton VPN yhdistetty";
+
+/* Description of the expand/collapse button used by accessibility Voice Over */
+"_expand_list_of_servers" = "Laajenna palvelinluettelo";
+
+"_collapse_list_of_servers" = "Pienennä palvelinlista";
+
+/* Description of the upsell icon button for VoiceOver */
+"_vpnPlus_upsell_accessibility" = "VPN Plus";
+
+/* Used as a title in alerts/modals */
+"_warning" = "Varoitus";
+
+/* Button in many places in both iOS and MacOS apps */
+"_upgrade" = "Päivitä tilaus";
+
+/* iOS: Plan selection during plan upgarde, button insettings screen */
+"_upgrade_subscription" = "Päivitä tilaus";
+
+/* MacOS: Settings -> Account. Button leading to web interface. */
+"_manage_subscription" = "Hallitse tilausta";
+
+/* iOS & MacOS: text near country or server; MacOS: title of several alerts */
+"_upgrade_required" = "Vaatii tilauspäivityksen";
+
+/* MacOS: voice over indication for a country or server on maintenance */
+"_on_maintenance" = "Huollossa";
+
+/* iOS & MacOS: text that requires restart connection */
+"_reconnection_required" = "Uudelleenyhdistys vaaditaan";
+
+/* Users must be disconnected to switch accounts. This is the title of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_required" = "Katkaise yhteys jatkaaksesi";
+
+/* Users must be disconnected to switch accounts. This is the description of an alert shown when attempting to sign in or create an account while using guest mode and connected to the VPN. */
+"_disconnect_to_sign_in_description" = "Sinun on katkaistava VPN-yhteytesi kirjautuaksesi tai luodaksesi tilin.";
+
+/* Server status in many places in iOS and MacOS apps */
+"_maintenance" = "Huollossa";
+
+/* MacOS: quit application button in custom status menu */
+"_quit" = "Sulje";
+
+/* MacOS: alert show before quitting app if VPN is connected */
+"_quit_warning" = "Sovelluksen lopetus katkaisee VPN-yhteyden. Haluatko jatkaa?";
+
+/* Common word */
+"_enabled" = "Käytössä";
+
+/* Common word */
+"_enable" = "Ota käyttöön";
+
+/* Common word */
+"_disabled" = "Ei käytössä";
+
+/* Button in some alerts */
+"_disable" = "Poista käytöstä";
+
+/* Button in Kill switch error alert */
+"_report" = "Ilmoita";
+
+/* Button in Kill switch error alert */
+"_ignore" = "Ohita";
+
+"_continue" = "Jatka";
+
+/* Button in some alerts */
+"_show_instructions" = "Näytä ohjeet";
+
+/* iOS: quick connect widget */
+"_network_unreachable" = "Verkkoa ei tavoiteta";
+
+/* Title in no internet alert */
+"_not_connected_to_the_internet" = "VPN-yhteyttä ei voida muodostaa, koska et ole yhteydessä Internetiin.";
+
+/* MacOS: alert before disconnection on protocol and/or SecureCore state change */
+"_vpn_connection_active" = "VPN-yhteys on aktiivinen";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (title) */
+"_vpn_protocol_not_supported_title" = "VPN-protokollaa ei tueta";
+
+/* User is trying to switch to a VPN protocol that isn't supported on the current server (text) */
+"_vpn_protocol_not_supported_text" = "VPN-protokolla ei sovellu valitsemallesi yhteydelle. Yhdistä vaihtamalla protokollaa tai palvelinta.";
+
+/* iOS: button in settings screen */
+"_log_out" = "Kirjaudu ulos";
+
+/* iOS: Logout alert */
+"_log_out_warning" = "Uloskirjautuminen päättää VPN-istuntosi.";
+
+/* MacOS: Logout alert */
+"_log_out_warning_long" = "Uloskirjautuminen katkaisee aktiivisen VPN-yhteyden. Haluatko jatkaa?";
+
+/* Warning text that changing the VPN protocol will require the current VPN session to be disconnected */
+"_change_protocol_disconnect_warning" = "Protokollan vaihto päättää nykyisen VPN-istunnon.";
+
+/* Slogan text under the logo in may places in iOS and MacOS apps */
+"_loading_screen_slogan" = "Turvallinen Internet kaikkialla";
+
+/* Main mac app menu item */
+"_report_an_issue" = "Ilmoita ongelmasta...";
+
+/* Main app menu; User with \Proton VPN\ inside the same main menu as a name for item that opens help page. */
+"_help" = "Tuki";
+
+/* MacOS: link in login screen */
+"_learn_more" = "Lue lisää";
+
+/* iOS: Status view */
+"_ip" = "IP-osoite";
+
+/* Common word */
+"_close" = "Sulje";
+
+/* Changing settings title */
+"_change_settings" = "Muuta asetuksia";
+
+/* Suggest the user to upgrade account for new features */
+"_get_plus_for_feature" = "Hanki Proton VPN Plus käyttääksesi tätä ja muita ominaisuuksia.";
+
+/* Display more information */
+"_more_info" = "Lue lisää";
+
+/* Display less information */
+"_less_info" = "Vähemmän tietoja";
+
+/* Text addressing to contact costumer support on several sites of the app */
+"_contact_our_support" = "Ota yhteyttä tukeen";
+
+"_turn_on" = "Ota käyttöön";
+
+"_not_now" = "Ei nyt";
+
+"_allow" = "Salli";
+
+/* %@ is an IP address e.g. IP: 123.45.67.890 */
+"_ip_value" = "IP: %@";
+
+/* %@ is an IP address e.g. Public IP: 123.45.67.890 */
+"_public_ip" = "Julkinen IP: %@";
+
+/* Several places in both iOS and Mac apps */
+"_quick_connect" = "Pikayhteys";
+
+/* Title of the change server button */
+"_change_server" = "Vaihda palvelinta";
+
+/* Used in many places in MacOS app */
+"_secure_core" = "Secure Core";
+
+/* Used in MacOS app for Secure core button in quick settings to turn on */
+"_secure_core_status_on" = "Secure Core käytössä";
+
+/* Used in MacOS app for Secure core button in quick settings to turn off */
+"_secure_core_status_off" = "Secure Core ei käytössä";
+
+/* %@ is a country e.g. Secure Core Switzerland */
+"_secure_core_country" = "Secure Core %@";
+
+/* Profile create/edit menu */
+"_country" = "Maa";
+
+"_show_protonvpn" = "Näytä Proton VPN";
+
+/* Main mac app menu item */
+"_clear_application_data" = "Tyhjennä sovelluksen tiedot";
+
+/* Main mac app menu item */
+"_system_extension_tutorial_menu_item" = "Järjestelmälaajennuksen opas";
+
+/* MacOS: connecting overlay */
+"_preparing_connection" = "Tarkistetaan palvelinten tavoitettavuutta";
+
+/* iOS: main button in tabbar during connecting to vpn phase */
+"_connecting" = "Yhdistetään";
+
+"_connectingDotDotDot" = "Yhdistetään...";
+
+/* iOS: countries list section header */
+"_countries_free" = "Ilmaismaat";
+
+/* iOS: countries list section header */
+"_countries_premium" = "Premium-maat";
+
+/* MacOS: connecting overlay. %@ is a failure or timeout e.g. Connecting failed */
+"_connecting_vpn" = "Yhdistäminen %@";
+
+/* MacOS: connecting overlay. %@ is a country followed by a server e.g. Connecting to Switzerland CH#1. iOS: String in connection status screen. %@ is a country followed by `>> second country` in case it is a connection with SecureCore */
+"_connecting_to" = "Yhdistetään palvelimeen %@";
+
+"_reconnecting_to" = "Uudelleenyhdistetään palvelimeen %@";
+
+/* iOS status view */
+"_connected_to" = "Yhdistetty palvelimeen";
+
+/* macOS: Text on connection overlay shown after connection timed out */
+"_connection_timed_out" = "Yhteys aikakatkaistiin";
+
+/* Text that should be bold in _connection_timed_out string */
+"_connection_timed_out_bold" = "aikakatkaistu";
+
+/* %@ is a country followed by a server e.g. Connected to Switzerland CH#1 */
+"_connected_to_vpn" = "Yhdistetty sijaintiin %@";
+
+/* iOS: connection bar; Main mac app menu item; */
+"_not_connected" = "Ei yhdistetty";
+
+/* macOS overlay when reconnecting & text in main window */
+"_you_are_not_protected" = "Yhteyttäsi ei ole suojattu";
+
+/* macos header title when authentication is needed */
+"_header_auth_required" = "Authentication required";
+
+/* macos header subtitle when authentication is needed */
+"_header_vpn_traffic_blocked" = "VPN traffic is blocked until you authenticate.";
+
+/* MacOS: button in connecting overlay */
+"_try_again" = "Yritä uudelleen";
+
+"_try_again_without_killswitch" = "Poista tappokytkin käytöstä ja yritä uudelleen";
+
+/* Button in some alerts */
+"_retry" = "Yritä uudelleen";
+
+/* iOS: section header in countries list */
+"_free_servers" = "Ilmaispalvelimet";
+
+/* iOS: section header in countries list */
+"_plus_servers" = "Plus-palvelimet";
+
+/* iOS: section header in countries list */
+"_test_servers" = "TEST-palvelimet";
+
+/* MacOS: connecting overlay */
+"_initializing_connection" = "Valmistellaan yhteyttä...";
+
+/* MacOS: connecting overlay */
+"_successfully_connected" = "Yhteys muodostettu";
+
+/* MacOS: connecting overlay */
+"_failed" = "epäonnistui";
+
+/* Connection error translation. iOS quick connect widget: text shown on error. */
+"_connection_failed" = "Yhteys epäonnistui";
+
+/* iOS status view */
+"_security" = "Turvallisuus";
+
+/* iOS status view */
+"_session_time" = "Istunnon kesto";
+
+/* iOS status view */
+"_location" = "Sijainti";
+
+/* iOS status view */
+"_city" = "Kaupunki";
+
+/* iOS status view */
+"_technical_details" = "Tekniset tiedot";
+
+/* Main mac app menu item */
+"_open_app_to_log_in" = "Näytä Proton VPN kirjautuaksesi...";
+
+/* Main mac app menu item */
+"_upgrade_to_plus" = "Päivitä Plus-tilaukseen";
+
+/* Main mac app menu item */
+"_upgrade_for_secure_core" = "Secure Coren käyttämiseksi";
+
+"_switch_side_button_on" = "KÄYTÖSSÄ";
+
+"_switch_side_button_off" = "POIS";
+
+/* MacOS: shown when connection timed out and user has problematic setup involving ikev2 and kill switch on */
+"_timeout_ks_ike_descritpion" = "Joku sovellus saattaa häiritä tappokytkimen toimintaa. Korjataksesi ongelman, vahda OpenVPN-protokollaan tai poista tappokytkin käytöstä ja yritä sitten uudelleen.";
+
+/* Free tier plan title */
+"free_tier_plan_title" = "Proton VPN Free";
+
+/* Disconnect notification */
+"_kill_switch_blocking_connection" = "Tappokytkin estää kaikki yhteydet";
+
+/* Disconnect notification */
+"_always_on_will_reconnect" = "Jatkuvatoiminen VPN muodostaa yhteytesi uudelleen automaattisesti";
+
+/* Subtitle of the Notification shown with the port number */
+"_port_forwarding_info_subtitle" = "Aktiivisen portin numero: %@";
+
+/* Explanation of the Notification about port forwarding */
+"_port_forwarding_info_body" = "Syötä tämä numero torrent-ohjelmaasi tai P2P-sovellukseesi.";
+
+/* Copy button in the Notification about port forwarding */
+"_port_forwarding_info_copy_button" = "Kopioi";
+
+/* Subtitle of the Notification shown when a port mapping request failed */
+"_port_forwarding_error_subtitle" = "Aktiivisen portin numeroa ei voida noutaa";
+
+/* Explanation of the Notification about a failed port mapping request */
+"_port_forwarding_error_body" = "Käynnistä yhteytesi uudelleen ja yritä uudelleen. Jos se ei toimi, kokeile toista palvelinta.";
+
+/* MacOS: About window title */
+"_about" = "Tietoja";
+
+/* iOS setting: after this word actual version and build number are appended */
+"_version" = "Versio";
+
+/* MacOS: About window */
+"_version_current" = "Nykyinen versio:";
+
+/* MacOS: About window */
+"_release_date" = "Julkaisupäivä:";
+
+/* MacOS: About window */
+"_changelog" = "Muutoshistoria";
+
+/* MacOS: About window */
+"_acknowledgements" = "Kiitokset";
+
+/* Used in sign-in, sign-up and in settings */
+"_username" = "Käyttäjätunnus";
+
+/* Used in sign-in, sign-up */
+"_password" = "Salasana";
+
+/* Sign-up form */
+"_password_confirm" = "Vahvista salasana";
+
+/* Show/hide password switch */
+"_show" = "NÄYTÄ";
+
+/* Show/hide password switch */
+"_hide" = "PIILOTA";
+
+/* MacOS: Login button */
+"_login" = "Kirjaudu sisään";
+
+/* iOS: Login button in several places */
+"_log_in" = "Kirjaudu sisään";
+
+/* MacOS: label in login and settings screens */
+"_remember_login" = "Muista kirjautua";
+
+/* MacOS: label in login and settings screens */
+"_start_on_boot" = "Suorita järjestelmän käynnistyessä";
+
+/* MacOS: button in login screen */
+"_create_account" = "Luo tili";
+
+/* MacOS: button in login screen */
+"_need_help" = "Tarvitsetko apua?";
+
+/* MacOS: button in login screen */
+"_reset_password" = "Nollaa Salasana";
+
+/* MacOS: button in login screen */
+"_common_issues" = "Yleisiä kirjautumisongelmia";
+
+/* MacOS: button in login screen */
+"_forgot_username" = "Unohditko käyttäjätunnuksesi";
+
+/* MacOS: generic failure message for SSO login */
+"_sso_login_failure" = "Kertakirjautuminen epäonnistui. Yritä uudelleen.";
+
+/* iOS: button in login screen */
+"_forgot_password" = "Unohditko salasanasi?";
+
+/* iOS: button in login and onboarding screens */
+"_sign_up" = "Rekisteröidy";
+
+/* MacOS: alert shown during login if already connected to VPN */
+"_warning_vpn_session_is_active" = "Toisen käyttäjän Proton VPN -istunto on aktiivinen tässä laitteessa ja kirjautuminen aiheuttaa nykyisen istunnon päättymisen. Haluatko jatkaa?";
+
+/* iOS: placeholder for email field in signup and email verification screens */
+"_enter_email_address" = "Syötä sähköpostiosoite";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_country_code_placeholder" = "Koodi";
+
+/* iOS: placeholder in phone verification screen */
+"_phone_number_placeholder" = "Syötä puhelinnumero";
+
+/* iOS: title of phone country code selection screen */
+"_select_phone_country_code" = "Valitse maakoodi";
+
+/* iOS: placeholder in phone country code selection screen */
+"_search_phone_country_code_placeholder" = "Etsi maata";
+
+/* iOS: button for switching from sign-up to sign-in screen */
+"_already_have_account" = "Minulla on jo tili";
+
+/* iOS: Button in email verification screen */
+"_get_verification_email" = "Pyydä vahvistussähköposti";
+
+/* iOS: Button in SMS verification screen */
+"_get_verification_sms" = "Pyydä vahvistustekstiviesti";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option" = "Jatka valitsemalla vahvistusvaihtoehto:";
+
+/* iOS: text in human verification options screen */
+"_select_verification_option_top_message" = "Väärinkäytön estämiseksi sinun on vahvistettava olevasi ihminen.";
+
+/* iOS: human verification option select button */
+"_use_captcha_verification" = "Vahvista CAPTCHAlla";
+
+/* iOS: human verification option select button */
+"_use_other_email_address" = "Vahvista sähköpostitse";
+
+"_use_sms_verification" = "Vahvista tekstiviestillä";
+
+/* iOS: human verification option select button */
+"_request_invitation" = "Pyydä manuaalista aktivointia";
+
+/* iOS: placeholder for code in human verification code form */
+"_enter_verification_code" = "123 456";
+
+/* iOS: button in human verification code form */
+"_submit_verification_code" = "Lähetä";
+
+/* iOS: button in human verification code form */
+"_resend_no_code" = "Etkö saanut koodia?";
+
+/* iOS: button in human verification code form */
+"_resend_code" = "Pyydä uusi koodi";
+
+/* iOS: message after human verification code resending */
+"_resend_success" = "Uusi koodi on pyydetty";
+
+/* iOS: link inside text under sign-up form */
+"_terms_and_conditions" = "käyttöehdot";
+
+/* iOS: text under sign-up form. %@1 is a link with a title of 'Terms and Conditions'; %@2 is a link with a title of 'Privacy Policy' */
+"_terms_and_conditions_disclaimer" = "Käyttämällä Proton VPN:ää, hyväksyt\n%1$@ ja %2$@";
+
+/* iOS: link inside text under sign-up form */
+"_privacy_policy" = "tietosuojakäytännön";
+
+/* iOS: text in human verification code form */
+"_verification_instructions" = "Sinulle on lähetetty vahvistuskoodi, joka tulee syöttää alle.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete" = "Määritys on valmis";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_free" = "Olet nyt rekisteröitynyt Proton VPN:n ilmaiskäyttäjäksi. Nauti aluksi seisemän päivää ilmaisesta Proton VPN Plus -tilauksen kokeilujaksosta.";
+
+/* iOS: title of the screen after successfull purchase */
+"_setup_complete_plus" = "Ostosi on valmis. Proton VPN Plus -tilauksesi on nyt käytössä.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_title" = "Suojaa itseäsi verkossa";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_text" = "Proton VPN on sitoutunut suojaamaan ja kunnioittamaan yksityisyyttäsi. Ensisijainen käytäntömme on kerätä mahdollisimman vähän käyttäjätietoja varmistaaksemme sovelluksen yksityisen ja anonyymin käyttökokemuksen, erityisesti:\n\n%@ – sisäänkirjautuessa, kadonneen salasanan palautuksessa ja tärkeiden palvelupäivitysten lähettämisessä.\n\n%@ – vain kaatumis- ja virheilmoituksille.\n\nProton VPN -sovellus ei käsittele näiden lisäksi mitään muita käyttäjätietoja. Emme tallenna verkkotoimintaasi tai mitään henkilökohtaisesti tunnistettavia tietoja. Kaikki yllä mainitut tiedot säilytetään ja käsitellään Proton VPN:n omassa järjestelmässä, , eikä mikään kolmas osapuoli pääse niihin koskaan käsiksi.";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_user_details" = "Käyttäjätunnus, sähköpostiosoite";
+
+/* iOS: data disclaimer screen */
+"_data_disclaimer_device_details" = "Laitteesi malli ja käyttöjärjestelmän versio";
+
+/* iOS: data disclaimer screen button */
+"_data_disclaimer_agree" = "Hyväksy ja jatka";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_show" = "Näytä kartta";
+
+/* MacOS: Map view toggle button accessibility label (used by screen readers */
+"_map_hide" = "Piilota kartta";
+
+/* Description shown together with server info icon */
+"_tor_description" = "Yhdistää Tor-verkkoon";
+
+/* Description shown together with server info icon */
+"_p2p_description" = "Tukee P2P-tiedonsiirtoa";
+
+/* Description shown together with server info icon */
+"_premium_description" = "Premium-palvelin";
+
+/* Used for SecureCore connection labels. %@ is a country e.g. via Switzerland */
+"_via_country" = "maan %@ kautta";
+
+/* Used for SecureCore connection labels when connecting to the fastest country. */
+"_via_secure_core" = "Secure Coren kautta";
+
+/* Used for SecureCore connection labels when connecting to a random country. */
+"_random_via_secure_core" = "Satunnainen Secure Core -palvelun kautta";
+
+/* Used in several places in iOS to make SecureCore server description, similar to 'viaCountry' translation */
+"_via" = "Reititys:";
+
+/* Server load percentage, shown in the sidebar header when connected to a server. Also shown in the tooltip when hovering over a server load icon in the sidebar country list. %@ is a placeholder for the numeric percentage value. */
+"_server_load_percentage" = "%@%% kuormitus";
+
+/* iOS: Home screen title, tab bar item title; MacOS: TabBar tab title; */
+"_home" = "Aloitus";
+
+/* iOS: Countries screen title, tab bar item title; MacOS: TabBar tab title; */
+"_countries" = "Maat";
+
+"_no_servers_to_show" = "Tällä hetkellä tässä näytettäviä palvelimia ei ole.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_plan_does_not_include_secure_core" = "Tilauksesi ei sisällä Secure Core -ominaisuutta.";
+
+/* MacOS: SecureCore warning alert when users plan has to be upgraded */
+"_learn_more_about_secure_core" = "Lue lisää Secure Coresta";
+
+/* MacOS: placeholder for country search */
+"_search_for_country" = "Etsi maata";
+
+/* MacOS: secure core tooltip */
+"_secure_core_info" = "Tarjoaa lisäsuojausta VPN-palvelimen altistumisen varalta ohjaamalla tietoliikenteen Secure Core -verkkomme kautta";
+
+/* Text in warning screen before actions that will disconnect VPN */
+"_view_toggle_will_cause_disconnect" = "Secure Coren kytkentä katkaisee nykyisen yhteyden.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and a Secure Core server exists in the currently-connected country */
+"_view_toggle_on_reconnect_same_country" = "Secure Coren päälle kytkeminen katkaisee nykyisen yhteytesi ja yrittää muodostaa yhteyden uudelleen samaan maahan.";
+
+/* Body of the Secure Core toggle warning/discourage notice when turning SC on and no Secure Core server exists in the currently-connected country (fallback). %@ is the localized country name. */
+"_view_toggle_on_reconnect_fastest_fallback" = "Secure Core ei ole käytettävissä %@. VPN-yhteytesi muodostetaan uudelleen nopeimman saatavilla olevan Secure Core -palvelimen kautta.";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_load" = "Palvelimen kuormitus:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_server_ip" = "Palvelimen IP:";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_auto_assigned" = "Automaattisesti määritetty";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_premium_server" = "Premium-palvelin";
+
+/* MacOS profile form: feature selection value */
+"_standard" = "Vakio";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_p2p" = "P2P";
+
+/* MacOS profile form: feature selection value; iOS: country.server description in countries list; */
+"_tor" = "TOR";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_p2p_server" = "P2P-palvelin";
+
+/* MacOS: label in server info view (shown after click on Info icon in countries list */
+"_tor_server" = "Tor-palvelin";
+
+/* MacOS Profiles Overview: Table column header */
+"_profile" = "Profiili";
+
+/* MacOS: menu item, profiles window main header, sidebar tab title; iOS: Profiles screen title and tabbar item title; */
+"_profiles" = "Profiilit";
+
+/* iOS: table header section in profiles screen */
+"_recommended" = "Suositukset";
+
+/* iOS: table header section in profiles screen */
+"_my_profiles" = "Omat profiilit";
+
+/* Button */
+"_save_as_profile" = "Tallenna profiilina";
+
+/* Button */
+"_delete_profile" = "Poista profiili";
+
+/* iOS: Success message on profile deletion */
+"_profile_deleted_successfully" = "Profiili on poistettu";
+
+/* iOS: Error message if profile can't be deleted */
+"_profile_deletion_failed" = "Profiilia ei voitu poistaa";
+
+/* MacOS: Buttons in several places; iOS: profile creation screen title */
+"_create_new_profile" = "Luo profiili";
+
+/* MacOS: button in profiles tab in main window */
+"_manage_profiles" = "Hallitse profiilieja";
+
+/* MacOS: profiles window title */
+"_profiles_overview" = "Profiilien yleisnäkymä";
+
+/* iOS: success message after profile is saved */
+"_profile_created_successfully" = "Uusi profiilli tallennettiin";
+
+/* iOS: failure message after profile is saved */
+"_profile_creation_failed" = "Profiilia ei voitu luoda";
+
+/* iOS: success message after profile is saved */
+"_profile_edited_successfully" = "Profiili päivitettiin";
+
+/* MacOS menu item; MacOS Edit tab title; */
+"edit_menu_title" = "Muokkaa";
+
+/* MacOS menu item; MacOS cut item title; */
+"cut_menu_title" = "Leikkaa";
+
+/* MacOS menu item; MacOS copy item title; */
+"copy_menu_title" = "Kopioi";
+
+/* MacOS menu item; MacOS paste item title; */
+"paste_menu_title" = "Liitä";
+
+/* MacOS menu item; MacOS delete item title; */
+"delete_menu_title" = "Poista";
+
+/* MacOS menu item; MacOS select item title; */
+"select_all_menu_title" = "Valitse kaikki";
+
+/* MacOS menu item; MacOS Profiles tab title; */
+"_overview" = "Yleisnäkymä";
+
+/* MacOS Profiles Overview: Table column header; MacOS Settings Tab title; */
+"_connection" = "Yhteys";
+
+/* MacOS Profiles Overview: Table header for buttons column */
+"_action" = "Toiminto";
+
+/* Used for both profile description when fastest server option is selected and Plan speed description */
+"_fastest" = "Nopein";
+
+/* Profile create/change form */
+"_fastest_available_server" = "Nopein käytettävissä oleva palvelin";
+
+/* iOS: Predefined profile with fastest connection */
+"_fastest_connection" = "Nopein";
+
+/* Profile create/change form and other places describing profile */
+"_random" = "Satunnainen";
+
+/* Profile create/change form */
+"_random_available_server" = "Satunnainen käytettävissä oleva palvelin";
+
+/* iOS: Predefined profile with random server */
+"_random_connection" = "Satunnainen";
+
+/* Profile create/change form */
+"_different_server_each_time" = "Joka kerta eri palvelin";
+
+/* Text used when no active server information is available */
+"_no_description_available" = "Kuvausta ei ole saatavilla";
+
+"_create_profile" = "Luo profiili";
+
+/* Profile create/change form */
+"_profile_settings" = "Profiilin asetukset";
+
+/* Profile create/change form */
+"_connection_settings" = "Yhteysasetukset";
+
+/* Profile create/change form */
+"_name" = "Nimi";
+
+/* Profile create/change form */
+"_enter_profile_name" = "Syötä profiilin nimi";
+
+/* Profile create/change form */
+"_color" = "Väri";
+
+"_feature" = "Ominaisuus";
+
+/* Profile create/change form */
+"_use_secure_core" = "Secure Core";
+
+/* Profile create/change form */
+"_select_country" = "Valitse maa";
+
+/* Profile create/change form */
+"_server" = "Palvelin";
+
+/* Profile create/change form */
+"_select_server" = "Valitse palvelin";
+
+/* Error in profile create/change form */
+"_profile_name_is_required" = "Syötä nimi";
+
+/* Error in profile create/change form */
+"_profile_name_is_too_long" = "Profiilin nimi voi sisältää enintään 25 merkkiä";
+
+/* Error when user hasn't selected profile country */
+"_country_selection_is_required" = "Valitse maa";
+
+/* Error when user hasn't selected profile server */
+"_server_selection_is_required" = "Valitse palvelin";
+
+"_profile_name_needs_to_be_unique" = "Samanniminen profiili on jo olemassa";
+
+/* MacOS: profile creation cancel alert text */
+"_current_selection_will_be_lost" = "Jos jatkat, nykyinen valinta menetetään. Haluatko jatkaa?";
+
+/* iOS: new profkle can't be created because not all required fields are filled */
+"_check_if_fields_present" = "Tarkista, onko kaikki kentät täytetty";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_header" = "Poista profiili";
+
+/* MacOS: profile deletion warning */
+"_delete_profile_warning" = "Profiili poistetaan pysyvästi. Haluatko jatkaa?";
+
+/* iOS: new profile screen */
+"_select_profile_color" = "Valitse profiilin väri";
+
+/* Plan speed */
+"_plan_speed_medium" = "Keskitasoinen nopeus";
+
+/* Plan speed */
+"_plan_speed_high" = "Korkea nopeus";
+
+"_plan_speed_fastest" = "Korkein nopeus";
+
+/* Unknown error that has no better description */
+"_error_internal_error" = "Sisäinen API-virhe";
+
+/* VPN session is active error */
+"_error_vpn_session_is_active" = "Proton VPN -istunto on aktiivinen";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_missing" = "Kirjautumistiedot puuttuvat. Kirjaudu sisään";
+
+/* VPN credentials can't be loaded error */
+"_error_user_credentials_expired" = "Tunnistetiedot ovat erääntyneet. Kirjaudu sisään.";
+
+/* VPN credentials can't be loaded error */
+"_error_vpn_credentials_missing" = "VPN-tunnistetiedot puuttuvat avainketjusta";
+
+/* Human validation failed */
+"_error_user_failed_human_validation" = "Emme voineet vahvistaa, että olet ihminen. Yritä uudelleen tai osta premium-tilaus.";
+
+/* Error decoding an object */
+"_error_decode" = "Arkistoitujen tietojen purku epäonnistui luokassa: %@";
+
+/* Internal application error */
+"_error_email_verification_disabled" = "Sähköpostivahvistus on tilapäisesti pois käytöstä";
+
+/* Error writing to system keychain */
+"_error_keychain_write" = "Proton ei voinut viestiä laitteesi kanssa. Yritä myöhemmin uudelleen.";
+
+/* Error try to restore user from the session */
+"_error_fetch_session" = "Käyttäjää ei löydy istunnosta";
+
+/* Network error */
+"_ne_request_timed_out" = "Verkkopyyntö aikakatkaistiin";
+
+/* Network error */
+"_ne_unable_to_connect_to_host" = "Palvelua ei tavoiteta";
+
+/* Network error */
+"_ne_network_connection_lost" = "Verkkoyhteysvirhe";
+
+/* Network error */
+"_ne_not_connected_to_the_internet" = "Internet-yhteyttä ei ole";
+
+/* Network error */
+"_ne_couldnt_reach_server" = "Emme tavoittaneet Protonin palvelimia";
+
+/* General title for several error alerts */
+"_error_unknown_title" = "Tuntematon virhe";
+
+/* Delinquent user alert */
+"_delinquent_user_title" = "Maksamaton lasku";
+
+/* Delinquent user alert */
+"_delinquent_user_description" = "Tililläsi on erääntynyt lasku. Maksa kaikki maksamattomat laskut osoitteessa account.protonvpn.com";
+
+/* Generic sign in error */
+"_error_sign_in_again" = "Valitettavasti jotain meni pieleen. Kirjaudu sisään uudelleen.";
+
+"_p2p_detected_popup_title" = "P2P-tiedonsiirtoa ei sallita tällä palvelimella";
+
+"_p2p_detected_popup_body" = "Yhteytesi on katkaistu, koska käytät palvelinta, joka ei tue tiedostojen jaossa käytettävää P2P-tiedonsiirtoa. P2P-tiedonsiirtoa ei tueta ilmaispalvelimilla tai palvelimilla, joiden numero on 100 tai suurempi.";
+
+"_p2p_forwarded_popup_title" = "Yhteys ohjattiin uudelleen";
+
+/* Under maintenance alert */
+"_server_under_maintenance" = "Palvelin on huollossa";
+
+/* macOS: plan upgrade required alert */
+"_upgrade_plan_to_access_server" = "Valitettavasti tämä palvelin ei sisälly tilaukseesi. Mikäli haluat käyttöösi useampia palvelimia, harkitse tilauspäivitystä.";
+
+/* Under maintenance alert */
+"_all_servers_in_country_under_maintenance" = "Kaikki tässä maassa sijaitsevat palvelimet ovat huollossa. Yhdistä toiseen maahan.";
+
+"_all_servers_in_city_under_maintenance" = "Kaikki tässä kaupungissa sijaitsevat palvelimet ovat huollossa. Yhdistä toiseen kaupunkiin.";
+
+"_all_servers_in_state_under_maintenance" = "Kaikki tässä osavaltiossa sijaitsevat palvelimet ovat huollossa. Yhdistä toiseen osavaltioon.";
+
+"_all_servers_in_gateway_under_maintenance" = "Kaikki tämän yhdyskäytävän palvelimet ovat huollossa.";
+
+"_unsecure_wifi" = "Havaittiin suojaamaton Wi-Fi-yhteys";
+
+"_unsecure_wifi_learn_more" = "Lue lisää";
+
+"_unsecure_wifi_title" = "Havaittiin suojaamaton Wi-Fi";
+
+"_maintenance_on_server_detected_title" = "VPN-palvelin on huollossa";
+
+"_maintenance_on_server_detected_subtitle" = "Palvelin, johon muodostit yhteyden, on huollossa";
+
+"_maintenance_on_server_detected_description" = "Yhdistetään uudelleen nopeimpaan käytettävissä olevaan palvelimeen.";
+
+/* MacOS: Body of alert shown when user changed some settings and connection has to be re-established */
+"_reconnect_on_settings_change_body" = "Yhteytesi on muodostettava uudelleen muutoksen käyttöönottamiseksi.";
+
+/* Under maintenance alert */
+"_country_servers_under_maintenance" = "%@ palvelinta huolletaan";
+
+/* Under maintenance alert */
+"_all_servers_in_profile_under_maintenance" = "Profiilin palvelimet ovat huollossa";
+
+/* Under maintenance alert */
+"_all_servers_under_maintenance" = "Kaikki palvelimet ovat huollossa. Tämä tarkoittaa yleensä sitä, että Proton VPN:n puolella on teknisiä ongelmia tai verkkosi toimii rajoitetusti.";
+
+"_p2p_forwarded_popup_body" = "Yhteytesi on ohjattu automaattisesti toisen palvelimen kautta, koska jotkin palvelimet eivät tue tiedostojen jakoon käytettävää P2P-tiedonsiirtoa. Tämä saattaa hidastaa yhteyttäsi. Käytä P2P-kuvakkeella merkittyjä palvelimia välttääksesi uudelleenohjauksen.";
+
+"_p2p_forwarded_popup_body_p1" = "Yhteytesi on ohjattu automaattisesti toisen palvelimen kautta, koska jotkin palvelimet eivät tue tiedostojen jakoon käytettävää P2P-tiedonsiirtoa. Tämä saattaa hidastaa yhteyttäsi. Käytä palvelimia";
+
+"_p2p_forwarded_popup_body_p2" = "kuvakkeella välttääksesi tietoliikenteen uudelleenohjauksen.";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_title" = "Yhteysvirhe";
+
+/* VPN stuck alert */
+"_vpn_stuck_disconnecting_body" = "Laitteesi ei onnistunut katkaisemaan edellistä VPN-istuntoa ja se on käynnistettävä uudelleen ennen kuin voit muodostaa uutta VPN-yhteyttä.";
+
+"_update_required" = "Päivitys vaaditaan";
+
+"_update_required_no_longer_supported" = "Nykyistä Proton VPN -versiota ei enää tueta ja se on päivitettävä käytön jatkamiseksi.";
+
+/* Secondary button title in the App update required alert  */
+"_update_required_support" = "Ota yhteyttä tukeen";
+
+/* Primary button title in the App update required alert  */
+"_update_required_update" = "Päivitä";
+
+"_invalid_refresh_token_please_login" = "Edellisestä Proton VPN:n käyttökerrastasi on vierähtänyt tovi. Kirjaudu uudelleen.";
+
+"_error_mitm_title" = "Suojaamaton yhteys";
+
+"_error_mitm_description" = "TLS-varmenteen vahvistus epäonnistui yhdistettäessä Proton VPN:n rajapintaan. Nykyistä Internet-yhteyttäsi saatetaan valvoa ja tietojesi turvaamiseksi Proton VPN:n rajapinta on estetty sovellukselta.\nKirjautuaksesi tai käyttääksesi tiliäsi, vaihda eri verkkoon ja yritä muodostaa yhteys uudelleen.";
+
+"_error_mitm_vpn_description" = "TLS-varmenteen vahvistus epäonnistui muodostettaessa yhteyttä VPN-palvelimeen. Nykyistä Internet-yhteyttäsi saatetaan valvoa. Tietojesi turvaamiseksi tämä VPN-palvelin estetään sovellukselta.\nValitse eri palvelin.";
+
+/* Internal error message when there is a problem with initializing tls and connection cannot be established. */
+"_error_tls_initialisation" = "TLS-alustusvirhe";
+
+/* Internal error message when there is a problem with server certificate and connection cannot be established. */
+"_error_tls_server_verification" = "Palvelinvarmennetta ei voida vahvistaa.";
+
+/* Mac: neagent help screen. The numbers refer to a text field and button in an image displayed above this text. Final string with filled in variables looks like this: "You may be asked to provide your computer account password\nto connect to the Proton VPN service. If this request appears,\nenter your Mac password (1) and click ‘Always Allow’ (2)." */
+"_neagent_description" = "Sinua saatetaan pyytää syöttämään %@\nyhdistääksesi Proton VPN -palveluun. Jos pyyntö avautuu,\nsyötä %@ %@ ja paina '%@' %@.";
+
+/* Mac: neagent help screen */
+"_neagent_password" = "tietokoneen käyttäjän salasana";
+
+/* Mac: neagent help screen */
+"_mac_password" = "Macin salasana";
+
+/* Mac: neagent help screen */
+"_neagent_first_step" = "(1)";
+
+/* Mac: neagent help screen name of the Always Allow button the user needs to press in the macOS system dialog asking for account password */
+"_neagent_always_allow" = "Salli aina";
+
+/* Mac: neagent help screen */
+"_neagent_second_step" = "(2)";
+
+/* If the app cannot upgrade the user's plan and they must go to the website to upgrade it. Plan upgrade unavailable alert */
+"_upgrade_unavailable_title" = "Tilauspäivitys ei ole mahdollista sovelluksesta";
+
+/* Plan upgrade unavailable alert */
+"_upgrade_unavailable_body" = "Proton VPN -tilaustasi ei voida päivittää sovelluksesta, vaan se on tehtävä osoitteessa account.protonvpn.com.";
+
+/* Plan upgrade unavailable alert, with an attached reason. */
+"_upgrade_unavailable_on_testflight" = "Proton VPN -tilaustasi ei voida päivittää sovelluksen TestFlight-versiosta, vaan se on tehtävä osoitteessa account.protonvpn.com.";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_title" = "Tyhjennä sovelluksen tiedot";
+
+/* MacOS: clear application data alert */
+"_delete_application_data_popup_body" = "Kaikki Proton VPN:n tiedot poistetaan ja sovellus suljetaan. Haluatko jatkaa?";
+
+/* iOS: login-screen kill-switch banner action; macOS: killswitch blocking alert button */
+"_kill_switch_disable" = "Disable";
+
+/* iOS and macOS: Enable kill switch on badly-routed networks */
+"_kill_switch_enable" = "Ota Tappokytkin käyttöön";
+
+/* MacOS: Settings screen title */
+"_preferences" = "Asetukset";
+
+/* iOS: Settings screen title and tab title */
+"_settings" = "Asetukset";
+
+/* Account tab button in settings window (MacOS and in several modals (both MacOS and iOS */
+"_account" = "Tili";
+
+/* Alert title for account deletion error */
+"_account_deletion_error" = "Virhe";
+
+/* iOS: Message explaining that deleting account closes the VPN connection */
+"_account_deletion_connection_warning" = "Tilin poisto päättää VPN-istuntosi.";
+
+/* MacOS: General tab in setting window */
+"_general" = "Yleiset";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_type" = "Tilin tyyppi";
+
+/* MacOS: Settings -> Account: name of field. */
+"_account_plan" = "Tilin tilaus";
+
+"_manage_subscription_on_web" = "Hallinnoi tilaustasi verkkosivuston hallintapaneelissa";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_kill_switch" = "Tappokytkin";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn on */
+"_kill_switch_status_on" = "Kill Switch käytössä";
+
+/* Used in MacOS app for Kill switch button in quick settings to turn off */
+"_kill_switch_status_off" = "Kill Switch ei käytössä";
+
+/* MacOS: Settings -> Connection. Kill switch functionality description. */
+"_kill_switch_tooltip" = "Estää verkon kaiken tietoliikenteen, jos VPN-tunneli menetetään.";
+
+/* iOS: Kill switch settings - header description above the Off/Standard/Advanced options */
+"_kill_switch_header_description" = "Protects your IP address by disconnecting you from the internet if you lose your VPN connection.";
+
+/* iOS: Kill switch settings - "Off" option title */
+"_kill_switch_mode_off" = "Ei käytössä";
+
+/* iOS: Kill switch settings - "Standard" option title */
+"_kill_switch_mode_standard" = "Tavallinen";
+
+/* iOS: Kill switch settings - "Advanced" option title */
+"_kill_switch_mode_advanced" = "Edistynyt";
+
+/* iOS: Kill switch status message when KS isn't protecting a dropped connection (Off, or Standard while disconnected) */
+"_kill_switch_status_exposed" = "IP-osoitteesi saattaa paljastua, jos VPN-yhteytesi katkeaa.";
+
+/* iOS: Kill switch settings - status message under the options when Standard is selected and VPN is connected */
+"_kill_switch_status_standard" = "If your VPN connection drops, you'll be disconnected from the internet until VPN is restored";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): blocks all non-VPN traffic */
+"_kill_switch_status_advanced_blocks_all" = "Estää kaiken Internet-yhteyden, kun et ole yhdistettynä Proton VPN:ään";
+
+/* iOS: Kill switch settings - Advanced status message (VPN connected): applies even on intentional disconnect */
+"_kill_switch_status_advanced_applies" = "Advanced kill switch applies even if you intentionally disconnect from VPN";
+
+/* iOS: Kill switch settings - Advanced status message (VPN disconnected): internet disabled to protect IP */
+"_kill_switch_status_advanced_disables_internet" = "Advanced kill switch disables your internet to protect your IP address while you're not connected to Proton VPN";
+
+/* iOS: Kill switch confirmation - title when enabling Standard from Off */
+"_kill_switch_enable_standard_title" = "Otetaanko tappokytkin käyttöön?";
+
+/* iOS: Kill switch confirmation - title when enabling Advanced from Off */
+"_kill_switch_enable_advanced_title" = "Otetaanko edistynyt tappokytkin käyttöön?";
+
+/* iOS: Kill switch confirmation - title when switching from Standard to Advanced */
+"_kill_switch_switch_advanced_title" = "Vaihdetaanko edistyneeseen tappokytkimeen?";
+
+/* macOS: Kill switch popover - "Standard" option row label */
+"_kill_switch_option_standard" = "Tavallinen tappokytkin";
+
+/* macOS: Kill switch popover - "Advanced" option row label */
+"_kill_switch_option_advanced" = "Edistynyt tappokytkin";
+
+/* macOS: Kill switch popover - explanation shown with the disabled "Advanced" option while the selected protocol (IKEv2) cannot support it */
+"_kill_switch_advanced_unavailable_protocol_description" = "This setting is not available for the protocol you have selected. Please choose another protocol to use Advanced Kill Switch.";
+
+/* macOS: Kill switch confirmation - bullet: enabling KS disables split tunneling (macOS only) */
+"_kill_switch_bullet_split_tunneling" = "Tämä poistaa jaetun tunneloinnin käytöstä";
+
+/* iOS: Kill switch confirmation - bullet: Advanced blocking persists */
+"_kill_switch_bullet_advanced_persists" = "Internet stays blocked across reboots and intentional disconnects until you turn it off";
+
+/* iOS: Kill switch confirmation - bullet: how to get back online with Advanced */
+"_kill_switch_bullet_advanced_recover" = "To get back online, connect to VPN or disable advanced kill switch";
+
+/* iOS: Kill switch confirmation - bullet: KS activates on the next connection (deferred activation, both modes) */
+"_kill_switch_bullet_deferred" = "Takes effect the next time you connect to VPN";
+
+/* iOS: Kill switch confirmation - primary button to enable */
+"_kill_switch_confirm_enable" = "Ota käyttöön";
+
+/* iOS: Kill switch confirmation - primary button to switch to advanced */
+"_kill_switch_confirm_switch" = "Vaihda";
+
+/* iOS: Warning shown before disconnecting / signing out while Advanced kill switch is active */
+"_kill_switch_advanced_disconnect_warning" = "Advanced kill switch is enabled. If you continue, you will be disconnected from the internet.";
+
+/* iOS: Home map overlay title while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_title" = "Edistynyt tappokytkin aktivoitu";
+
+/* iOS: Persistent home banner message while Advanced kill switch is blocking */
+"_kill_switch_advanced_banner_message" = "Yhdistä VPN:ään palauttaaksesi Internet-yhteytesi.";
+
+/* iOS: Login screen banner shown while Advanced kill switch is blocking internet */
+"_kill_switch_login_blocking" = "Edistynyt tappokytkin estää yhteytesi Internetiin.";
+
+/* iOS: Confirmation banner shown after disabling kill switch from the login screen */
+"_kill_switch_disabled_confirmation" = "Tappokytkin ei ole käytössä.";
+
+/* iOS: Body of the alert shown when a user tries to sign in / sign up / continue as guest while Advanced kill switch is blocking */
+"_kill_switch_turn_off_to_get_online" = "To get back online you need to turn off kill switch.";
+
+/* iOS: Primary button of the kill-switch-blocking alert; turns the kill switch off */
+"_kill_switch_turn_off" = "Poista tappokytkin käytöstä";
+
+/* iOS: Sign-out confirmation title while Advanced kill switch is active (%@ is the username) */
+"_kill_switch_logout_advanced_title" = "Kirjaudutaanko ulos tililtä %@?";
+
+/* iOS: Sign-out confirmation body while Advanced kill switch is active */
+"_kill_switch_logout_advanced_body" = "You'll be disconnected from VPN.\nAdvanced kill switch is enabled. If you continue, you will be disconnected from the internet.";
+
+/* iOS: Title of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_title" = "Tappokytkin ei voinut pysyä aktiivisena";
+
+/* iOS: Body of the alert shown when the app fails to keep Advanced kill switch blocking after sign-out */
+"_kill_switch_logout_blocking_failed_body" = "You've been signed out, but the kill switch couldn't be kept active, so your device may be exposed. Open Proton VPN and connect again to stay protected.";
+
+/* macOS: title of the confirmation shown when disconnecting with Advanced kill switch active */
+"_kill_switch_disconnect_advanced_title" = "Katkaistaanko VPN-yhteys?";
+
+/* macOS: title of the quit confirmation shown while a VPN session is active */
+"_kill_switch_quit_title" = "Suljetaanko Proton VPN?";
+
+/* macOS: quit confirmation body (Standard / non-advanced kill switch) */
+"_kill_switch_disconnected_from_vpn" = "VPN-yhteytesi katkaistaan.";
+
+/* MacOS: Settings -> Port forwarding: name of field. */
+"_port_forwarding" = "Porttiohjaus";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn on */
+"_port_forwarding_status_on" = "Porttiohjaus käytössä";
+
+/* Used in MacOS app for Port forwarding button in quick settings to turn off */
+"_port_forwarding_status_off" = "Porttiohjaus ei käytössä";
+
+/* iOS Settings: toggle name */
+"_always_on_vpn" = "Jatkuvatoiminen VPN";
+
+/* iOS Settinsg screen: always-on description under the switch */
+"_always_on_vpn_tooltip_ios" = "Jatkuvatoiminen VPN muodostaa turvallisen VPN-yhteyden nopeasti ja automaattisesti. Turvallisuutesi vuoksi ominaisuus on aina käytössä.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_auto_connect" = "Yhdistä automaattisesti";
+
+/* MacOS: Settings -> Connection: description. */
+"_auto_connect_tooltip" = "Sovelluksen käynnistyessä yhdistetään valittuun profiiliin";
+
+/* MacOS: Settings -> Connection: description. */
+"_quick_connect_tooltip" = "Pikayhteyspainike yhdistää valittuun profiiliin";
+
+/* MacOS: Settings -> General: name of field. */
+"_start_minimized" = "Käynnistä pienennettynä";
+
+/* MacOS: Settings -> General: name of field. */
+"_system_notifications" = "Järjestelmäilmoitukset";
+
+/* MacOS: Settings -> General: name of field. */
+"_early_access" = "Ennakkoversiot";
+
+/* MacOS: Settings -> General: description. */
+"_early_access_tooltip" = "Saat uusimmat päivitykset ensimmäisten joukossa. Huomioi, että varhaiset kehitysversiot saattavat olla epävakaita.";
+
+/* MacOS: Settings -> General: name of field. */
+"_unprotected_network" = "Ilmoita suojaamattomista verkoista";
+
+/* MacOS: Settings -> General: description */
+"_unprotected_network_tooltip" = "Saa ilmoitus, kun Proton VPN havaitsee yhteyden suojaamattomaan verkkoon.";
+
+/* MacOS: Settings -> Connection: name of field. */
+"_dns_leak_protection" = "DNS-vuotosuojaus";
+
+/* MacOS: Settings -> Connection: description. */
+"_dns_leak_protection_tooltip" = "Estä DNS-kyselyitä vuotamasta ulkopuolisille. Aina käytössä.";
+
+/* MacOS: Settings -> Port forwarding notifications */
+"_settings_port_forwarding_notifications_title" = "Porttiohjauksen ilmoitukset";
+
+/* MacOS: Settings -> Port forwarding notifications settings explained */
+"_settings_port_forwarding_notifications_info" = "Saat ilmoituksen, kun aktiivisen porttisi numero muuttuu";
+
+/* iOS Settings: table section cell */
+"_security_keys" = "Suojausavaimet";
+
+/* iOS Settings: table section header */
+"_security_options" = "Suojausasetukset";
+
+/* iOS Settings -> Connection: name of field. */
+"_subscription_plan" = "Palvelupaketti";
+
+/* iOS plan selection: header */
+"_choose_plan" = "Valitse tilaus";
+
+"_protocol" = "Protokolla";
+
+/* iOS Settings -> Protocol: screen title */
+"_vpn_protocol" = "VPN-protokolla";
+
+"_openvpn" = "OpenVPN";
+
+/* iOS Settings -> Protocol: IKEv2 option */
+"_ikev2" = "IKEv2";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: TCP option */
+"_tcp" = "TCP";
+
+/* iOS Settings -> Protocol -> OpenVPN/WireGuard: UDP option */
+"_udp" = "UDP";
+
+/* iOS Settings -> Protocol -> WireGuard: TLS option */
+"_tls" = "TLS";
+
+/* iOS Settings -> Protocol: WireGuard option */
+"_wireguard" = "WireGuard";
+
+/* Settings -> Protocol: WireGuard TLS Option called "Stealth". Should not be translated. */
+"_wireguard_tls" = "Proton Stealth";
+
+/* MacOS menu item; iOS setting screen item */
+"_view_logs" = "Näytä lokitiedot";
+
+/* iOS logs screen title */
+"_logs" = "Lokitiedot";
+
+/* iOS Settings: applications logs row */
+"_application_logs" = "Sovelluslokit";
+
+/* iOS Settings: WireGuard logs row */
+"_wireguard_logs" = "WireGuard-lokit";
+
+/* iOS Settings: ProTUN logs row */
+"_protun_logs" = "ProTUN Lokit";
+
+/* iOS Settings: Troubleshooting logs row */
+"_create_troubleshooting_file" = "Create a troubleshooting file";
+
+/* Report bug screen title; iOS settings screen: item; */
+"_report_bug" = "Ilmoita ongelmasta";
+
+"_allow_lan_title" = "Salli LAN-yhteydet";
+
+/* Description of the Allow LAN connections feature */
+"_allow_lan_info" = "Yhdistä paikallisverkossa oleviin laitteisiin (kuten tulostimeen tai NAS-asemaan), kun tappokytkin on käytössä.";
+
+"_allow_lan_note" = "Huomioi, että yhteytesi on muodostettava uudelleen muutoksen käyttöönottamiseksi";
+
+/* Title of alert shown if user tries to enable KillSwitch when Allow LAN or split tunneling is on */
+"_turn_ks_on_title" = "Otetaanko tappokytkin käyttöön?";
+
+/* [mac] Description text of alert shown if user tries to enable KillSwitch when split tunneling is on */
+"_turn_ks_on_description_macos_st_conflict" = "• Tämä poistaa jaetun tunneloinnin käytöstä";
+
+/* Title of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_title" = "Otetaanko jaettu tunnelointi käyttöön?";
+
+/* Description text of alert shown if user tries to enable split tunneling when KillSwitch is on */
+"turn_split_tunneling_on_description" = "Tämä poistaa tappokytkimen käytöstä.";
+
+/* Title of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_title" = "Jaettua tunnelointia ei voi ottaa käyttöön";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_alert_description" = "Jaettu tunnelointi ei ole yhteensopiva IKEv2-protokollan kanssa.";
+
+/* Description of alert shown if user tries to enable split tunneling when IKEv2 is enabled */
+"split_tunneling_profile_alert_description" = "Jaettu tunnelointi ei ole yhteensopiva IKEv2-protokollan kanssa. Käyttääksesi jaettua tunnelointia, vaihda profiilisi protokollaa tai katkaise yhteys profiiliin.";
+
+/* Description of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_description" = "Jaettu tunnelointi ei ole yhteensopiva profiilisi protokollan (IKEv2) kanssa. Yhdistäminen poistaa jaetun tunneloinnin käytöstä. Lue lisää";
+
+/* The text inside the IKEv2 & Split Tunneling conflict alert. It will be displayed as a hyperlink to https://protonvpn.com/support/protonvpn-split-tunneling#macos */
+"split_tunneling_connect_to_profile_alert_link" = "Lue lisää";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_alert_title" = "Yhdistetäänkö IKEv2-protokollalla?";
+
+/* Title of alert shown if user tries to connect to an IKEv2 profile and split tunneling is enabled */
+"split_tunneling_connect_to_profile_name_alert_title" = "Yhdistä profiiliin %@?";
+
+/* %@ is a plan name e.g. Get Plus Plan */
+"_get_plan" = "Hanki %@-tilaus";
+
+/* Account plan description */
+"_free_countries" = "3 maata";
+
+/* Account plan description */
+"_all_countries" = "60+ maata";
+
+/* %@ is a speed description e.g. Speed: Highest */
+"_speed" = "%@ nopeus";
+
+/* Value of speed in _speed */
+"_medium" = "Keskitasoinen";
+
+/* Value of speed in _speed */
+"_high" = "Korkea";
+
+/* Value of speed in _speed */
+"_highest" = "Korkein";
+
+/* Features of account plan */
+"_plus_plan_features" = "Plus-palvelimet\nSecure Core\nTor-palvelimet";
+
+/* Used instead of price for free plans. */
+"_free" = "Free";
+
+/* Alert message during In App Purchase */
+"_do_you_want_to_activate_subscription_for" = "Haluatko aktivoida ostetun sopimuksen tilille ";
+
+/* Label in Plan information */
+"_most_popular" = "Suosituin";
+
+/* Button in plan selection */
+"_select_plan" = "Valitse tilaus";
+
+/* Plan information */
+"_advanced_features" = "+ Lisäominaisuudet";
+
+/* Plan information */
+"_adblocker_netshield_feature" = "Mainosesto (NetShield)";
+
+/* Text description in plan selection screen */
+"_plans_footer" = "Maksullisen tilauksesi vahvistuksen yhteydessä iTunes-tililtäsi veloitetaan näytty summa, johon sisältyvät verot ja alustakohtaisen kulut (jotka eivät olet Protonin suoraan veloittamia). Oston jälkeen valitsemasi tilaus aktivoituu tilillesi automaattisesti yhden vuoden ajaksi, jonka päättyessä voit uudistaa tai perua sen verkkosivustolta tai iOS-sovelluksesta.";
+
+/* Per year. Appended to plan price. */
+"_per_year" = " / vuosi";
+
+/* Per month. Appended to plan price. */
+"_per_month" = " / kk";
+
+/* Text, that appears next to a subscription payment option which is only valid for web purchase. */
+"_web_only_feature" = "Vain verkkoon";
+
+/* %@1 is the next payment date; %@2 the price per %@3 from that date, i.e., $11.99 / mo. %@3 is either `_per_month` or `_per_year`. */
+"_introductory_price_footer" = "Tervetulotarjous. Uusitaan automaattisesti %1$@ hintaan %2$@%3$@.";
+
+/* iOS plan feature */
+"_feature_server_count" = "Yhdistä palvelimiin";
+
+/* iOS plan feature */
+"_feature_speed" = "Nopeus";
+
+/* iOS plan feature */
+"_feature_connections" = "Samanaikaista VPN-yhteyttä";
+
+/* iOS plan feature */
+"_feature_secure_streaming" = "Turvallinen suoratoisto";
+
+/* iOS plan feature */
+"_feature_tor" = "Tor + VPN";
+
+/* iOS plan feature */
+"_feature_secure_core" = "Secure Core";
+
+/* MacOS welcome screen: title */
+"_welcome_title" = "TERVETULOA MUKAAN!";
+
+"_no_thanks" = "Ei kiitos";
+
+"_welcome_description" = "Kiitos kun käytät Proton VPN:ää.";
+
+/* Plus word that is put inside `enjoyForFree` translation instead of %@ */
+"_plus" = "Plus";
+
+/* MacOS: Used ir trial welcome and trial expired screens */
+"_p2p_servers" = "P2P-palvelimet";
+
+"_5_connections" = "5 yhteyttä";
+
+/* Mac: Used in several Trial screens */
+"_multiple_countries" = "Useita maita";
+
+/* MAC: is inserted into _free_trial_expired_title insteadof %@ */
+"_expired" = "PÄÄTTYNYT";
+
+/* %@ is always 'EXPIRED' e.g. YOUR FREE TRIAL EXPIRED */
+"_free_trial_expired_title" = "Ilmainen kokeilujaksosi on %@";
+
+/* %@ is always 'Proton VPN Plus' e.g. Your account has been downgraded to Proton VPN Free.\nHere's what you will miss from Proton VPN Plus: A list of Plus plan-only features follows this text */
+"_free_trial_expired_description" = "Tilisi on alennettu Proton VPN Free -tilaukseen.\nSeuraavat %@-ominaisuudet puuttuvat:";
+
+/* Cancel button in trial modals used in both iOS and MacOS */
+"_maybe_later" = "Ehkä myöhemmin";
+
+/* Upgrade button in trial modals used in both iOS and MacOS */
+"_upgrade_now" = "Päivitä tilaus nyt";
+
+/* MacOS: Button in Upgrade screen */
+"_upgrade_my_plan" = "Päivitä tilaukseni";
+
+/* MacOS: \Trial about to expire\ screen title */
+"_free_trial_about_to_expire_title" = "Ilmainen kokeilusi on päättymässä!";
+
+/* %@ is always 'Proton VPN Plus' e.g. Upgrade to Proton VPN Plus and continue enjoying these features: I list of Plus plan-only features follows this text */
+"_free_trial_about_to_expire_description" = "Päivitä %@ -tilaukseen ja jatka seuraavista ominaisuuksista nauttimista:";
+
+"_5_connections_description" = "Yhdistä jopa 5 laitetta\nsamanaikaisesti";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_core_description" = "Huipputurvalliset palvelimet,\njoita me isännöimme";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_title" = "Useita palvelimia";
+
+/* MacOS: \Trial about to expire\ screen */
+"_multiple_servers_description" = "Satoja palvelimia\nympäri maailmaa";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_title" = "Turvallinen suoratoisto";
+
+/* MacOS: \Trial about to expire\ screen */
+"_secure_streaming_description" = "Suosikkisisältösi\nturvallinen suoratoisto";
+
+/* iOS: Table header in settings screen */
+"_extensions" = "Laajennukset";
+
+/* iOS: 1. Menu point in settings screen. 2. Widget description screen title. */
+"_widget" = "Widgetti";
+
+/* Menu point in settings screen */
+"_usage_statistics" = "Käyttötilastot";
+
+/* iOS widget: text for not-logged-in user */
+"_log_in_to_use_widget" = "Aloita kirjautumalla sisään";
+
+"_vpnstatus_not_loggedin" = "Et ole kirjautunut Proton VPN:ään. Avaa Proton VPN -sovellus ja kirjaudu sisään.";
+
+/* Bug report attachments */
+"_report_attachments" = "Liitteet";
+
+/* iOS bug report: header before logs description */
+"_report_logs" = "VPN-lokit";
+
+/* iOS bug report: description of log selection switch */
+"_report_logs_description" = "Tämän valinta lisää päätelaitteesi paikalliset VPN-lokit raporttiin";
+
+/* iOS bug report: Title before report bug form */
+"_report_report" = "Raportin viesti";
+
+/* iOS bug report: Placeholder for email form field */
+"_report_placeholder_email" = "Sähköpostiosoite";
+
+/* Bug report: Placeholder for text form field */
+"_report_placeholder_message" = "Viestisi...";
+
+/* Bug report: Send report button text */
+"_report_send" = "Lähetä raportti";
+
+/* Bug report: Success message after report was sent */
+"_report_success" = "Kiitos raportistasi";
+
+/* Mac bug report: email field label */
+"_report_field_email" = "Sähköpostiosoite:";
+
+/* Mac bug report: feedback field label */
+"_report_field_feedback" = "Mikä meni pieleen?";
+
+/* Mac bug report: steps field label */
+"_report_field_steps" = "Mitkä ovat tarkat tekemäsi toimenpiteet?";
+
+/* Mag bug report: textfields placeholder */
+"_report_field_placeholder" = "Aloita kirjoittaminen...";
+
+/* Mag bug report: attach logs checkbox */
+"_report_attachments_checkbox" = "Sisällytä sovelluksen loki ja järjestelmätiedot";
+
+/* Main mac app menu item */
+"_menu_about" = "Tietoja Proton VPN:stä";
+
+/* Main mac app menu item */
+"_menu_check_updates" = "Tarkista päivitykset...";
+
+/* Main mac app menu item */
+"_menu_preferences" = "Asetukset";
+
+/* Main mac app menu item */
+"_menu_hide_self" = "Piilota Proton VPN";
+
+/* Main mac app menu item */
+"_menu_hide_others" = "Piilota muut";
+
+/* Main mac app menu item */
+"_menu_show_all" = "Näytä kaikki";
+
+/* Main mac app menu item */
+"_menu_logout" = "Kirjaudu ulos";
+
+/* Main mac app menu item */
+"_menu_quit" = "Sulje Proton VPN";
+
+/* Main mac app menu item */
+"_menu_window" = "Ikkuna";
+
+/* Main mac app menu item */
+"_menu_minimize" = "Pienennä";
+
+"_subscription_will_expire" = "Nykyinen tilaus päättyy %@.";
+
+"_subscription_will_renew" = "Nykyinen tilaus uudistuu automaattisesti %@.";
+
+"_subscription_description" = "Voit ostaa lisää krediittejä jatkaaksesi nykyistä tilaustasi automaattisesti. Kuluvan tilausjaksosi lopussa tilaus uudistetaan tililläsi olevilla krediiteillä.";
+
+"_subscription_button" = "Jatka tilausta 1 vuodeksi \n%@.";
+
+"_subscription_extended_success" = "Olet ostanut krediittejä nykyisen tilauksesi jatkoa varten.";
+
+/* Button on alert after a problem with internet connection */
+"_ne_troubleshoot" = "Vianetsintä";
+
+/* Title of connection troubleshooting screen */
+"_troubleshoot_title" = "Vianetsintä";
+
+"_troubleshooting_file" = "Vianetsintätiedosto";
+
+"_troubleshoot_item_alt_title" = "Salli vaihtoehtoinen reititys";
+
+"_troubleshoot_item_alt_description" = "Mikäli Proton-sivustoja ei tavoiteta, sallii tämä asetus verkkoyhteyden vaihtoehtoisen reitityksen Protonin tavoittamiseksi. Tämä voi olla hyödyllistä palomuurien tai verkko-ongelmien kiertoon. Suosittelemme asetuksen käyttöä parempaa luotettavuutta varten. \nLue lisää";
+
+"_troubleshoot_item_alt_link1" = "Lue lisää";
+
+"_troubleshoot_item_nointernet_title" = "Ei Internet-yhteyttä";
+
+"_troubleshoot_item_nointernet_description" = "Varmista Internet-yhteytesi toiminta.";
+
+"_troubleshoot_item_isp_title" = "Internet-palveluntarjoajan (ISP) ongelma";
+
+"_troubleshoot_item_isp_description" = "Yritä tavoittaa Proton eri verkon (tai Tor-verkon) välityksellä.";
+
+"_troubleshoot_item_isp_link1" = "Tor";
+
+"_troubleshoot_item_gov_title" = "Hallinnollinen esto";
+
+"_troubleshoot_item_gov_description" = "Maasi hallinto saattaa estää pääsyn Protoniin. Yritä tavoittaa Proton Tor-verkon välityksellä.";
+
+"_troubleshoot_item_gov_link1" = "Tor";
+
+"_troubleshoot_item_antivirus_title" = "Virustorjunnan aiheuttama häiriö";
+
+"_troubleshoot_item_antivirus_description" = "Poista tietoturvasovellus tilapäisesti käytöstä tai poista sen asennus.";
+
+"_troubleshoot_item_proxy_title" = "Välityspalvelimen/palomuurin aiheuttama häiriö";
+
+"_troubleshoot_item_proxy_description" = "Poista välityspalvelimet ja/tai palomuurit käytöstä tai ole yhteydessä verkkosi ylläpitoon.";
+
+"_troubleshoot_item_proton_title" = "Proton ei ole tavoitettavissa";
+
+"_troubleshoot_item_proton_description" = "Tarkasta järjestelmämme tila Proton Status -sivustolta.";
+
+"_troubleshoot_item_proton_link1" = "Proton-tila";
+
+"_troubleshoot_item_other_title" = "Eikö ratkaisua löydy";
+
+"_troubleshoot_item_other_description" = "Ota yhteyttä tukilomakkeen, sähköpostin (%@) tai Twitterin välityksellä.";
+
+"_troubleshoot_item_other_link1" = "tukilomake";
+
+"_troubleshoot_item_other_link2" = "sähköpostiosoite";
+
+"_troubleshoot_item_other_link3" = "Twitter";
+
+/* Netshield statistics, the text for the count of bytes of data saved. Text appears in vertical orientation, so we need the next line symbol (\n). This can be a 3 words max text, each separated by \n. This will be preceded by the amount of data. Examples are "1 MB data saved", "56.9 GB data saved" */
+"_netshield_stats_data_saved" = "Tiedonsiirtoa\nsäästetty";
+
+/* Settings -> Netshield, Status -> NetShield: Long description of the feature, displayed below netshield levels for premium users. Contains a link to https://protonvpn.com/support/netshield */
+"_netshield_feature_description" = "Suojaa itsesi mainoksilta, haittaohjelmilta ja seurannoilta verkkosivuilla ja sovelluksissa. Jos verkkosivut eivät lataudu, kokeile kytkeä NetShield pois päältä.\nLue lisää";
+
+/* Link with more info in the NetShield Feature description */
+"_netshield_feature_description_alt_link" = "Lue lisää";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_upsell_title" = "Selaa mainosvapaasti NetShieldillä";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_upsell_subtitle" = "Estä mainokset, seurannat ja haittaohjelmat verkkosivustoilla ja sovelluksissa";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell title */
+"_netshield_business_upsell_title" = "Estä mainoksia NetShieldillä";
+
+/* Settings -> Netshield, Status -> NetShield: Netshield Upsell cell subtitle */
+"_netshield_business_upsell_subtitle" = "Päivittämällä VPN Business -tilaukseen";
+
+/* Settings -> Netshield: name of field. */
+"_netshield_title" = "NetShield";
+
+"_netshield_title_tooltip" = "Estä mainoksia, seurantoja ja haittaohjelmia";
+
+/* Settings -> Netshield, Status -> NetShield: Off */
+"_netshield_off" = "Ei käytössä";
+
+/* Status -> Netshield: On */
+"_netshield_on" = "Käytössä";
+
+/* Settings -> Netshield: Block malware */
+"_netshield_level1" = "Estä haittaohjelmia";
+
+/* Settings -> Netshield: Block malware, ads, trackers */
+"_netshield_level2" = "Estä haittaohjelmia, mainoksia ja seurantoja";
+
+/* Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_netshield_level3" = "Estä mainokset seurannat, haittaohjelmat ja aikuissisältö";
+
+"_netshield_alert_reconnect_description_on" = "Yhteys muodostetaan uudelleen NetShield-tilan muuttamiseksi.\nHuomioi: Jos jotkin sivustot eivät lataudu, kokeile poistaa NetShield käytöstä.";
+
+"_netshield_alert_reconnect_description_off" = "Yhteys muodostetaan uudelleen NetShield-tilan muuttamiseksi.";
+
+"_netshield_alert_upgrade_description" = "NetShield lisää tietosuojaasi estämällä mainontaa ja seurantaa.";
+
+/* Netshield section title in iOS connection screen */
+"_netshield_section_title" = "Haittaohjelma- ja mainosesto";
+
+/* Title of the screen with news and offers. */
+"_news_title" = "Uutiset";
+
+/* Text appears in the welcome offer banner. Indicates the time left before offer expires. Examples: "Ending in 34 minutes", "Ending in 4 days", "Ending in 1 hour" */
+"_offer_ending_" = "Päättyy %@";
+
+/* Text appears in main view with the assigned port */
+"_pf_active_port_status" = "Aktiivinen portti:";
+
+/* Text appears in port forwarding view with the assigned port */
+"_pf_active_port_number" = "Aktiivisen portin numero";
+
+/* Text appears as hint when hovering mouse over the assigned port number */
+"_pf_copy_port_number" = "Kopioi portin numero";
+
+/* Text appears as popup after copy action */
+"_pf_copied" = "Kopioitu";
+
+/* Text appears in port forwarding view during loading */
+"_pf_loading" = "Ladataan...";
+
+/* Text appears under active port number indicating relative date */
+"_pf_updated" = "Päivitetty viimeksi: %@";
+
+/* Text appears in port forwarding view when any error is present */
+"_pf_error" = "Ei saatavilla";
+
+"_quick_settings_title" = "Pika-asetukset";
+
+"_quick_settings_secureCore_description" = "Ohjaa arkaluonteisimmat tietosi tietosuojaa kunnioittavissa maissa sijaitsevien turvallisimpien palvelintemme kautta.";
+
+"_quick_settings_netShield_description" = "Selaa Internetiä ilman mainoksia ja haittaohjelmia.";
+
+"_quick_settings_killSwitch_description" = "Poistaa internetyhteyden käytöstä, jos VPN-yhteys katkeaa, jotta IP-osoitteen tahaton paljastuminen voidaan estää. IP-osoitteesi saattaa näkyä hetkellisesti palvelinta vaihdettaessa.";
+
+/* Text for Port forwarding quick setting in the app */
+"_quick_settings_portForwarding_description" = "Parantaa torrent- ja pelinopeuksia sallimalla suorat P2P-yhteydet määritetyn portin kautta.";
+
+"_quick_settings_secureCore_note" = "Secure Core voi hidastaa VPN-yhteyttä";
+
+"_quick_settings_netShield_note" = "Jos verkkosivustot eivät lataudu, kokeile poistaa NetShield käytöstä";
+
+"_quick_settings_killSwitch_note" = "If you can't connect to devices on your local network, try allowing LAN connections in Settings.";
+
+"_quick_settings_portForwarding_note" = "Syötä aktiivinen porttinumero BitTorrent-sovellukseesi parantaaksesi P2P-nopeuksiasi.";
+
+"_quick_settings_portForwarding_warningNote" = "Yhdistä P2P-palvelimeen parantaaksesi torrent-nopeuksia";
+
+"_quick_settings_portForwarding_errorNote" = "Aktiivisen portin numeroa ei voi noutaa. Käynnistä yhteytesi uudelleen ja yritä uudelleen.";
+
+"_quick_settings_get_plus" = "Hanki Plus";
+
+"_applying_settings_" = "Asetuksia otetaan käyttöön";
+
+"_reestablish_vpn_connection_" = "Muodostetaan VPN-yhteys uudelleen.";
+
+"_ip_will_not_be_exposed" = "IP-osoitettasi ei paljasteta.";
+
+"_cancel_reconnection" = "Tämä peruu kaikki uudelleenyhdistysyritykset pitäen yhteyden katkaistuna";
+
+/* Quick Settings -> Netshield: Don't block */
+"_quick_settings_netshield_option_off" = "Älä estä";
+
+/* Quick Settings -> Netshield: Block malware only */
+"_quick_settings_netshield_option_level1" = "Estä vain haittaohjelmia";
+
+/* Quick Settings -> Netshield: Block malware, ads, & trackers */
+"_quick_settings_netshield_option_level2" = "Estä haittaohjelmia, mainoksia ja seurantoja";
+
+/* Quick Settings -> Netshield: Block malware, ads, trackers, and adult content */
+"_quick_settings_netshield_option_level3" = "Estä mainokset seurannat, haittaohjelmat ja aikuissisältö";
+
+"_upgrade_required_securecore_description" = "Secure Core on käytettävissä Plus-tilauksella. Päivitä nyt ohjataksesi tietoliikenteesi turvallisimpien, tietosuojaystävällisissä maissa sijaitsevien palvelintemme kautta.";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection_header" = "Tappokytkin suojaa IP-osoitettasi";
+
+/* MacOS: connection screen - this text is appended (together with _kill_switch_reconnection in case killswitch is enabled and app tries to reconnect */
+"_kill_switch_reconnection" = "Internet-yhteytesi palautuu Proton VPN:n yhditettyä palvelimeen uudelleen.\nJatkaaksesi ilman VPN-yhteyttä ja tappokytkimen suojausta, peru uudelleenyhdistys.";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold1" = "ilman";
+
+/* MacOS: connection screen - thes part of _kill_switch_reconnection_header is bolded */
+"_kill_switch_reconnection_bold2" = "Tappokytkin-suojaus";
+
+/* MacOS: connection screen - cancel button */
+"_kill_switch_reconnection_cancel" = "Peru uudelleenyhdistys";
+
+/* Title for Smart Protocol in Settings */
+"_smart_protocol_title" = "Smart Protocol";
+
+/* Shortened title for Smart Protocol on Settings configuration */
+"_smart_title" = "Smart";
+
+/* Description for Smart Protocol in Settings */
+"_smart_protocol_description" = "Käytä Smart Protocol -toimintoa käyttääksesi parhaan yhteyden tarjoavaa protokollaa ja porttia automaattisesti.";
+
+/* Title for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_title" = "Uudelleenyhdistys vaaditaan";
+
+/* Body for the modal dialog shown when trying to change Smart Protocol in Settings while connected */
+"_smart_protocol_reconnect_modal_body" = "Yhteys muodostetaan uudelleen Smart Protocol -tilan vaihtamiseksi.";
+
+"_sysex_tutorial_title_setup" = "Määritä Proton VPN";
+
+"_sysex_tutorial_title_enable" = "Ota järjestelmälaajennukset käyttöön jatkaaksesi";
+
+"_sysex_tutorial_title_enable_proton" = "Ota Proton VPN -järjestelmälaajennukset käyttöön";
+
+"_sysex_tutorial_how_to_enable" = "Miten laajennukset otetaan käyttöön";
+
+"_sysex_tutorial_subtitle_app" = "Proton VPN:n käyttämiseksi sinun on otettava seuraavat järjestelmälaajennukset käyttöön Macillasi:";
+
+"_sysex_tutorial_subtitle_st" = "Jaetun tunneloinnin käyttämiseksi sinun on otettava seuraavat järjestelmälaajennukset käyttöön Macillasi:";
+
+"_sysex_tutorial_subtitle_wg" = "WireGuardin käyttämiseksi sinun on otettava seuraavat järjestelmälaajennukset käyttöön Macillasi:";
+
+"_sysex_tutorial_subtitle_features" = "Tiettyjen VPN-ominaisuuksien (ja useimpien protokollien) käyttämiseksi sinun on otettava Proton VPN -järjestelmälaajennukset käyttöön Macillasi.";
+
+"_sysex_tutorial_step_click_open" = "Klikkaa **Avaa verkkolaajennukset.**";
+
+"_sysex_tutorial_step_click_security" = "Klikkaa **Avaa Järjestelmäasetukset** ja siirry sitten kohtaan **Tietosuoja ja suojaus → Suojaus.**";
+
+"_sysex_tutorial_step_click_allow" = "You should see a message that says \"System software from application ProtonVPN was blocked.\". Click **Allow**.";
+
+"_sysex_tutorial_step_turn_on_both_done" = "Ota **WireGuard** ja **jaettu tunnelointi** käyttöön ja klikkaa sitten **Valmis**.";
+
+"_sysex_tutorial_step_turn_on_st_done" = "Ota **jaettu tunnelointi** käyttöön ja klikkaa sitten **Valmis**.";
+
+"_sysex_tutorial_step_turn_on_wg_done" = "Ota **WireGuard** käyttöön ja klikkaa sitten **Valmis**.";
+
+"_sysex_tutorial_step_turn_on_extensions_done" = "Ota tarvitsemasi laajennukset käyttöön ja klikkaa sitten **Valmis**.";
+
+"_sysex_tutorial_step_turn_on_extensions_ok" = "Ota tarvitsemasi laajennukset käyttöön ja klikkaa sitten **OK**.";
+
+"_sysex_tutorial_step_turn_on_both_ok" = "Ota **WireGuard** ja **jaettu tunnelointi** käyttöön ja klikkaa sitten **OK**.";
+
+"_sysex_tutorial_step_turn_on_st_ok" = "Ota **jaettu tunnelointi** käyttöön ja klikkaa sitten **OK**.";
+
+"_sysex_tutorial_step_turn_on_wg_ok" = "Ota **WireGuard** käyttöön ja klikkaa sitten **OK**.";
+
+"_sysex_tutorial_step_authenticate" = "Todennetaan salasanalla tai Touch ID:llä pyydettäessä.";
+
+"_sysex_tutorial_step_authenticate_details" = "Todenna Touch ID:llä tai salasanalla pyydettäessä. Joillakin laitteilla sinun on ehkä myös klikattava **Tiedot**-painiketta.";
+
+"_sysex_tutorial_feature_wg" = "Ottaa WireGuard VPN-protokollan käyttöön. Tarvitset tätä yhdistääksesi useimpiin VPN-palvelimiin.";
+
+"_sysex_tutorial_feature_st" = "Voit sulkea luotetut sovellukset VPN-yhteytesi ulkopuolelle. Plus-ominaisuus.";
+
+"_sysex_tutorial_button_open" = "Avaa verkkolaajennukset";
+
+"_sysex_open_system_settings" = "Avaa järjestelmäasetukset";
+
+"_sysex_tutorial_didnt_work" = "Eikö ratkaisu toiminut?";
+
+"_sysex_tutorial_need_help" = "Tarvitsetko apua?";
+
+"_sysex_settings_description" = "Proton VPN:n on ladattava Järjestelmälaajennus Smart Protocol -toiminnon sekä OpenVPN- ja WireGuard-protokollan käyttöä varten.";
+
+"_sysex_enabled_title" = "Määritys on suoritettu";
+
+"_sysex_enabled_description" = "Määritys on valmis. Nyt voit selata Internetiä nopeammin, parhailla VPN-tekniikoilla.";
+
+/* The app was unable to enable system extensions on the device, which are required for connecting using WireGuard. */
+"_sysex_cannot_enable" = "Järjestelmälaajennusta ei voida ottaa käyttöön";
+
+/* This is the main description for an error message involving system extension installation. System extensions are required for connecting using WireGuard, Stealth, and other protocols. The second half of the string is a more specific description according to the kind of error that occurred. */
+"_sysex_error_description" = "Virhe järjestelmälaajennuksia käyttöön otettaessa: %@";
+
+/* This error subcase when installing system extensions means that the system was unable to verify the system extension code signature. Reinstalling the app is known to help resolve this problem. */
+"_sysex_error_description_subcase_code_signature_invalid" = "asenna sovellus uudelleen ja yritä uudelleen.";
+
+/* This error subcase when installing system extensions means that the user tried to enable system extensions while the application was not run from a supported location. One such supported location is the /Applications folder. */
+"_sysex_error_description_subcase_bad_location" = "Varmistathan, että sovellus on asennettu oikein /Applications-kansioon.";
+
+/* This error subcase when installing system extensions means that the user's device, likely through an MDM policy, disallows installation of system extensions of this (or any) type. */
+"_sysex_error_description_subcase_forbidden_by_system_policy" = "Nykyinen järjestelmäkäytäntö estää laajennusten aktivoimisen laitteellasi.";
+
+/* This error subcase when installing system extensions means that the user was asked to allow system extension installation and either denied or ignored the prompt. */
+"_sysex_error_description_subcase_authorization_required" = "Jatkamiseen vaaditaan valtuutuksesi.";
+
+/* This error subcase when installing system extensions is for all other unexpected/uncommon cases. */
+"_sysex_error_description_subcase_default" = "ota yhteyttä tukeen.";
+
+"_vpnauth_certfail_title" = "Automaattinen yhdistäminen epäonnistui";
+
+"_vpnauth_certfail_description" = "Kokeile yhdistää sovelluksessa.";
+
+"_vpnauth_too_many_certs_title" = "Todennusvirhe";
+
+"_vpnauth_too_many_certs_description" = "Saavutit asetusmuutosten enimmäismäärän. Yritä muutaman minuutin kuluttua uudelleen.";
+
+"_from_server_title" = "Palvelimelta:";
+
+"_to_server_title" = "Palvelimeen:";
+
+"_update_billing" = "KORJAA LASKUTUKSENI";
+
+"_upgrade_again" = "TILAA UUDELLEEN";
+
+"_delinquent_title" = "VPN-tililläsi on avoimia laskuja";
+
+"_delinquent_description" = "Voit jälleen käyttää premium-ominaisuuksia, kun nämä on maksettu.";
+
+"_delinquent_reconnection_description" = "Voit jälleen käyttää premium-ominaisuuksia kun nämä on maksettu. Nyt yhteys muodostetaan nopeimpaan käytettävissä olevaan ilmaispalvelimeen.";
+
+"_maximum_device_title" = "Olet saavuttanut laitteiden enimmäismäärän";
+
+"_maximum_device_reached_description" = "Katkaise yhteys joltakin toiselta laitteeltasi yhdistääksesi tämän laitteen.";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Katkaise yhteys joltakin toiselta laitteeltasi yhdistääksesi tämän laitteen tai päivitä %@-tilaukseen.";
+
+"_reconnect_title" = "Yhdistetään uudelleen nopeimpaan käytettävissä olevaan palvelimeen.";
+
+"_subscription_expired_title" = "VPN-tilauksesi on päättynyt";
+
+"_subscription_expired_description" = "Tilauksesi on vaihdettu alempaan luokkaan.";
+
+"_subscription_expired_reconnection_description" = "Tilauksesi on vaihdettu alempaan luokkaan, joten yhdistetään nopeimpaan käytettävissä olevaan palvelimeen.";
+
+"_subscription_upgrade_title" = "Tilaa uudelleen nauttiaksesi kaikista ominaisuuksista:";
+
+"_subscription_upgrade_option3" = "Lisäominaisuudet: NetShield, Secure Core, Tor, P2P";
+
+"_tier_free" = "Free";
+
+"_tier_plus" = "Plus";
+
+"_tier_visionary" = "Visionary";
+
+"_information_title" = "Tietoja";
+
+"_features_title" = "Ominaisuudet";
+
+"_performance_title" = "Suorituskyky";
+
+"_smart_routing_title" = "Smart Routing";
+
+"_streaming_title" = "Suoratoisto";
+
+"_p2p_title" = "P2P/BitTorrent";
+
+"_tor_title" = "Tor";
+
+"_server_load_title" = "Palvelimen kuormitus";
+
+"_streaming_servers_description" = "Yhdistä Plus-palvelimeen tässä maassa aloittaaksesi suoratoiston.";
+
+"_streaming_servers_note" = "Huomioi: Poista sijaintipalvelu käytöstä ja tyhjennä suoratoistosovellusten välimuistit varmistaaksesi uuden sisällön näkymisen.";
+
+"_streaming_servers_extra" = "ja enemmän";
+
+"_feature_free_servers" = "Ilmaispalvelimet";
+
+"_feature_free_servers_description" = "Suojausta ja yksityisyyttä kaikille. Ilmaispalvelimilla ei ole tiedonsiirtorajoituksia, emmekä koskaan hidasta selausnopeuttasi tahallisesti.";
+
+"_feature_smart_routing_description" = "Tämän tekniikan ansiosta Proton VPN voi tarjota paremman nopeuden ja suojauksen vaikeasti palveltavissa maissa.";
+
+"_feature_streaming_description" = "Plus-palvelimet tukevat suoratoistoa (Netflix, Disney+ jne.) mistä päin maailmaa tahansa.";
+
+"_feature_p2p_description" = "Nämä palvelimet tarjoavat parhaan suorituskyvyn BitTorrentille ja tiedostojen jaolle.";
+
+"_feature_tor_description" = "Ohjaa Internet-tietoliikenteesi Tor-verkon kautta. Hitaampaa, mutta yksityisempää.";
+
+"_performance_load_description" = "Korkeasti kuormitetut palvelimet ovat kevyesti kuormitettuja hitaampia.";
+
+"_performance_load_low" = "Matala";
+
+"_performance_load_medium" = "Keskitasoinen";
+
+"_performance_load_high" = "Korkea";
+
+"_locations_all" = "Kaikki sijainnit (%@)";
+
+"_locations_free" = "Ilmaiset sijainnnit";
+
+"_locations_plus" = "Plus-sijainnit";
+
+"_locations_gateways" = "Yhdyskäytävät";
+
+/* Header of the connections list for free users */
+"_connections_free" = "Ilmaisyhteydet";
+
+/* Header of the countries list for free users */
+"_connections_free_with_count" = "Ilmaisyhteydet (%@)";
+
+/* Header of the countries list for paid users */
+"_connections_paid_with_count" = "Plus-sijainnit (%@)";
+
+/* Gateways info modals title (both iOS and macOS) */
+"_gateways_modal_title" = "Mikä on yhdyskäytävä?";
+
+/* Gateways info modals text (both iOS and macOS) */
+"_gateways_modal_text" = "VPN-yhdyskäytävä on suojattu yhteys, joka tarjoaa suojatun pääsyn yrityksesi tietoihin ja palveluihin omien palvelimien välityksellä.";
+
+"_vpn_accelerator_title" = "VPN Accelerator";
+
+"_vpn_accelerator_change_title" = "Muuta VPN Acceleratoria";
+
+/* Tooltip on Connection Settings for Accelerator toggle, we temporary added a second % at the end of the string to avoid a SwiftGen error that removes single % characters, should be replaced in all languages */
+"_vpn_accelerator_description" = "VPN Accelerator hyödyntää joukkoa ainutlaatuisia suorituskykyä parantavia tekniikoita, jotka voivat nostaa VPN-nopeuksia jopa 400%%.\nLue lisää";
+
+/* Link with more info in the VPN Accelerator description */
+"_vpn_accelerator_description_alt_link" = "Lue lisää";
+
+"_action_requires_reconnect" = "Muutoksen käyttöönotto vaatii uudelleenyhdistyksen";
+
+/* Settings page row title */
+"_plutonium_title" = "Jaettu tunnelointi (kokeellinen)";
+
+/* IP entry validation error */
+"_plutonium_validation_error" = "Syötä kelvollinen IPv4-osoite";
+
+/* IP entry validation error */
+"_plutonium_address_exists" = "Osoite on jo lisätty";
+
+/* Button title for adding IP to the list */
+"_plutonium_add_button" = "Lisää";
+
+/* Header title of all available apps section */
+"_plutonium_all_apps" = "Kaikki sovellukset";
+
+/* Empty list title, appears when no elements are present */
+"_plutonium_none" = "Ei mitään";
+
+/* Description when user didn't include any apps in the list */
+"_plutonium_no_apps" = "Ei valittuja sovelluksia";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_exclude_mode" = "Poissulje-tila";
+
+/* Title of the split tunneling feature operation mode */
+"_plutonium_include_mode" = "Sisällytä-tila";
+
+/* Header of the excluded apps list */
+"_plutonium_exclusion_list_apps" = "Poissuljetut sovellukset";
+
+/* Header of the excluded apps list */
+"_plutonium_inclusion_list_apps" = "Suojatut sovellukset";
+
+/* Text appears when user makes any configuration changes that require reconnection */
+"_plutonium_reconnection_notice" = "Muutokset tulevat voimaan, kun yhdistät uudelleen";
+
+/* Title of a button that opens a panel for file selection */
+"_plutonium_import_apps_title" = "Tuo sovellukset";
+
+/* Subtitle of a button that opens a panel for file selection. Part 1 of 2. The whole string reads: "Drag and drop here or browse apps". Remember to leave an space at the end of string */
+"_plutonium_import_apps_subtitle_1" = "Vedä ja pudota tähän tai ";
+
+/* Subtitle of a button that opens a panel for file selection. Part 2 of 2. The whole string reads: "Drag and drop here or browse apps" */
+"_plutonium_import_apps_subtitle_2" = "selaa sovelluksia";
+
+/* Split tunneling upsell view title */
+"_plutonium_upsell_title" = "Hanki molempien parhaat puolet";
+
+/* Description of an empty list of IPs */
+"_plutonium_empty_ip_list_content" = "Ei IP-osoitteita vielä";
+
+/* Split tunneling upsell view subtitle */
+"_plutonium_upsell_subtitle" = "Jaa tietoliikenteesi VPN-tunneliin ja sen ulkopuolelle jaetun tunneloinnin avulla.";
+
+/* Split tunneling feature description */
+"_plutonium_customize_connection" = "Jätä valitut sovellukset pois VPN-yhteydestäsi.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_exclude_mode_description" = "Salli valittujen sovellusten muodostaa yhteys ilman VPN-suojausta.";
+
+/* Description of the split tunneling feature operation mode */
+"_plutonium_include_mode_description" = "Vain valitut sovellukset muodostavat yhteyden VPN-suojauksella. Kaikki muu tietoliikenne on suojaamatonta.";
+
+/* Description of the included apps list */
+"_plutonium_exclude_mode_apps" = "These apps connect without VPN protection.";
+
+/* Description of the included apps list */
+"_plutonium_include_mode_apps" = "Only these apps are protected by VPN.";
+
+/* Header of the excluded ips list */
+"_plutonium_exclude_mode_ips" = "Poissuljetut IP-osoitteet";
+
+/* Header of the included ips list */
+"_plutonium_include_mode_ips" = "Suojatut IP-osoitteet";
+
+/* macOS main menu: Help -> Split tunneling logs row */
+"_plutonium_logs" = "Jaetun tunneloinnin lokit";
+
+"_local_agent_server_error_title" = "Palvelinvirhe";
+
+"_local_agent_server_error_message" = "Palvelimella tapahtui virhe. Yhdistä eri palvelimeen.";
+
+"_local_agent_policy_violation_error_title" = "Käytäntörike";
+
+"_local_agent_policy_violation_error_message" = "Sinulla ei ole oikeutta yhdistää tähän palvelimeen. Valitse eri palvelin tai päivitä tilauksesi.";
+
+/* Shown on the Welcome screen as the screen headline */
+"_welcome_headline" = "Suojaa itseäsi verkossa";
+
+/* Shown on the Welcome screen as the longer screen text */
+"_welcome_body" = "Nopea sveitsiläinen VPN, joka suojaa yksityisyyttäsi salaamalla Internet-yhteytesi.";
+
+"_force_upgrade_title" = "Sovelluspäivitys tarvitaan";
+
+"_force_upgrade_message" = "Käyttämääsi Proton VPN -sovelluksen versiota ei enää tueta. Päivitä uusimpaan versioon.";
+
+"login_fetch_vpn_data" = "VPN-yhteyttäsi määritetään";
+
+"login_summary_button" = "Aloita Proton VPN:n käyttö";
+
+/* Also used for disabling kill switch in the 'NetworkExtension + KillSwitch on T2 Macs' case below */
+"_wgks_ks_off" = "Poista tappokytkin käytöstä";
+
+/* NetworkExtension + KillSwitch on T2 Macs */
+"_neks_t2_title" = "Varoitus tappokytkimen epävakaudesta";
+
+/* Hyperlink to the "T2 Security Chip" page on Apple's website. String must also appear in the `_neks_t2_description' localized string. */
+"_neks_t2_hyperlink" = "T2 Security -siru";
+
+"_neks_t2_description" = "Tappokytkin toimii tässä laitteessa epävakaasti.\n\nLaitteessasi on T2 Security -suojaussiru, joka saattaa aiheuttaa järjestelmän vakausongelmia, jos Proton VPN käyttää macOS:n tappokytkintoiminnallisuutta.";
+
+"_neks_t2_connect" = "Käytä silti";
+
+"_subuser_alert_description" = "Jatkaaksesi Proton VPN:n käyttöä, määritä VPN-yhteydet. Tämä on tehtävä myös organisaatiosi muille käyttäjille.";
+
+/* Button title in a modal informing the user that he needs to log in again */
+"_subuser_alert_login_button" = "Kirjaudu sisään uudelleen";
+
+/* Modal title */
+"no_connections_available" = "VPN-yhteyksiä ei ole käytettävissä";
+
+/* Modal subtitle */
+"no_servers_subtitle" = "Pyydä ylläpitäjääsi antamaan tilillesi VPN-käyttöoikeus.";
+
+/* Modal subtitle */
+"servers_loading_error_subtitle" = "Palvelinlistaa ei voitu ladata.";
+
+/* Modal help text */
+"no_servers_help_string" = "Jos ylläpitäjäsi tarvitsee apua VPN-yhteyden käyttöönottossa, lähetä heille **[nämä ohjeet.](%@)**";
+
+/* Modal help text */
+"no_servers_contact_us" = "Tarvitsetko apua? **[Ota meihin yhteyttä](%@)**";
+
+/* Moderate NAT feature title in Settings */
+"_moderate_nat_title" = "Keskitasoinen NAT";
+
+/* Explanation for the Moderate NAT feature shown next to the feature in Settings */
+"_moderate_nat_explanation" = "Keskitasoinen (eli tyypin 2) NAT, poistaa paikallisten osoitteiden sekoituksen käytöstä. Tämä voi heikentää suojaustasi hieman, mutta mahdollistaa esimerkiksi suorien yhteyksien kaltaiset tekniikat mm. verkkopeleille. \nLue lisää";
+
+/* Link at the end of Moderate NAT feature explanation. Must match the explanation value */
+"_moderate_nat_explanation_link" = "Lue lisää";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_enable_title" = "Ota keskitasoinen NAT käyttöön";
+
+/* Title for alert shown when enabling Moderate NAT requires reconnection */
+"_moderate_nat_change_title" = "Ota keskitasoinen NAT käyttöön";
+
+/* Clickable label title in the onboarding screen for mac */
+"_settings_mac_telemetry_learn_more" = "Lue lisää";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_usage_stats" = "Jaa anonyymejä käyttötilastoja. Tämä auttaa meitä kiertämään VPN-estoja ja parantamaan sovelluksen suorituskykyä.";
+
+/* Telemetry label in the onboarding screen for mac next to a toggle */
+"_onboarding_mac_crash_reports" = "Jaa anonyymejä virheraportteja. Tämä auttaa meitä korjaaman vikoja, tunnistamaan palomuureja ja kiertämään VPN-estoja.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_usage_stats_title" = "Jaa anonyymejä käyttötilastoja";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_usage_stats_tooltip" = "Käyttötilastot auttavat meitä kiertämään VPN-estoja ja parantamaan sovelluksen suorituskykyä.";
+
+/* Telemetry label in the settings window for mac */
+"_settings_mac_crash_reports_title" = "Jaa anonyymejä virheraportteja";
+
+/* Telemetry tooltip in the settings window for mac */
+"_settings_mac_crash_reports_tooltip" = "Virheraportit auttavat meitä korjaaman vikoja, havaitsemaan palomuureja ja kiertämään VPN-estoja.";
+
+/* Section title in Settings */
+"_advanced" = "Lisäasetukset";
+
+/* Error message shown when the user clicks Create Account in the macOS app but the Proton website is not reachable */
+"proton_website_unreachable" = "Proton VPN:n verkkosivusto saattaa olla tilapäisesti tavoittamattomissa verkkorajoitusten vuoksi. Luo uusi Proton-tili mobiilisovelluksella.";
+
+/* Title for the Two-factor authentication screen */
+"two_factor_authentication" = "Kaksivaiheinen tunnistautuminen";
+
+/* Placeholder for the Two Factor text field */
+"two_factor_code" = "Toisen vaiheen koodi";
+
+/* Title for the button to switch to entering two-factor code */
+"use_two_factor_code" = "Käytä kaksivaiheista koodia";
+
+/* Placeholder for the Recovery code text field */
+"recovery_code" = "Palautuskoodi";
+
+/* Title for the button to switch to entering recovery code */
+"use_recovery_code" = "Käytä palautuskoodia";
+
+/* Button to confirm two-factor or recovery code in login */
+"authenticate" = "Tunnistaudu";
+
+/* Error message shown when tryng to log in with an unsupported method */
+"login_unsupported_state" = "Virheellinen kirjautumismenetelmä. Ota yhteyttä tukeen.";
+
+/* Error message shown when setting a VPN feature like VPN Accelerator is not possible at the moment */
+"vpn_feature_cannot_be_set_error" = "%@ -asetusta ei voitu muuttaa. Yritä myöhemmin uudelleen tai yhdistä toiseen palvelimeen";
+
+/* Home tab in bottom menu */
+/* Home tab in bottom menu [Redesign_2023] */
+"_home_tab" = "Aloitus";
+
+/* Countries tab in bottom menu [Redesign_2023] */
+"_countries_tab" = "Maat";
+
+/* Settings tab in bottom menu [Redesign_2023] */
+"_settings_tab" = "Asetukset";
+
+/* The header shown at the top of the application in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_header" = "Sinua ei ole suojattu";
+
+/* The accessibility label given for the header at the top of the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_label" = "Selaat suojaamattomana sijainnista %@.";
+
+/* The hint that the screen reader will provide to voiceover users for the header in the home tab when the VPN is not connected to any server. [Redesign_2023] */
+"_home_unprotected_accessibility_hint" = "VPN-yhteys on katkaistu. Yhdistä palvelimeen selataksesi Internetiä turvallisesti.";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents */
+"_connection_card_accessibility_fastest" = "Nopein käytettävissä oleva maa";
+
+/* The hint that the screen reader will provide to voiceover users for the fastest connection item in recents when secure core is enabled */
+"_connection_card_accessibility_fastest_sc" = "Nopein käytettävissä oleva Secure Core -maa";
+
+/* The hint that the screen reader will provide to voiceover users for the random connection item in recents */
+"_connection_card_accessibility_random" = "Satunnainen palvelin";
+
+/* The hint that the screen reader will provide to voiceover users for a random connection item in recents when secure core is enabled */
+"_connection_card_accessibility_random_sc" = "Satunnainen Secure Core -maa";
+
+/* The hint that the screen reader will provide to voiceover users for showing the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_showAddress" = "Näytä IP-osoitteesi kaksoisnapauttamalla";
+
+/* The hint that the screen reader will provide to voiceover users for hiding the IP address in the Connection Details Screen */
+"_connection_details_accessibility_ipView_hideAddress" = "Piilota IP-osoitteesi kaksoisnapauttamalla";
+
+/* The hint that the screen reader will provide to voiceover users for closing the Connection Details screen */
+"_connection_details_accessibility_close" = "Sulje yhteyden tiedot-näyttö";
+
+/* Connection card in home tab: Interactive title for paid users - when tapped, expands the bottom sheet allowing the default connection to be customised. */
+"_connection_card_default_connection" = "Oletusyhteys";
+
+/* Connection card in home tab: "Safely browsing from... <country name>" [Redesign_2023] */
+"_connection_card_safely_browsing_from" = "Selaat turvallisesti sijainnista";
+
+/* Connection card in home tab: "Last connected to... <country name>" [Redesign_2023] */
+"_connection_card_last_connected_to" = "Viimeksi yhteydessä maahan";
+
+/* Connection card in home tab: Connection card in home tab: shown while the app determines what state the VPN is in. */
+"_connection_card_loading" = "Ladataan...";
+
+/* Connection card in home tab: "Connecting to <country name>" [Redesign_2023] */
+"_connection_card_connecting_to" = "Yhdistetään palvelimeen...";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_connecting_to" = "Yhdistetään palvelimeen %@.";
+
+/* Connection card in home tab, VoiceOver connection label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_last_connected_to" = "Olit viimeksi yhteydessä maahan %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. %@ is a country name. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from" = "Selaat turvallisesti maasta %@.";
+
+/* Connection card in home tab, VoiceOver label for accessibility users. 1st %@ is a country name, second %@ is Server Number and last %@ is used protocol. [Redesign_2023] */
+"_connection_card_accessibility_browsing_from_fullDetails" = "Selaat turvallisesti kohteesta %1$@ palvelimen %2$@ kautta käyttäen %3$@.";
+
+/* Connection card in home tab. VoiceOver connection label for accessibility users. Shown while the app determines what state the VPN is in. */
+"_connection_card_accessibility_loading" = "Ladataan";
+
+/* Title of the bottom sheet on the home screen, which contains choices for selecting your default connection (fastest, most recent, or specific recent connection) */
+"home_default_connection_title" = "Valitse oletusyhteytesi";
+
+/* Name of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_name" = "Nopein maa";
+
+/* Description of the "Fastest" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_fastest_description" = "Sijaintisi perusteella paras palvelin";
+
+/* Name of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_name" = "Viimeisin";
+
+/* Description of the "Most Recent" default connection option, in the default connection sheet on the home screen */
+"home_default_connection_most_recent_description" = "Viimeksi käyttämäsi yhteys";
+
+/* The section of upsell carousel in the Home tab. [Redesign_2023] */
+"_home_recents_upsell_section" = "Tutustu VPN Plussaan";
+
+/* The section of recent connections in the Home tab. [Redesign_2023] */
+"_home_recents_recent_section" = "Viimeisimmät";
+
+/* Tooltip text for the pin/unpin/remove actions in the recents list. [Redesign_2023] */
+"_home_recents_options_button_help" = "Toiminnot";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_plus_server" = "Palvelin on käytettävissä VPN Plussalla";
+
+/* Tooltip text presented on hover over one of the recent connections items. [Redesign_2023] */
+"_home_recents_server_under_maintenance" = "Palvelin on huollossa";
+
+/* Title of the "Random" recent connection item */
+"home_recents_random_server_title" = "Satunnainen maa";
+
+/* For buttons / navigation links which open a help menu or tooltip. [Redesign_2023] */
+"_action_help" = "Tuki";
+
+/* For buttons which have an action that connects to a server. [Redesign_2023] */
+"_action_connect" = "Yhdistä";
+
+/* For buttons which have an action that removes an item. [Redesign_2023] */
+"_action_remove" = "Poista";
+
+/* For buttons which have an action that disconnects from a server. [Redesign_2023] */
+"_action_disconnect" = "Katkaise";
+
+/* For buttons which have an action that cancels connecting to a server. [Redesign_2023] */
+"_connection_card_action_cancel" = "Peru";
+
+/* Home screen: Connection card hint on hover (macOS) [Redesign_2023] */
+"_show_connection_details_button_hint" = "Näytä yhteyden tiedot";
+
+/* Home screen: pin this connection in the recents view. [Redesign_2023] */
+"_action_home_pin" = "Kiinnitä";
+
+/* Home screen: unpin this connection from the recents view. [Redesign_2023] */
+"_action_home_unpin" = "Irrota";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. Followed by images of flags representing some of the countries free users can connect to, and the count of additional countries beyond those. [Redesign_2023] */
+"home_fastest_connection_selection_description" = "Valittu automaattisesti seuraavista";
+
+/* Home screen: The Suffix of the "Fastest" connection card's subtitle. %@ represents the number of countries free users can be connected to, in addition the ones represented by the flags preceding this number. [Redesign_2023] */
+"home_fastest_connection_additional_country_count" = "+%@";
+
+/* Secure core: connected to a country via another country. %@ is the country through which we are transiting to get to the final destination. [Redesign_2023] */
+"_secure_core_via_country" = "maan %@ kautta";
+
+/* Secure core: connected to a country via the fastest hop. */
+"_secure_core_via_fastest" = "nopeimman maan kautta";
+
+/* Connection status title when user is not connected to a VPN [Redesign_2023] */
+"connection_status_unprotected" = "Sinua ei ole suojattu";
+
+/* Connection status when zero peer killswitch is enabled */
+"connection_status_disconnectedByKillswitch" = "Yhteys katkaistu tappokytkimen takia";
+
+/* Connection status title when user is initiating connection to a VPN [Redesign_2023] */
+"connection_status_protecting" = "Digitaalista identiteettiäsi suojataan";
+
+/* Connection status title when user is connected to a VPN [Redesign_2023] */
+"connection_status_protected" = "Suojattu";
+
+/* Connection status title while VPN status is unknown */
+"connection_status_loading" = "Ladataan";
+
+/* Button title when user is on lower tier than the server requires [Redesign_2023] */
+"upsell_get_plus" = "Hanki Plus";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - advertisements blocked */
+"netshield_stats_hint_ads" = "Mainossivustot käyttävät evästeitä ja seurantoja kohdistettuun markkinointiin.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - trackers stopped */
+"netshield_stats_hint_trackers" = "Seurannat ovat kolmannen osapuolen verkkosivustoja, jotka keräävät, tallentavat ja myyvät tietoja verkkotoiminnastasi.";
+
+/* The hint that appears on mac when user hovers with a mouse over the value of netshield stats - data saved */
+"netshield_stats_hint_data" = "NetShieldin estämien mainosten, seurantojen ja haittaohjelmien arvioitu yhteiskoko.";
+
+"_netshield_stats_data_saved" = "Tiedonsiirtoa\nsäästetty";
+
+/* The count of trackers/ads blocked in thousands */
+"_netshield_stats_blocked_K" = "%@ K";
+
+/* The count of trackers/ads blocked in millions */
+"_netshield_stats_blocked_M" = "%@ M";
+
+/* The count of trackers/ads blocked in billions */
+"_netshield_stats_blocked_G" = "%@ G";
+
+/* The count of trackers/ads blocked in trillions */
+"_netshield_stats_blocked_T" = "%@ T";
+
+/* The count of trackers/ads blocked in quadrillions */
+"_netshield_stats_blocked_P" = "%@ P";
+
+/* The count of trackers/ads blocked in sextillions */
+"_netshield_stats_blocked_E" = "%@ E";
+
+/* Connection details screen: Title before connection details table (macOS and iOS) [Redesign_2023] */
+"_connection_details_title" = "Yhteyden tiedot";
+
+/* Connection details screen: Connected for (macOS and iOS) [Redesign_2023] */
+"_connection_details_connected_for" = "Yhdistettynä";
+
+/* Connection details screen: Country (macOS and iOS) [Redesign_2023] */
+"_connection_details_country" = "Maa";
+
+/* Connection details screen: City (macOS and iOS) [Redesign_2023] */
+"_connection_details_city" = "Kaupunki";
+
+/* Connection details screen: Server (macOS and iOS) [Redesign_2023] */
+"_connection_details_server" = "Palvelin";
+
+/* Connection details screen: Server load (macOS and iOS) [Redesign_2023] */
+"_connection_details_server_load" = "Palvelimen kuormitus";
+
+/* Connection details screen: Protocol (macOS and iOS) [Redesign_2023] */
+"_connection_details_protocol" = "Protokolla";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_my" = "Oma IP-osoite";
+
+/* Connection details screen: IP view (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_vpn" = "VPN:n IP";
+
+/* Connection details screen: IP view - text shown instead of IP when app can't determine the IP address (macOS and iOS) [Redesign_2023] */
+"_connection_details_ipview_ip_unavailable" = "Ei käytettävissä";
+
+/* Connection details screen: Tor feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_tor" = "Tor";
+
+/* Connection details screen: Tor feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_tor" = "Voit muodostaa yhteyden .onion-sivustoihin tavallisella selaimellasi.";
+
+/* Connection details screen: P2P feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_p2p" = "P2P";
+
+/* Connection details screen: P2P feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_p2p" = "Tiedostojen jako vertaisverkon kautta on käytössä tällä palvelimella.";
+
+/* Connection details screen: Smart Routing title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_smart_routing" = "Smart Routing";
+
+/* Connection details screen: Smart routing description (macOS and iOS). %@1 is the hosting country of the server, and %@2 is where the traffic will appear to be originating from. */
+"_connection_details_feature_description_smart_routing" = "Palvelimien fyysinen sijainti on %1$@, mutta näytät selaavan sijainnista %2$@.";
+
+/* Connection details screen: Secure core title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_secure_core" = "Secure Core";
+
+/* Connection details screen: Secure core description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_secure_core" = "Toimintasi on salattu kahdella huipputurvallisella VPN-palvelimella.";
+
+/* Connection details screen: Streaming feature title (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_title_streaming" = "Suoratoisto";
+
+/* Connection details screen: Streaming feature description (macOS and iOS) [Redesign_2023] */
+"_connection_details_feature_description_streaming" = "Tämä palvelin on optimoitu TV-ohjelmien ja elokuvien toistoon.";
+
+/* Connection details screen: Title of the section that lists VPN connection features (like P2P, Tor, etc.) (macOS and iOS) [Redesign_2023] */
+"_connection_details_features_title" = "Ominaisuudet";
+
+/* Connection details screen: Info button text, that show more info about given VPN feature (macOS and iOS) [Redesign_2023] */
+"_connection_details_info_button" = "Tiedot";
+
+/* Title of the deprecated protocol alert. Shown when the user attempts to connect to a profile with OpenVPN */
+"_alert_protocol_deprecated_title" = "Protokolla ei ole käytettävissä";
+
+/* Body of the deprecated protocol alert on MacOS. Shown when the user attempts to connect to a profile with OpenVPN. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). The 'Learn More' text is a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple */
+"_alert_protocol_deprecated_body_macos" = "Profiili käyttää vanhentunutta protokollaa, jota ei enää tueta. Vaihda se oletusarvoiseen \"Smart protocol\" -asetukseen painamalla \"Päivitä\". Lue lisää";
+
+/* The text inside the deprecated protocol alert that should be displayed as a hyperlink to https://protonvpn.com/blog/remove-vpn-protocols-apple (MacOS only) */
+"_alert_protocol_deprecated_link_text" = "Lue lisää";
+
+/* Body of the deprecated protocol alert on iOS. Shown when the user attempts to connect to a profile with OpenVPN or IKEv2. 'Update' references the text of the alert button, and is emphasized with quotation marks (") which must be escaped with a single backslash (\). */
+"_alert_protocol_deprecated_body_ios" = "Profiili käyttää vanhentunutta protokollaa, jota ei enää tueta. Vaihda se oletusarvoiseen \"Smart protocol\" -asetukseen painamalla \"Päivitä\". Lue lisää";
+
+/* Text for the 'Enable Smart protocol' action of the deprecated protocol alert. The alert is shown when the user attempts to quick connect, or connect to a profile that uses a deprecated protocol. This action enables Smart protocol, but does not continue the connection. */
+"_alert_protocol_deprecated_enable_smart" = "Vaihda";
+
+/* Text for the 'Learn more' action of the deprecated protocol alert on iOS. When tapped, opens https://protonvpn.com/blog/remove-vpn-protocols-apple in the device browser */
+"_alert_protocol_deprecated_learn_more" = "Lue lisää";
+
+/* Text for the 'Close' action of the deprecated protocol alert. */
+"_alert_protocol_deprecated_close" = "Sulje";
+
+/* Title at the top of the Settings tab [Redesign_2023] */
+"_settings_title" = "Asetukset";
+
+/* Title of the 'Account' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_account" = "Tili";
+
+/* Title of the 'Features' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_features" = "Ominaisuudet";
+
+/* Title of the 'Connection' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_connection" = "Yhteys";
+
+/* Title of the 'General' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_general" = "Yleiset";
+
+/* Title of the 'Support' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_support" = "Tuki";
+
+/* Title of the 'Improve Proton' section in the Settings tab [Redesign_2023] */
+"_settings_section_title_improve_proton" = "Paranna Protonia";
+
+/* Title of the NetShield cell in the Settings tab [Redesign_2023] */
+"_settings_title_netshield" = "NetShield";
+
+/* Title of the KillSwitch cell in the Settings tab [Redesign_2023] */
+"_settings_title_kill_switch" = "Tappokytkin";
+
+/* Title of the Protocol cell in the Settings tab [Redesign_2023] */
+"_settings_title_protocol" = "Protokolla";
+
+/* Title of the VPN Accelerator cell in the Settings tab [Redesign_2023] */
+"_settings_title_vpn_accelerator" = "VPN Accelerator";
+
+/* Title of the Advanced Settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_advanced" = "Lisäasetukset";
+
+/* Title of the Theme cell in the Settings tab [Redesign_2023] */
+"_settings_title_theme" = "Teema";
+
+/* Title of the Beta Access cell in the Settings tab [Redesign_2023] */
+"_settings_title_beta_access" = "Käytä beetaversiota";
+
+/* Title of the Widget cell in the Settings tab [Redesign_2023] */
+"_settings_title_widget" = "Widgetti";
+
+/* Title of the Support Center cell in the Settings tab [Redesign_2023] */
+"_settings_title_support_center" = "Tukikeskus";
+
+/* Title of the Report an Issue cell in the Settings tab [Redesign_2023] */
+"_settings_title_report_issue" = "Ilmoita ongelmasta";
+
+/* Title of the Debug Logs cell in the Settings tab [Redesign_2023] */
+"_settings_title_debug_logs" = "Vianselvityslokit";
+
+/* Title of the Help us fight censorship cell in the Settings tab [Redesign_2023] */
+"_settings_title_censorship" = "Auta meitä taistelemaan sensuuria vastaan";
+
+/* Title of the Rate Proton VPN cell in the Settings tab [Redesign_2023] */
+"_settings_title_rate" = "Arvostele Proton VPN";
+
+/* Title of the Restore default settings cell in the Settings tab [Redesign_2023] */
+"_settings_title_restore_default_settings" = "Palauta oletusasetukset";
+
+/* Title of the Sign Out cell in the Settings tab [Redesign_2023] */
+"_settings_title_sign_out" = "Kirjaudu ulos";
+
+/* Text describing the app version in the footer of the Settings tab. %@ will be replaced by a version number in the form of 5.0.0 (1234567890) [Redesign_2023] */
+"_settings_app_version" = "Sovellusversio: %@";
+
+/* Title of the "Sign in to another device" cell in the Settings tab */
+"_settings_title_qr_code_sign_in" = "Kirjaudu toiseen laitteeseen";
+
+/* Represents the ON state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_on" = "Käytössä";
+
+/* Represents the OFF state of the NetShield feature. Displayed in the NetShield settings cell in the Settings tab, and when drilled into the NetShield settings view [Redesign_2023] */
+"_settings_netshield_off" = "Pois";
+
+/* Represents the ON state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_on" = "Käytössä";
+
+/* Represents the OFF state of the Kill Switch feature. Displayed in the Kill Switch settings cell in the Settings tab, and when drilled into the Kill Switch settings view [Redesign_2023] */
+"_settings_killswitch_off" = "Pois";
+
+/* Represents a value of Auto for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_auto" = "Autom.";
+
+/* Represents a value of dark mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_dark" = "Tumma";
+
+/* Represents a value of light mode for the app theme setting. Displayed in the Theme settings cell in the Settings tab [Redesign_2023] */
+"_settings_theme_value_light" = "Vaalea";
+
+/* Represents a value of Auto for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view. An asterisk is appended to this string to point to a disclaimer below, clarifying that the app theme will be based on the system theme [Redesign_2023] */
+"_settings_theme_label_auto" = "Autom*";
+
+/* Represents a value of dark mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_dark" = "Tumma";
+
+/* Represents a value of light mode for the app theme setting. Displayed underneath the corresponding option when drilled into the Theme settings view [Redesign_2023] */
+"_settings_theme_label_light" = "Vaalea";
+
+/* UDP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_udp" = "Nopeus (UDP)";
+
+/* TCP protocols section header in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_section_title_tcp" = "Luotettavuus (TCP)";
+
+/* Description of the smart protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_smart" = "Valitsee automaattisesti yhteydellesi sopivimman protokollan.";
+
+/* Description of the WireGuard (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_udp" = "Nopea, turvallinen ja tehokas. WireGuard kuluttaa muita protokollia vähemmän virtaa.";
+
+/* Description of the WireGuard (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tcp" = "Nopea, turvallinen ja tehokas. WireGuardia on vaikea havaita ja estää.";
+
+/* Description of the Stealth (WireGuard TLS) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_wireguard_tls" = "Kiertää VPN-estot piilottamalla VPN-yhteytesi sensuureilta. Tämä protokolla on DPI-vastustuskykyinen (syvä pakettitarkastus), muttei välttämättä yhtä nopea kuin muut protokollat. Stealth on Proton VPN:n oma protokolla.";
+
+/* Description of the OpenVPN (UDP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_udp" = "Vakiintunut, hyvin testattu ja turvallinen. OpenVPN:n virrankulutus ei ole yhtä hyvä kuin joidenkin muiden protokollien.";
+
+/* Description of the OpenVPN (TCP) protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_openvpn_tcp" = "Vakiintunut, hyvin testattu ja turvallinen. OpenVPN on luotettava huonoissakin verkko-olosuhteissa, muttei välttämättä saavuta muiden porotokollien nopeuksia.";
+
+/* Description of the IKEv2 protocol in the protocol settings screen [Redesign_2023] */
+"_settings_protocol_description_ikev2" = "Nopea, turvallinen ja vakaa—mutta sensuurien on helpompi havaita ja estää.";
+
+/* Text displayed next to the title of the cell of the recommended protocol in Protocol Settings. Displayed in uppercase, with a border around it. [Redesign_2023] */
+"_settings_protocol_tag_recommended" = "SUOSITELTU";
+
+/* Text displayed next to the titles of cells of any new protocols in Protocol Settings. Displayed in uppercase, with a border around it.  [Redesign_2023] */
+"_settings_protocol_tag_new" = "UUTTA";
+
+/* Footer at the bottom of the Protocol Settings screen. Formatted with markdown, to embed a hyperlink to https://protonvpn.com/blog/whats-the-best-vpn-protocol/ [Redesign_2023] */
+"_settings_protocol_footer" = "VPN-protokolla määrittää, miten tiedonsiirto VPN-palvelimen ja laitteesi välillä tapahtuu. **[Lue lisää](https://protonvpn.com/blog/whats-the-best-vpn-protocol/)**";
+
+/* Title of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_title" = "VPN-yhteys on aktiivinen";
+
+/* Body of an alert shown in Protocol Settings, when the user attempts to select a different protocol, while a VPN Connection is active. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_body" = "Protokollan vaihto päättää nykyisen VPN-istunnon.";
+
+/* Cancel button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_cancel" = "Peru";
+
+/* Confirmation button text for the protocol change reconnection alert in Protocol Settings. The alert warns the user that changing the VPN protocol will require the current VPN session to be disconnected. [Redesign_2023] */
+"_settings_protocol_alert_button_continue" = "Jatka";
+
+/* Error title warning the user that one of the device's interfaces has a badly-configured local network. This can result in traffic leaks if the user is not careful. */
+"_bad_interface_ip_range_alert_title" = "Huono verkkosovitin";
+
+/* Error message indicating that one of the device's interfaces to the local network is poorly configured, which can result in traffic leaks if Kill Switch is not enabled. %@1 is the name of the bad network interface, %@2 is the IP and network prefix assigned to that interface in CIDR notation (an example would be 10.0.1.3/24). */
+"_prompt_kill_switch_due_to_bad_interface_ip_range" = "Paikallinen lähiverkko ei ehkä ole turvallinen (verkkosovittimella \"%@\" on IP-osoite ja etuliite \"%@\") ja lähtevä tietoliikenteesi saattaa kulkea lähiverkossa salaamattomana. Tappokytkimen käyttöönotto estää tämän tietoliikenteen. Lisäksi tämä katkaisee yhteydet lähiverkon laitteisiin.";
+
+/* Section header with count */
+"cities_section_title" = "Kaupungit (%@)";
+
+/* Section header with count */
+"states_section_title" = "Osavaltiot (%@)";
+
+/* Title of the search screen */
+"search_title" = "Haku";
+
+/* Title of the Search screen infographic */
+"search_subtitle" = "Etsi kaikista sijainneista";
+
+/* Section header in search */
+"search_countries" = "Maat";
+
+/* Sample countries the user can search for */
+"search_countries_sample" = "Sveitsi, Yhdysvallat, Italia...";
+
+/* Section header in search */
+"search_cities" = "Kaupungit";
+
+/* Section header in search */
+"search_states" = "Osavaltiot";
+
+/* Sample cities the user can search for */
+"search_cities_sample" = "New York, Lontoo, Tokio...";
+
+/* Section header in Search */
+"search_servers" = "Palvelimet";
+
+/* Sample servers the user can search for */
+"search_servers_sample" = "JP#50, CA#3, IT#14...";
+
+/* Section header in search */
+"search_us_regions" = "Yhdysvaltojen alueet";
+
+/* Sample US regions the user can search for */
+"search_us_regions_sample" = "Kalifornia, Florida, Colorado...";
+
+/* Title shown when nothing is found in search */
+"search_no_results_title" = "Tuloksia ei löytynyt";
+
+/* Subtitle shown when nothing is found in search */
+"search_no_results_subtitle" = "Kokeile eri hakusanaa";
+
+/* Header for the recent searches section in search */
+"search_recent_header" = "Viimeksi etsityt";
+
+/* Button to clear recent searches history */
+"search_recent_clear" = "Tyhjennä";
+
+/* Title for the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_title" = "Hakuhistoriasi katoaa. Jatketaanko?";
+
+/* Cancel button title in the alert asking for confirmation before deleting recent searches */
+"search_recent_clear_cancel" = "Peruuta";
+
+/* Confirmation button title in alert asking for confirmation before deleting recent searches */
+"search_recent_clear_continue" = "Jatka";
+
+/* Placeholder text showing in the search bar on the search screen */
+"search_bar_placeholder" = "Maa, kaupunki tai palvelin";
+
+/* Subtitle for the upsell banner shown to free users in search */
+"search_upsell_subtitle" = "Enrmmän sijainteja = enemmän vapautettua sisältöä + kattavampaa suojausta + korkeampia nopeuksia";
+
+/* Section header in search */
+"search_secure_core_countries" = "Secure Core -maat";
+
+/* Section header in search */
+"search_results_countries" = "Maat";
+
+/* Section header in search */
+"search_results_cities" = "Kaupungit";
+
+/* Section header in search */
+"_free_servers" = "Ilmaispalvelimet";
+
+/* Section header in search */
+"_plus_servers" = "Plus-palvelimet";
+
+/* Section header in search (RTL/LTR) */
+"search_results_countries_count" = "Maat (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_cities_count" = "Kaupungit (%d)";
+
+/* Section header in search (RTL/LTR) */
+"search_secure_core_countries_count" = "Secure Core -maat (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_free_servers_count" = "Ilmaispalvelimet (%d)";
+
+/* Section header in search (RTL/LTR) */
+"_plus_servers_count" = "Plus-palvelimet (%d)";
+
+/* Upgrade plan button title */
+"modals_get_plus" = "Päivitä tilaus";
+
+/* Dismiss upsell screen button title */
+"modals_upsell_stay_free" = "Ei nyt";
+
+/* Subtitle of All Countries, NetShield and Secure Core upsell screens */
+"modals_upsell_features_subtitle" = "Päivittämällä Plus-tilaukseen";
+
+/* Title of the Moderate NAT upsell screen */
+"modals_upsell_moderate_nat_title" = "Paranna pelikokemustasi";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle" = "Aktivoi tyypin 2 NAT VPN Plus -tilauksella";
+
+/* Bold part of the subtitle of Moderate NAT upsell screens */
+"modals_upsell_moderate_nat_subtitle_bold" = "Tyypin 2 NAT";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_gaming" = "Paranna suorituskyä verkkopeleille ja videopuheluille";
+
+/* Feature of the Moderate NAT upsell screen */
+"modals_upsell_features_moderate_nat_direct_connections" = "Tyypin 2 NAT (keskitasoinen) tarjoaa optimoidun nopeuden ja vakauden mahdollistamalla suorat yhteydet laitteiden välillä.";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_streaming" = "Suoratoista suosikkielokuviasi";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_highSpeed" = "Selaa suurimmilla nopeuksilla (10 Gbit/s)";
+
+/* Feature of the All Countries upsell screen */
+"modals_upsell_all_countries_feature_netshield" = "Estä mainoksia ja haittaohjelmia NetShieldillä";
+
+/* Title of the NetShield upsell screen */
+"modals_upsell_net_shield_title" = "Nauti mainosvapaasta selauksesta NetShieldillä";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_ads" = "Estä mainoksia ja seurantoja";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_malware" = "Suojaa laitettasi haittaohjelmilta";
+
+/* Feature of the NetShield upsell screen */
+"modals_upsell_net_shield_highSpeed" = "Selaa korkeimmilla nopeuksilla";
+
+/* Title of the Secure Core upsell screen */
+"modals_upsell_secure_core_title" = "Tuplaa salaus Secure Corella";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_route" = "Ohjaa tietoliikenteesi huipputurvallisten Sveitsissä, Ruotsissa ja Islannissa sijaitsevien palvelimien kautta";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_layer" = "Lisää VPN-yhteyteesi toinen salauskerros";
+
+/* Feature of the Secure Core upsell screen */
+"modals_upsell_secure_core_attacks" = "Suojaudu verkkohyökkäyksiltä";
+
+/* Title of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_title" = "Selaa vielä korkeammilla nopeuksilla";
+
+/* Subtitle of the VPN Accelerator screen */
+"modals_new_upsell_vpn_accelerator_subtitle" = "Avaa nopeampia ja ruuhkattomampia palvelimia, joiden nopeudet ovat jopa 10 Gbit/s.";
+
+/* Subtitle of the Customization scren */
+"modals_new_upsell_customization_subtitle" = "Käytä lähiverkkosi (LAN) laitteita VPN Plussalla.";
+
+/* Subtitle of Moderate NAT upsell screens */
+"modals_new_upsell_moderate_nat_subtitle" = "Paranna suorituskyä verkkopeleille ja videopuheluille tyypin 2 NAT:lla.";
+
+/* Title of Netshield upsell screen */
+"modals_new_upsell_netshield_title" = "Nauti mainosvapaasta selaamisesta";
+
+/* Subtitle of Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle" = "Estä mainoksia, seurantoja ja haittaohjelmia NetShieldin avulla.";
+
+/* The bold portion of the subtitle of the Netshield upsell screen */
+"modals_new_upsell_netshield_subtitle_bold" = "NetShield";
+
+/* Title of Secure Core upsell screen */
+"modals_new_upsell_secure_core_title" = "Tuplaa suojauksesi";
+
+/* Subtitle of Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle" = "Lisää VPN-yhteyteesi toinen salaustaso Secure Corella.";
+
+/* The bold portion of the subtitle of the Secure Core upsell screen */
+"modals_new_upsell_secure_core_subtitle_bold" = "Secure Core";
+
+/* Title of All Countries upsell screen */
+"modals_new_upsell_all_countries_title" = "Käytä kaikkia maita";
+
+/* The bold portion of the subtitle of All Countries upsell screen */
+"modals_new_upsell_all_countries_subtitle_bold" = "VPN Plus";
+
+/* Title of Country upsell screen */
+"modals_new_upsell_country_title" = "Haluatko yhdistää tiettyyn maahan?";
+
+/* Subtitle of Country upsell screen */
+"modals_new_upsell_country_subtitle" = "Avaa maavalinta VPN Plus -tilauksella.";
+
+/* Subtitle of Profiles upsell screen */
+"modals_new_upsell_profiles_subtitle" = "Avaa profiilit VPN Plussalla.";
+
+/* Title of the Secure Core discouragement screen */
+"modals_discourage_secure_core_title" = "Huomautus nopeudesta...";
+
+/* Subtitle of the Secure Core discouragement screen */
+"modals_discourage_secure_core_subtitle" = "Secure Core tarjoaa korkeimman suojauksen ja yksityisyyden, mutta se voi hidastaa yhteysnopeuttasi. Jos tarvitset enemmän suorituskykyä, voit poistaa Secure Coren käytöstä.";
+
+/* Turn off Secure Core discouragement screen */
+"modals_discourage_secure_core_dont_show" = "Älä näytä uudelleen";
+
+/* Positive user action on Secure Core discouragement screen */
+"modals_discourage_secure_core_activate" = "Aktivoi Secure Core";
+
+/* Title of the New Brand screen */
+"new_plans_brand_title" = "Päivitetty Proton, yhtenäinen suojaus";
+
+/* Subtitle of the New Brand screen */
+"new_plans_brand_subtitle" = "Esittelyssä Protonin uusi ilme.\nUseita palveluita, yhteinen tehtävä. Tervetuloa Internetiin, jossa yksityisyys on oletusarvoista.";
+
+/* Title of "done" button in New Brand screen */
+"new_plans_brand_got_it" = "Selvä";
+
+/* Common button title */
+"modals_common_cancel" = "Peruuta";
+
+/* Common button title */
+"modals_common_learn_more" = "Lue lisää";
+
+/* Common button title */
+"modals_common_next" = "Seuraava";
+
+/* Common button title */
+"modals_common_get_started" = "Aloita";
+
+/* Description of user account update screen part 1 */
+"maximum_device_plan_limit_part_1" = "Katkaise yhteys joltakin toiselta laitteeltasi yhdistääksesi tämän laitteen tai päivitä %@-tilaukseen.";
+
+/* Description of user account update screen */
+"maximum_device_limit" = "Katkaise yhteys joltakin toiselta laitteeltasi yhdistääksesi tämän laitteen.";
+
+/* Title of streaming upsell modal */
+"upsell_streaming_title" = "Suoratoista 4K-tarkkuudella";
+
+/* Subtitle of streaming upsell modal */
+"upsell_streaming_subtitle" = "Nauti suosikkielokuvistasi ja -sarjoistasi kaikkialta maailmasta.";
+
+/* Title of p2p support upsell modal */
+"upsell_p2pSupport_title" = "Avaa peer-to-peer (P2P) -lataukset ja -tiedostojako";
+
+/* Subtitle of p2p support upsell modal */
+"upsell_p2pSupport_subtitle" = "Paranna lähetys- ja latausnopeuksiasi samalla kun piilotat IP-osoitteesi.";
+
+/* Title of port forwarding upsell modal */
+"upsell_pfSupport_title" = "Paranna P2P-nopeutta";
+
+/* Subtitle of port forwarding support upsell modal */
+"upsell_pfSupport_subtitle" = "Tehosta P2P-tiedostonjaon suorituskykyä VPN Plussan avulla.";
+
+/* Title of devices upsell modal */
+"upsell_devices_title" = "Suojaa 10 laitetta samanaikaisesti";
+
+/* Subtitle of devices upsell modal */
+"upsell_devices_subtitle" = "Proton VPN on saatavilla 8 eri alustalla.";
+
+/* Title of torOverVPN upsell modal */
+"upsell_torOverVPN_title" = "Käytä Tor-verkkoa yhdellä napautuksella";
+
+/* Subtitle of torOverVPN upsell modal */
+"upsell_torOverVPN_subtitle" = "Yhdistä piilotettuihin palveluihin ja avaa Onion-sivustot tavallisella selaimellasi.";
+
+/* Title of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_title" = "Selaa vieläkin korkeammilla nopeuksilla (jopa 10 Gbit/s)";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_faster_servers" = "Pääset käyttämään nopeampia, vähemmän ruuhkaisia palvelimia.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds" = "Nopeuta yhteyttä jopa 400 %% VPN Acceleratorilla.";
+
+/* Bold part of the feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_increase_connection_speeds_bold" = "VPN Accelerator.";
+
+/* Feature of VPN Accelerator upsell modal */
+"upsell_vpn_accelerator_distant_servers" = "Parannettu nopeus ja vakaus, kun yhteys on muodostettu kaukana sijaitseviin palvelimiin.";
+
+/* Title of Customization upsell modal */
+"upsell_customization_title" = "Avaa edistyneet VPN-mukautukset";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_access_LAN" = "Pääsy lähiverkon (LAN) laitteisiin";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_access_LAN_bold" = "lähiverkko (LAN)";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_profiles" = "Tallenna käytetyimmät yhteydet profiileiksi";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_profiles_bold" = "profiilit";
+
+/* Feature of Customization upsell modal */
+"upsell_customization_quick_connect" = "Pikayhteys-ominaisuudella käytät profiileitasi nopeasti";
+
+/* Bold part of the feature of Customization upsell modal */
+"upsell_customization_quick_connect_bold" = "Pikayhteys";
+
+/* Title of Profiles upsell modal */
+"upsell_profiles_title" = "Pääset nopeasti käsiksi usein käyttämiisi yhteyksiin";
+
+/* Subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle" = "Avaa profiilit VPN Plussalla";
+
+/* First bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_1" = "profiilit";
+
+/* Second bold part of the subtitle of Profiles upsell modal */
+"upsell_profiles_subtitle_bold_2" = "VPN Plus";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_location" = "Tallenna mieleisesi palvelin, kaupunki tai maa.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_protocols" = "Määritä muita protokollia ja VPN:n premium-ominaisuuksia.";
+
+/* Feature of Profiles upsell modal */
+"upsell_profiles_feature_auto_connect" = "Määritä automaattinen yhdistäminen nopeampaa pääsyä varten.";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_any_location" = "Valitse mikä tahansa sijainti";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_even_higher_speed" = "Entistä parempi VPN-nopeus";
+
+/* Feature of Countries upsell modal */
+"upsell_countries_geoblocked_content" = "Käytä alueellisesti estettyä sisältöä";
+
+/* Feature of Country upsell modal */
+"upsell_countries_higher_speeds" = "Entistä parempi VPN-nopeus";
+
+/* Feature of Country upsell modal */
+"upsell_countries_money_back" = "30 päivän rahat takaisin -takuu";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_title" = "Haluatko valita tietyn maan?";
+
+/* Feature of Country upsell modal */
+"upsell_country_feature_subtitle" = "Avaa maavalinta VPN Plussalla.";
+
+/* Bold part of the feature of Country upsell modal */
+"upsell_country_feature_subtitle_bold" = "maavalinta";
+
+/* Title of the "What's new" screen */
+"modals_whats_new" = "Mitä uutta";
+
+/* Button Title of the "What's new" screen */
+"modals_whats_new_button_title" = "Tutustu";
+
+/* Title of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_title" = "Uusi ilme, sama suojaus";
+
+/* Subtitle of redesign related content of the "What's new" screen */
+"modals_whats_new_redesign_subtitle" = "Päivitimme ulkoasua ja siirtelimme joitakin asioita, jotta sovelluksen käyttäminen olisi helpompaa.";
+
+/* Title of recents related content of the "What's new" screen */
+"modals_whats_new_recents_title" = "Esittelyssä Viimeisimmät";
+
+/* Subtitle of recents related content of the "What's new" screen */
+"modals_whats_new_recents_subtitle" = "Suosikkipalvelimiisi uudelleenyhdistäminen on nyt entistäkin helpompaa. Voit nähdä viimeisimmät yhteytesi aloitusnäytössä tai kiinnittää ne pikakäyttöä varten.";
+
+/* Title of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_title" = "Yhdyskäytävät ovat siirtyneet";
+
+/* Subtitle of gateways related content of the "What's new" screen */
+"modals_whats_new_gateways_subtitle" = "Voit nyt käyttää organisaatiosi omia palvelimia päänavigoinnista.";
+
+/* Displayed when the user clicks "Connect to Random Server" after they've just clicked it. */
+"upsell_specific_location_subtitle" = "Hanki rajattomasti vaihtoja VPN Plussalla";
+
+/* Displayed when the user clicks "Change server" after they've just changed it. */
+"upsell_specific_location_subtitle2" = "Proton Freellä voit vaihtaa palvelinta muutaman kerran tunnissa. Poista rajoitus päivittämällä VPN Plussaan.";
+
+/* Displayed when the user clicks "Connect to Random Server" too many times in a given time interval. */
+"upsell_specific_location_title" = "Olet saavuttanut tällä erää käytettävissä olevan palvelinvaihdosten enimmäismäärän.";
+
+/* The button text that will appear when the user has waited for the countdown and can proceed without upgrading. */
+"upsell_specific_location_change_server_button_title" = "Vaihda palvelinta";
+
+/* The name of one of the features in the Welcome screen that the user sees after upgrading */
+"welcome_upgrade_advanced_features" = "Edistyneet suojausominaisuudet";
+
+/* The title of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_title_plus" = "Tervetuloa VPN Plussaan";
+
+/* The title of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_title_unlimited" = "Tervetuloa Proton Unlimitediin";
+
+/* The title of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_title_fallback" = "Onnittelut!";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Plus */
+"welcome_upgrade_subtitle_plus" = "Nauti laajemmista yksityisyysominaisuuksista, turboahdetusta suorituskyvystä ja seuraavan tason VPN-mukautuksesta.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited" = "Avasit kaikki Proton VPN:n, Mailin, Calendarin, Driven ja Passin premium-ominaisuudet ja 500 Gt tallennustilaa.";
+
+/* The subtitle of the Welcome screen when user upgrades to VPN Unlimited with markdown */
+"welcome_upgrade_subtitle_Unlimited_markdown" = "Avasit kaikki Proton VPN:n, Mailin, Calendarin, Driven ja Passin premium-ominaisuudet ja **500 Gt** tallennustilaa.";
+
+/* The bold portion of the subtitle of the Welcome screen when user upgrades to VPN Unlimited */
+"welcome_upgrade_subtitle_Unlimited_bold" = "500 Gt";
+
+/* The subtitle of the Welcome screen when user upgrades, but we couldn't determine to what plan */
+"welcome_upgrade_subtitle_fallback" = "Olet päivittänyt tilauksesi. Nauti kehittyneistä yksityisyysominaisuuksista ja uuden tason suorituskyvystä.";
+
+/* Welcome to Proton screen shown during onboarding. Title label. */
+"welcome_to_proton_title" = "Tervetuloa Proton VPN:ään";
+
+/* Welcome to Proton screen shown during onboarding. Subtitle label. */
+"welcome_to_proton_subtitle" = "Selaa yksityisesti, käytä estettyä sisältöä ja nauti digitaalisesta vapaudesta.";
+
+/* Welcome to Proton screen shown during onboarding. Banner title label. */
+"welcome_to_proton_banner_title" = "Todistetusti lokivapaa VPN";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle" = "VPN-käyttösi on Sveitsin tietosuojalainsäädännön suojaama. Emme koskaan seuraa sinua verkossa tai jaa tietojasi ulkopuolisille tahoille.";
+
+/* Welcome to Proton screen shown during onboarding. Banner subtitle label. */
+"welcome_to_proton_banner_subtitle_redesign" = "Emme koskaan säilytä tietoja Internet-toiminnastasi tai jaa niitä kolmansille osapuolille.";
+
+/* Onboarding Get Started screen. Statistics Toggle title. */
+"onboarding_get_started_statistics_toggle_title" = "Jaa anonyymejä käyttötilastoja";
+
+/* Onboarding Get Started screen. Statistics Toggle subtitle. */
+"onboarding_get_started_statistics_toggle_subtitle" = "Käyttötilastot auttavat meitä kiertämään VPN-estoja ja parantamaan sovelluksen suorituskykyä.";
+
+/* Onboarding Get Started screen. Crashes Toggle title. */
+"onboarding_get_started_crashes_toggle_title" = "Jaa anonyymejä virheraportteja";
+
+/* Onboarding Get Started screen. Crashes Toggle subtitle. */
+"onboarding_get_started_crashes_toggle_subtitle" = "Virheraportit auttavat meitä korjaaman vikoja, havaitsemaan palomuureja ja kiertämään VPN-estoja.";
+
+/* Title of paid plans list. */
+"upsell_plans_list_title" = "Paranna yksityisyyttäsi";
+
+/* Subtitle of paid plans list. */
+"upsell_plans_list_subtitle" = "Hanki edistyneitä yksityisyytäsi tehostavia ominaisuuksia ja korkeampi nopeus VPN Plus -tilauksella.";
+
+/* Header of paid plans list where there are more than 1 plan option to pick from. */
+"upsell_plans_list_section_header" = "Valitse tilauksesi";
+
+/* Main Button of paid plans list allowing user to start payments process. */
+"upsell_plans_list_validate_button" = "Hanki VPN Plus";
+
+"onboarding_usage_stats_title" = "Jaa anonyymejä käyttötilastoja";
+
+"onboarding_usage_stats_description" = "Käyttötilastot auttavat meitä kiertämään VPN-estoja ja parantamaan sovelluksen suorituskykyä.";
+
+"onboarding_crash_reports_title" = "Jaa anonyymejä virheraportteja";
+
+"onboarding_crash_reports_description" = "Virheraportit auttavat meitä korjaaman vikoja, havaitsemaan palomuureja ja kiertämään VPN-estoja.";
+
+"onboarding_footer" = "Nämä tilastot eivät sisällä IP-osoitettasi, eikä sinua ole mahdollista tunnistaa niiden perusteella. Emme koskaa jaa niitä ulkopuolisille tahoille.";
+
+"onboarding_footer_learn_more" = "Lue lisää";
+
+/* Modal that lists countries in which servers are available to free users: Title */
+"free_connections_modal_title" = "Ilmaisyhteydet";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_description" = "Proton Free yhdistää automaattisesti nopeimpaan käytettävissä olevaan palvelimeen. Yleensä tämä on lähinnä sijaintiasi oleva palvelin.";
+
+/* Modal that lists countries in which servers are available to free users: Description */
+"free_connections_modal_servers_description" = "Proton Free yhdistää sinut automaattisesti nopeimpaan saatavilla olevaan ilmaiseen palvelimeen %@ ilmaisessa maassa. Tämä on yleensä lähinnä sijaintiasi oleva palvelin.";
+
+/* Modal that lists countries in which servers are available to free users: banner with CTA */
+"free_connections_modal_banner" = "Hanki maailmanlaajuinen kattavuus VPN Plus -tilauksella";
+
+/* Text on upsell banner in country list */
+"_free_banner_text" = "Hanki maailmanlaajuinen kattavuus VPN Plus -tilauksella";
+
+/* Title of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_title" = "Eikö tämä ole haluamasi maa?";
+
+/* Subtitle of banner shown on iOS apps to upsell users who want to select a country */
+"_wrong_country_banner_subtitle" = "Valitse mikä tahansa palvelin päivittämällä tilauksesi";
+
+/* Text of banner shown on macOS apps to upsell users who want to select a country */
+"_wrong_country_banner_text" = "Eikö tämä ole haluamasi maa? Päivitä tilauksesi ja valitse mikä tahansa palvelin.";
+
+/* ReportBugwindow title */
+"_br_window_title" = "Ilmoita ongelmasta";
+
+/* ReportBug 1st step title */
+"_br_1_title" = "Mikä on ongelmana?";
+
+/* ReportBug 2nd step (Quick fixes) title */
+"_br_2_title" = "Pikaratkaisut";
+
+/* ReportBug 2nd step (Quick fixes) subtitle */
+"_br_2_subtitle" = "Nämä vinkit voivat auttaa ratkaisemaan ongelman nopeammin.";
+
+/* ReportBug 2nd step (Quick fixes) text under the list of suggestions */
+"_br_2_footer" = "Eikö ratkaisu toiminut?";
+
+/* ReportBug 2nd step (Quick fixes) button to go to the next step */
+"_br_2_button_next" = "Ota yhteyttä";
+
+/* ReportBug 2nd step (Quick fixes) cancel button */
+"_br_2_button_cancel" = "Peru";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_send" = "Lähetä raportti";
+
+/* ReportBug 3rd step (form) send button */
+"_br_3_button_sending" = "Lähetetään";
+
+/* ReportBug 3rd step (form) email field name */
+"_br_3_email" = "Sähköpostiosoite";
+
+/* ReportBug 3rd step (form) username field name */
+"_br_3_username" = "Käyttäjätunnus";
+
+/* ReportBug 3rd step (form) field to ask for includeing logs */
+"_br_3_logs_field" = "Lähetä virhelokit";
+
+/* ReportBug 3rd step (form) logs description */
+"_br_3_logs_description" = "Loki on tiedosto, josta näemme virheeseen johtaneet toimenpiteet. Käytämme näitä tietoja ainoastaan ongelmien korjaukseen.";
+
+/* ReportBug 3rd step (form): message shown if user disabled logs */
+"_br_3_logs_disabled" = "Virhelokit auttavat meitä selvittämään ongelmasi perusteellisesti. Jos et halua sisällyttää niitä, emme ehkä pysty tutkimaan ongelmaa täysin.";
+
+/* ReportBug success window: title text */
+"_br_success_title" = "Kiitos palautteestasi";
+
+/* ReportBug success window: subtitle text */
+"_br_success_subtitle" = "Palaamme asiaan mahdollisimman pian.";
+
+/* ReportBug success window: button */
+"_br_success_button" = "Selvä";
+
+/* ReportBug success window: title text */
+"_br_failure_title" = "Raporttiasi ei lähetetty";
+
+/* ReportBug success window: retry button */
+"_br_failure_button_retry" = "Yritä uudelleen";
+
+/* ReportBug success window: troubleshoot button */
+"_br_failure_button_troubleshoot" = "Vianetsintä";
+
+/* Title of the view nudging users to update before filling Bug Report */
+"_update_view_title" = "Päivitä Proton VPN";
+
+/* Description text of the view nudging users to update before filling Bug Report */
+"_update_view_description" = "Ongelmia esiintyy todennäköisesti useammin vanhemmissa Proton VPN -versioissa.";
+
+/* Action button of the view nudging users to update before filling Bug Report */
+"_update_view_button" = "Päivitä";
+
+/* Change mailbox password cell title */
+"_change_mailbox_password" = "Vaihda postilaatikon salasana";
+
+/* Change password cell title */
+"_change_password" = "Vaihda salasana";
+
+/* Change password alert message */
+"_password_changed_successfully" = "Salasanan vaihto onnistui";
+
+/* Title of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. */
+"_ike_deprecation_alert_title" = "Otetaanko IKEv2 käyttöön?";
+
+/* Body of the deprecation of IKEv2 protocol alert on MacOS. Shown when the user attempts to switch to IKEv2 protocol. The 'Learn More' text is a hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message" = "Tämä protokolla poistetaan pian. Harkitse vaihtamista Smart-protokollaan. Lue lisää";
+
+/* Message added to the IKEv2 deprecation alert when Advanced kill switch is enabled: continuing with IKEv2 changes the setting to Standard */
+"_ike_deprecation_alert_kill_switch_downgrade_message" = "Your Kill Switch setting will be changed to Standard.";
+
+/* Message added to the IKEv2 deprecation alert when split tunneling is switched on */
+"_disable_plutonium_message" = "Tämä poistaa jaetun tunneloinnin käytöstä.";
+
+/* Link text for the hyperlink to https://protonvpn.com/support/discontinuing-ikev2-openvpn-macos-ios */
+"_ike_deprecation_alert_message_link_text" = "Lue lisää";
+
+/* Button title for 'Continue with IKEv2' */
+"_ike_deprecation_alert_continue_button_title" = "Jatka IKEv2:lla";
+
+/* Button title for 'Enable Smart protocol' */
+"_ike_deprecation_alert_enable_smart_button_title" = "Ota Smart Protocol käyttöön";
+
+/* User is trying to connect to a server that is currently unavailable. (title) */
+"_location_not_available_title" = "Palvelin ei ole käytettävissä";
+
+/* User is trying to connect to a server that is currently unavailable. (text) */
+"_location_not_available_text" = "Tämä palvelin on poistettu. Kokeile yhdistää toiseen palvelimeen.";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. (title) */
+"_location_not_available_for_profile_title" = "Yhteys epäonnistui";
+
+/* User is trying to connect to a server with a profile, but the server is currently unavailable. %@ is the profile name (text) */
+"_location_not_available_for_profile_text" = "Valitsemasi palvelin '%@' ei ole tällä hetkellä käytettävissä. Valitse toinen palvelin tai kokeile myöhemmin uudelleen.";
+
+/* User's OS version is no longer actively supported by Proton VPN (alert title) */
+"_operating_system_out_of_date_alert_title" = "Päivitä ohjelmistosi";
+
+/* Users' OS version is no longer actively supported by Proton VPN (alert text). %@1 is the name of the platform, like iOS or macOS. %@2 is the minimum version string that supports the next update. */
+"_operating_system_out_of_date_alert_description" = "Proton VPN:n uusi versio on saatavilla. Saadaksesi päivityksen sinun on ensin päivitettävä laitteesi %1$@ %2$@ tai uudempaan versioon.";
+
+/* Home upsell carousel card title */
+"upsell_carousel_worldwide_title" = "Maailmalaajuinen kattavuus";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_worldwide_subtitle" = "1700+ palvelinta 63 maassa";
+
+/* Home upsell carousel card title */
+"upsell_carousel_faster_browsing_title" = "Selaa nopeammin";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_faster_browsing_subtitle" = "Selaa vielä korkeammilla nopeuksilla (jopa 10 Gbit/s)";
+
+/* Home upsell carousel card title */
+"upsell_carousel_streaming_title" = "Suoratoisto";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_streaming_subtitle" = "Katsele suosikkielokuviasi ja -sarjojasi";
+
+/* Home upsell carousel card title */
+"upsell_carousel_netshield_title" = "NetShield";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_netshield_subtitle" = "Estä haittaohjelmia, mainoksia ja seurantoja";
+
+/* Home upsell carousel card title */
+"upsell_carousel_secure_core_title" = "Secure Core";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_secure_core_subtitle" = "Lisää VPN-yhteyteesi toinen salauskerros";
+
+/* Home upsell carousel card title */
+"upsell_carousel_p2p_title" = "P2P-tuki";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_p2p_subtitle" = "Lataa tiedostoja mm. BitTorrentin kaltaisilla tiedonsiirtoprotokollilla";
+
+/* Home upsell carousel card title */
+"upsell_carousel_devices_title" = "Suojaa 10 laitetta";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_devices_subtitle" = "Tietoturvaa ja yksityisyyttä kaikilla laitteillasi";
+
+/* Home upsell carousel card title */
+"upsell_carousel_tor_title" = "Tor + VPN";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_tor_subtitle" = "Käytä Tor-verkkoa VPN-yhteytesi välityksellä ja tehosta tietosuojaasi";
+
+/* Home upsell carousel card title */
+"upsell_carousel_more_title" = "Ja paljon muuta...";
+
+/* Home upsell carousel card subtitle */
+"upsell_carousel_more_subtitle" = "Avaa edistyneitä suorituskyky- ja yksityisyysominaisuuksia";
+
+/* Error message: Catch-all error alert title. */
+"_generic_error_title" = "Virhe";
+
+/* %@1 is description of the error, %@2 is an error code in the format "0x1234ABCD". */
+"_error_code_and_description" = "%1$@\n(Virhe %2$@)";
+
+/* Error message: Catch-all error description. */
+"_generic_error_description" = "Toimintoa ei voitu suorittaa.";
+
+/* Error alert title: a connection error has occurred. */
+"_connection_error_title" = "Yhteysvirhe";
+
+/* Error message: the user chose a server using a protocol that we no longer support, for example, by using an old connection profile. */
+"_connection_error_unexpected_protocol" = "Valitsemanne yhteys käyttää protokollaa (%@), jota tämä sovellus ei enää tue. Valitkaa toinen yhteys.";
+
+/* Error message: a problem occurred with certificate authentication, with a number of sub-errors that can occur. */
+"_connection_error_certificate_authentication" = "Palvelimen kanssa todentamisessa ilmeni ongelma.";
+
+/* Error message: a problem occurred while starting the VPN connection, with a number of sub-errors that can occur. */
+"_connection_error_tunnel_connection" = "Ongelma VPN:n käynnistämisessä.";
+
+/* Error message: a problem occurred after the VPN connection was established, but before the authentication step with the connection agent completed. */
+"_connection_error_local_agent" = "Odottamaton virhe yhdistettäessä.";
+
+/* Error message: the connection might have been established at one point, but the data is missing in order to display the proper connection state and/or maintain the connection. */
+"_connection_error_intent_missing" = "Palvelimeen ei saatu yhteyttä.";
+
+/* Error message: a problem occurred while building the VPN configuration, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration" = "There was a problem configuring the VPN connection.";
+
+/* Error message: the VPN configuration is missing something it needs, covering every underlying cause. The error code identifying the cause is appended in TestFlight builds. */
+"_connection_error_configuration_invalid" = "There was a problem with the VPN configuration.";
+
+/* Error message: a problem occurred while setting up the VPN connection, with a number of sub-errors that can occur. They're included in the second part of the string. */
+"_connection_error_preparation" = "Ongelma yhteyttä valmistellessa";
+
+/* Error message: the chosen server isn't available anymore. It could have been deleted from the list or gone into maintenance. */
+"_connection_error_server_missing" = "Valitsemasi palvelin ei ole enää saatavilla. Valitse toinen palvelin.";
+
+/* Error message: we tried to connect, but something took too long. */
+"_connection_error_timeout" = "Kohtasimme virheen yritettäessä yhdistää: palvelin ei vastannut ajoissa. Yritä uudelleen.";
+
+/* Error message: we tried sending a message to the connection provider, but it responded with an error. */
+"_provider_message_error" = "Yhteysvirhe.";
+
+/* The connection status text for widget when unprotected. */
+"widget_unprotected_header" = "Suojaamaton";
+
+/* Text that appears as subtitle to the widget when user is creating it */
+"widget_tray_description" = "Tarkista, oletko yhdistettynä VPN:ään, ja saat nopean pääsyn suosikkiyhteyksiisi.";
+
+/* Recents section title */
+"widget_recents_title" = "Viimeisimmät";
+
+/* Recents section description */
+"widget_recents_description" = "Tarkastele yhteyshistoriaasi täällä.";
+
+/* What's new screen section title */
+"widget_whats_new_title" = "Widgetit tulivat takaisin";
+
+/* What's new screen section subtitle */
+"widget_whats_new_subtitle" = "Voit nyt tarkastella ja hallita VPN-yhteyttäsi aloitusnäytöstä poistumatta.";
+
+/* Widget adoption modal title. */
+"_widgetAdoption_modal_title" = "Kokeile Proton VPN -widgettiä";
+
+/* Widget adoption modal subtitle. */
+"_widgetAdoption_modal_subtitle" = "Tarkista, onko VPN-yhteytesi käytössä, ja käytä oletus- ja suosikkiyhteyksiäsi aloitusnäytöltä.";
+
+/* Widget adoption modal instructions header. */
+"_widgetAdoption_modal_instructions_header" = "Miten lisäät Proton VPN -widgetin";
+
+/* Widget adoption modal 1st instruction content. */
+"_widgetAdoption_modal_instruction_1" = "Paina pitkään missä tahansa aloitusnäytölläsi";
+
+/* Widget adoption modal 2nd instruction content. */
+"_widgetAdoption_modal_instruction_2" = "Paina **muokkaa**-painiketta ja valitse **Lisää widgetti**";
+
+/* Widget adoption modal 3rd instruction content. */
+"_widgetAdoption_modal_instruction_3" = "Valitse tai etsi **Proton VPN**";
+
+/* Widget adoption modal 4th instruction content. */
+"_widgetAdoption_modal_instruction_4" = "Valitse suosikkiwidgettisi karusellista ja vahvista painamalla **Lisää widgetti**";
+
+/* Widget adoption modal CTA. */
+"_widgetAdoption_modal_instruction_button" = "Selvä";
+
+/* iOS: Settings account section card title for guest mode */
+"_make_the_move_to_privacy" = "Vaihda yksityisyyteen";
+
+/* iOS: Settings account section card description for guest mode */
+"_settings_new_account_card_description" = "Proton-tilillä hankit veloituksetta salasanahallinnan, salatun sähköpostin ja kalenterin, sekä 1 Gt pilvitallennustilaa.";
+
+/* iOS: Action account button on settings account section in guest mode */
+"_create_account_settings_title" = "Luo tili";
+
+/* iOS: Alert title for purchase attempt in guest mode */
+"_create_account_first_before_upgrade" = "Sinun on luotava tili ennen kuin voit päivittää";
+
+/* iOS: Alert title for closing account creation flow */
+"_create_account_if_close_no_upgrade" = "Jos et luo tiliä, et voi päivittää VPN Plussaan";
+
+/* iOS: Cancel button on account creation flow */
+"_create_account_cancel_upgrade" = "Peruuta päivitys";
+
+/* iOS: Continue button on account creation flow */
+"_create_account_continue_creating" = "Jatka tilin luomista";
+
+/* iOS: Alert message after account creation in guest mode */
+"_account_created_title" = "Tili luotiin";
+
+/* iOS: Alert title for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode" = "Jatka luomalla tili";
+
+/* iOS: Alert create account button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_create_account_button" = "Luo tili";
+
+/* iOS: Alert sign in button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_sign_in_button" = "Kirjaudu";
+
+/* iOS: Alert cancel button for report an issue attempt in guest mode */
+"_create_account_report_an_issue_guest_mode_cancel_button" = "Peruuta";
+
+/* Hermes Feature Upsell title within dedicated upsell screen */
+"_hermes_upsell_title" = "Edistynyt VPN-mukautus";
+
+/* Hermes Feature Upsell description within dedicated upsell screen */
+"_hermes_upsell_description" = "Yhdistä mukautetun DNS-palvelimen avulla VPN Plus -palvelun kanssa.";
+
+/* Hermes Feature Upsell button content within dedicated upsell screen */
+"_hermes_upsell_button" = "Päivitä";
+
+/* Hermes Feature Title within app settings screens */
+"_hermes_feature_title" = "Vaihtoehtoinen DNS";
+
+/* Hermes Feature Window Title within dedicated Hermes Settings view */
+"_hermes_feature_windowTitle" = "Asetukset";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Vaihtoehtoinen DNS";
+
+/* Hermes Feature Description within dedicated Hermes Settings view */
+"_hermes_feature_description" = "Yhdistä VPN:ään itse isännöidyllä tai ulkopuolisella verkkotunnusjärjestelmällä (DNS). Lue lisää";
+
+/* Hermes entities header within dedicated Hermes Settings view */
+"_hermes_entities_header" = "Palvelimet (%@)";
+
+/* Hermes entities Form header within dedicated Hermes Settings view */
+"_hermes_entities_form_header" = "Lisää uusi DNS-palvelin";
+
+/* Hermes entities Form placeholder within dedicated Hermes Settings view */
+"_hermes_entities_form_placeholder" = "192.0.2.0";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on macOS */
+"_hermes_entities_form_addButton" = "Lisää";
+
+/* Hermes entities Form main button title within dedicated Hermes Settings view on iOS */
+"_hermes_entities_form_addButton_full" = "Lisää uusi DNS-palvelin";
+
+/* Hermes entities Form description within dedicated Hermes Settings view */
+"_hermes_entities_form_description" = "Syötä palvelimen IPv4-osoite";
+
+/* Hermes entities Form validation "Enter Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterAddress" = "Syötä IPv4-osoite";
+
+/* Hermes entities Form validation "Enter Valid Address" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_enterValidAddress" = "Syötä kelvollinen IPv4-osoite";
+
+/* Hermes entities Form validation "Duplicate" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_duplicate" = "Palvelin on jo lisätty";
+
+/* Hermes entities Form validation "Unexpected Error" message within dedicated Hermes Settings view */
+"_hermes_entities_form_validation_unexpectedError" = "Odottamaton virhe tapahtui.";
+
+/* Hermes entities double click to copy within dedicated Hermes Settings view */
+"_hermes_entities_copyAction" = "Kopioi kaksoisklikkaamalla";
+
+/* Hermes entities footnote with single entity within dedicated Hermes Settings view */
+"_hermes_entities_footnote_single" = "Jos mukautettu DNS-palvelimesi ei toimi, käytetään oletusarvoista Proton VPN -DNS:ää.";
+
+/* Hermes entities footnote with multiple entities within dedicated Hermes Settings view */
+"_hermes_entities_footnote_multiple" = "Yritämme yhdistää näihin palvelimiin järjestyksessä. Jos mikään niistä ei toimi, käytetään VPN-DNS:ää.";
+
+/* Hermes conflict notification title within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_title" = "Otetaanko mukautettu DNS käyttöön?";
+
+/* Hermes conflict notification description within alert when enabling Hermes */
+"_hermes_conflict_hermesOn_description" = "Tämä poistaa NetShieldin käytöstä.";
+
+/* Hermes conflict notification title within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_title" = "Otetaanko NetShield käyttöön?";
+
+/* Hermes conflict notification description within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_description" = "Tämä poistaa vaihtoehtoisen DNS:n käytöstä.";
+
+/* Hermes conflict notification description within alert when enabling NetShield and should reconnect */
+"_hermes_conflict_netshieldOnAndShouldReconnect_description" = "Tämä poistaa mukautetun DNS:n käytöstä. Muutosten käyttöönotto edellyttää uudelleenyhdistämistä.";
+
+/* Hermes conflict notification 'enable and reconnect' action within alert when enabling NetShield */
+"_hermes_conflict_netshieldOn_enableAndReconnect" = "Ota käyttöön ja yhdistä uudelleen";
+
+/* Hermes apply changes notification window title on macOS */
+"_hermes_applyChanges_windowTitle" = "Muuta asetuksia";
+
+/* Hermes apply changes notification alert title on iOS */
+"_hermes_applyChanges_alertTitle" = "Muuta asetuksia";
+
+/* Hermes settings cell client status is on */
+"_hermes_settings_isOn" = "Käytössä";
+
+/* Hermes settings cell client status is off */
+"_hermes_settings_isOff" = "Ei käytössä";
+
+/* Hermes apply changes notification window title */
+"_hermes_applyChanges_description" = "Yhteytesi on muodostettava uudelleen muutoksen käyttöönottamiseksi.";
+
+/* This leads to a menu where you can restore previous purchases. */
+"_payments_options" = "Maksutavat";
+
+/* iOS: restore purchase in account view */
+"_restore_purchase" = "Palauta osto";
+
+/* The detail text dispalyed in the payments options settings menu. */
+"_restore_purchase_detail" = "Jos et löydä tai voi käyttää aiemmin sovelluksessa ostamaasi aktiivista tilausta, voit käyttää ”Palauta ostos” -vaihtoehtoa aktivoidaksesi aiemmat tilaukset uudelleen.";
+
+/* Purchase was successfully restored in account settings */
+"_purchase_restored" = "Osto(t) palautettu. (Tilaus: %@)";
+
+/* Purchase was successfully restored in account settings */
+"_transaction_recovered" = "Maksutapahtumat palautettu.";
+
+/* No purchases were found or transactions recovered */
+"_payment_restoration_error" = "Palautettavia ostoja ei löytynyt tällä hetkellä.";
+
+/* Current transaction is pending and may need approval from the account managing this one, i.e. from a parent or guardian. */
+"_payment_pending_error" = "Osto on käsittelyssä, ja on käytettävissä hyväksynnän jälkeen.";
+
+/* There is no transaction log present */
+"_transaction_log_not_available_" = "Tapahtumalokia ei ole käytettävissä";
+
+/* Transaction log entry in logs */
+"_transaction_log_" = "Tapahtumaloki";
+
+/* Footer note that is visible across the whole flow of the PCAP session */
+"_pcap_capture_file_storage" = "The troubleshooting file is stored on your device and is not sent to Proton unless you share it. It captures your VPN traffic, which may include the websites you visit. [Learn more](%@)";
+
+/* Description of the PCAP feature presented to the user before they start the PCAP session */
+"_pcap_capture_feature_description" = "Reproduce a specific issue you’re facing when using Proton VPN to get help from our customer support team.\n\nThe app will create a file containing technical details about your VPN connection.";
+
+/* Directions to the user shown on the active PCAP session view */
+"_pcap_capture_session_directions" = "Reproduce the issue then stop the capture.";
+
+/* Format: mm:ss / mm:ss. Left hand side is the counter, right hand side is the maximum allowed time */
+"_pcap_capture_session_duration" = "%@ / %@";
+
+/* Header of the active PCAP session view */
+"_pcap_capture_session_capturing" = "Capturing";
+
+/* Header of the pending PCAP session view */
+"_pcap_capture_session_pending" = "Pending connection";
+
+/* Button title on the PCAP export view. Presents a share sheet to save the file outside of the app */
+"_pcap_capture_session_export" = "Tallenna tiedosto";
+
+/* Header of the PCAP export view */
+"_pcap_capture_session_captured" = "VPN session captured";
+
+/* `it` refers to the exportable `<date>.pcap` file that is available while user sees this text */
+"_pcap_capture_file_sharing" = "You can now share it with our customer support by attaching it in your conversation, or by storing it securely on [Proton Drive](%@) and sharing a public link.";
+
+/* Button title in the PCAP view. Starts the PCAP session */
+"_pcap_capture_session_start" = "Aloita";
+
+/* Button title in the PCAP view. Stops the PCAP session */
+"_pcap_capture_session_stop" = "Pysäytä";
+
+/* Title of an alert when user starts the PCAP session */
+"_pcap_capture_session_should_start_session" = "Start capturing VPN session?";
+
+/* Description of an alert when user starts the PCAP session */
+"_pcap_capture_session_issue_reproduction" = "If possible, apply the same settings and type of connection you used when you first faced the issue.\n\nAim to reproduce the issue in the same way it first happened (browsing the web, using an app, etc.)\n\nWhen you’ve reproduced the issue, you can stop the capture and share the file with the customer support team.";
+
+/* Description of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_description" = "The file will not be stored in the app. Make sure you’ve exported it before discarding.";
+
+/* Title of an alert when user tries dismissing the PCAP sheet */
+"_pcap_capture_discard_title" = "Hylätäänkö tiedosto?";
+
+/* Button title in an alert */
+"_pcap_capture_discard_button" = "Hylkää tiedsto";
+
+/* Commonly used title of a button */
+"_got_it" = "Selvä";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage" = "Ei tarpeeksi tallennustilaa";
+
+/* Description of an alert that presents the reason for PCAP failure */
+"_pcap_capture_low_storage_action_description" = "Tarvitset vähintaan 200Mt vapaata tilaa aloittaaksesi tallennuksen";
+
+/* Title of an alert that presents the reason for PCAP failure */
+"_pcap_capture_failed" = "Capture failed";
+
+/* Title of the alert shown when the VPN server refuses one of the user's requested settings */
+"_local_agent_setting_refused_title" = "Asetuksia ei otettu käyttöön";
+
+/* Alert body shown when the server refuses a named setting. %@ is the setting name, e.g. NetShield */
+"_local_agent_setting_refused_message" = "%@ is not an available setting for this connection.";
+
+/* Alert body shown when the server refuses a setting the app doesn't surface as a named control */
+"_local_agent_setting_refused_message_generic" = "One of your settings is not available for this connection, it has been turned off.";
+
+/* Question asked by the Net Promoter Score survey modal */
+"nps_modal_title" = "How likely are you to recommend Proton VPN to a friend?";
+
+/* Title label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_for_sharing" = "Thanks for sharing";
+
+/* Subtitle label after submitting Net Promoter Score survey */
+"nps_modal_title_thanks_subtitle" = "Your feedback helps us improve Proton VPN.";
+
+/* Caption under the low end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_lower_bound" = "0 is very unlikely";
+
+/* Caption under the high end of the 0-10 Net Promoter Score scale */
+"nps_modal_scale_upper_bound" = "10 is very likely";
+
+/* Label above the optional free-form field of the Net Promoter Score survey */
+"nps_modal_comment_title" = "Please let us know why you gave that rating";
+
+/* Caption marking the Net Promoter Score comment field as not required */
+"nps_modal_comment_optional" = "Optional";
+
+/* Button that submits the Net Promoter Score survey answer */
+"nps_modal_submit" = "Share anonymously";

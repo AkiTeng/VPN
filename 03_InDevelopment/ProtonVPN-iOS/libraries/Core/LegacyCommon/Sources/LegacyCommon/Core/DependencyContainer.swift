@@ -1,0 +1,66 @@
+//
+//  Created on 2022-09-08.
+//
+//  Copyright (c) 2022 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import CommonNetworking
+import Dependencies
+import Domain
+import Foundation
+import ProtonCorePushNotifications
+import Sharing
+import Telemetry
+import VPNShared
+
+open class Container {
+    // Lazy instances - get allocated once, and stay allocated
+    @Dependency(\.networking) var networking
+    private lazy var pushNotificationService: PushNotificationServiceProtocol = PushNotificationService(apiService: networking.apiService)
+
+    // Should be set in apps to the Container object
+    public static var sharedContainer: Container!
+
+    public init() {}
+
+    /// Call this method from `application(didFinishLaunchingWithOptions)` of the app.
+    /// It does preparation work needed at the start of the app, but which can't be done in `init` because it's too early.
+    public func applicationDidFinishLaunching() {
+        Task {
+            @Dependency(\.vpnKeychain) var vpnKeychain
+            @Shared(.firstLaunchReported) var firstLaunchReported
+
+            if !firstLaunchReported {
+                // The app launched for the first time since the last install.
+                // Since the telemetry is on by default, there is no way of disabling this event.
+                // If we remove the app, we'll still be logged in, but the telemetry settings will be reset to it's default, "On" state.
+                @Dependency(\.telemetryService) var telemetryService
+                try? await telemetryService.onboardingEvent(.firstLaunch)
+                $firstLaunchReported.withLock { $0 = true }
+            } else if vpnKeychain.userIsLoggedIn { // we flip this bool only on the second launch and only when the user is logged in
+                @Shared(.isSubsequentLaunch) var isSubsequentLaunch
+                $isSubsequentLaunch.withLock { $0 = true }
+            }
+        }
+    }
+}
+
+// MARK: PushNotificationsServiceFactory
+
+extension Container: PushNotificationServiceFactory {
+    public func makePushNotificationService() -> ProtonCorePushNotifications.PushNotificationServiceProtocol {
+        pushNotificationService
+    }
+}

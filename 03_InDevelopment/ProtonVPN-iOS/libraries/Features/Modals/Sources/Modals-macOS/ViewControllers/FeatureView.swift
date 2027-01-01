@@ -1,0 +1,72 @@
+//
+//  Created on 17/02/2022.
+//
+//  Copyright (c) 2022 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import AppKit
+import Foundation
+import ModalsShared
+import SwiftUI
+import Theme
+
+final class FeatureView: NSView {
+    // MARK: Outlets
+
+    @IBOutlet private var titleLabel: NSTextField!
+    @IBOutlet var iconImageView: NSImageView!
+    @IBOutlet var contentView: NSView!
+
+    override init(frame frameRect: NSRect) {
+        super.init(frame: frameRect)
+        setup()
+    }
+
+    required init?(coder decoder: NSCoder) {
+        super.init(coder: decoder)
+        setup()
+    }
+
+    private func setup() {
+        let nib = NSNib(nibNamed: .init(String(describing: type(of: self))), bundle: .module)!
+        nib.instantiate(withOwner: self, topLevelObjects: nil)
+
+        translatesAutoresizingMaskIntoConstraints = false
+        contentView.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(contentView)
+        NSLayoutConstraint.activate([
+            trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
+            leadingAnchor.constraint(equalTo: contentView.leadingAnchor),
+            topAnchor.constraint(equalTo: contentView.topAnchor),
+            bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
+        ])
+    }
+
+    // MARK: Properties
+
+    var feature: Feature? {
+        didSet {
+            guard let feature else { return }
+            iconImageView.contentTintColor = .color(.icon, [.interactive, .active])
+            iconImageView.image = feature.image
+            titleLabel.attributedStringValue = (feature.title() ?? "")
+                .attributedString(
+                    size: AppTheme.FontSize.heading4.rawValue,
+                    color: NSColor.color(.text),
+                    boldStrings: feature.boldTitleElements()
+                )
+        }
+    }
+}

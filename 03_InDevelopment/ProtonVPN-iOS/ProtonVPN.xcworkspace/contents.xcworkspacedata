@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Modified 2027-01-01: iOS source snapshot, see README.md. GPLv3. -->
+<Workspace
+   version = "1.0">
+   <Group
+      location = "container:"
+      name = "Libraries">
+      <Group
+         location = "container:"
+         name = "External">
+         <FileRef
+            location = "group:external/vpn-core-apple">
+         </FileRef>
+         <FileRef
+            location = "group:external/protoncore">
+         </FileRef>
+         <FileRef
+            location = "group:external/apple-fusion">
+         </FileRef>
+      </Group>
+      <Group
+         location = "container:"
+         name = "Foundations">
+         <FileRef
+            location = "group:libraries/Foundations/UITestsHelpers">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/Domain">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/Ergonomics">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/PMLogger">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/Strings">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/Theme">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Foundations/WidgetReload">
+         </FileRef>
+      </Group>
+      <Group
+         location = "container:"
+         name = "Shared">
+         <FileRef
+            location = "group:libraries/Shared/CommonNetworking">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/Connection">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/ConnectionInventory">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/ExtensionIPC">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/Localization">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/Persistence">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/WidgetIntents">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Shared/Telemetry">
+         </FileRef>
+      </Group>
+      <Group
+         location = "container:"
+         name = "Core">
+         <FileRef
+            location = "group:libraries/Core/LegacyCommon">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Core/NEHelper">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Core/SharedViews">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Core/NEProviders">
+         </FileRef>
+      </Group>
+      <Group
+         location = "container:"
+         name = "Features">
+         <FileRef
+            location = "group:libraries/Features/Announcement">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/BugReport">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/ConnectionDetails">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/ConnectWidget">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/Countries">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/Home">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/ios_app">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/Modals">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/NetShield">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/Payments">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/Settings">
+         </FileRef>
+         <FileRef
+            location = "group:libraries/Features/PCAP">
+         </FileRef>
+      </Group>
+      <Group
+         location = "container:"
+         name = "Shells">
+         <FileRef
+            location = "group:libraries/Shells/Tabular">
+         </FileRef>
+      </Group>
+   </Group>
+   <Group
+      location = "container:"
+      name = "SampleApps">
+      <FileRef
+         location = "group:sampleapps/BugReportSampleiOSApp/BugReportSampleiOSApp.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:sampleapps/ModalsSampleApp/ModalsSampleApp.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:sampleapps/SearchSampleApp/SearchSampleApp.xcodeproj">
+      </FileRef>
+   </Group>
+   <FileRef
+      location = "group:apps/ios/iOS.xcodeproj">
+   </FileRef>
+</Workspace>

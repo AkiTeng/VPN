@@ -1,0 +1,278 @@
+{
+  "configurations": [
+    {
+      "id": "AC2710D2-2ECD-4706-9ADF-3D70C8B8E37B",
+      "name": "Configuration 1",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "environmentVariableEntries": [
+      {
+        "key": "CI_PROJECT_DIR",
+        "value": "$(CI_PROJECT_DIR)"
+      }
+    ],
+    "language": "en",
+    "region": "US",
+    "targetForVariableExpansion": {
+      "containerPath": "container:iOS.xcodeproj",
+      "identifier": "791DE5D8208DDA3000A29EA5",
+      "name": "ProtonVPN"
+    }
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Announcement",
+        "identifier": "AnnouncementTests",
+        "name": "AnnouncementTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/BugReport",
+        "identifier": "BugReportTests",
+        "name": "BugReportTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/CommonNetworking",
+        "identifier": "CommonNetworkingTests",
+        "name": "CommonNetworkingTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/ConnectWidget",
+        "identifier": "ConnectWidgetTests",
+        "name": "ConnectWidgetTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/ConnectionDetails",
+        "identifier": "ConnectionDetailsTests",
+        "name": "ConnectionDetailsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/ConnectionInventory",
+        "identifier": "ConnectionInventoryTests",
+        "name": "ConnectionInventoryTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Connection",
+        "identifier": "ConnectionTests",
+        "name": "ConnectionTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Countries",
+        "identifier": "CountriesTests",
+        "name": "CountriesTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/Domain",
+        "identifier": "DomainTests",
+        "name": "DomainTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/Ergonomics",
+        "identifier": "ErgonomicsTests",
+        "name": "ErgonomicsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/ExtensionIPC",
+        "identifier": "ExtensionIPCTests",
+        "name": "ExtensionIPCTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Connection",
+        "identifier": "ExtensionManagerTests",
+        "name": "ExtensionManagerTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Connection",
+        "identifier": "HermesTests",
+        "name": "HermesTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Home",
+        "identifier": "HomeTests",
+        "name": "HomeTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/Ergonomics",
+        "identifier": "IPCErgonomicsTests",
+        "name": "IPCErgonomicsTests"
+      }
+    },
+    {
+      "skippedTests": [
+        "ConnectionSwitchingTests/testUserPlanChangingFromFreeToPlusAndConnectingToPaidServerThruQuickConnect()",
+        "LocalizationUtilityTests"
+      ],
+      "target": {
+        "containerPath": "container:../../libraries/Core/LegacyCommon",
+        "identifier": "LegacyCommonTests",
+        "name": "LegacyCommonTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Localization",
+        "identifier": "LocalizationTests",
+        "name": "LocalizationTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Home",
+        "identifier": "MapModelTests",
+        "name": "MapModelTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Modals",
+        "identifier": "ModalsTests",
+        "name": "ModalsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/NetShield",
+        "identifier": "NetShieldTests",
+        "name": "NetShieldTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/Ergonomics",
+        "identifier": "NetworkErgonomicsTests",
+        "name": "NetworkErgonomicsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/PCAP",
+        "identifier": "PCAPTests",
+        "name": "PCAPTests"
+      }
+    },
+    {
+      "skippedTests": [
+        "FileLogHandlerTests",
+        "FileLogHandlerTests/testCreatesFile()",
+        "FileLogHandlerTests/testDeletesOldFiles()",
+        "FileLogHandlerTests/testRotatesFiles()"
+      ],
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/PMLogger",
+        "identifier": "PMLoggerTests",
+        "name": "PMLoggerTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Payments",
+        "identifier": "PaymentsTests",
+        "name": "PaymentsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Persistence",
+        "identifier": "PersistenceTests",
+        "name": "PersistenceTests"
+      }
+    },
+    {
+      "skippedTests": [
+        "ProtonVPNUITests"
+      ],
+      "target": {
+        "containerPath": "container:iOS.xcodeproj",
+        "identifier": "791DE5EE208DDA3200A29EA5",
+        "name": "ProtonVPNTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/Settings",
+        "identifier": "SettingsTests",
+        "name": "SettingsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Foundations/Ergonomics",
+        "identifier": "SharedErgonomicsTests",
+        "name": "SharedErgonomicsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shells/Tabular",
+        "identifier": "TabularTests",
+        "name": "TabularTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/Telemetry",
+        "identifier": "TelemetryTests",
+        "name": "TelemetryTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Core/NEHelper",
+        "identifier": "VPNAppCoreTests",
+        "name": "VPNAppCoreTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Core/NEHelper",
+        "identifier": "VPNSharedTests",
+        "name": "VPNSharedTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Shared/WidgetIntents",
+        "identifier": "WidgetIntentsTests",
+        "name": "WidgetIntentsTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:../../libraries/Features/ios_app",
+        "identifier": "ios_appTests",
+        "name": "ios_appTests"
+      }
+    }
+  ],
+  "version": 1
+}

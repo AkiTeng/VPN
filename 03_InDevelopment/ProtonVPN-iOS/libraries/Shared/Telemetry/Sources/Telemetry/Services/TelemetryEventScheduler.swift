@@ -1,0 +1,115 @@
+//
+//  Created on 09/11/2023.
+//
+//  Copyright (c) 2023 Proton AG
+//
+//  ProtonVPN is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  ProtonVPN is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with ProtonVPN.  If not, see <https://www.gnu.org/licenses/>.
+
+import CommonNetworking
+import Dependencies
+import Foundation
+import VPNAppCore
+
+public class TelemetryEventScheduler {
+    struct Error: Swift.Error {
+        let localizedDescription: String
+    }
+
+    private let isBusiness: Bool
+    private let buffer: TelemetryBuffer
+    @Dependency(\.networking) private var networking
+
+    @Dependency(\.credentialsProvider) private var credentialsProvider
+
+    @Dependency(\.telemetryAPIClient) var telemetryAPI
+
+    private let encoder: JSONEncoder = {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = .prettyPrinted
+        return encoder
+    }()
+
+    public init(isBusiness: Bool) async {
+        self.isBusiness = isBusiness
+        self.buffer = await TelemetryBuffer(retrievingFromStorage: true, bufferType: isBusiness ? .businessEvents : .telemetryEvents)
+    }
+
+    /// Whether this scheduler may send the event it was just handed.
+    private var mayReport: Bool {
+        isBusiness ? businessEvents : TelemetryOptIn.sharesUsageData
+    }
+
+    private var businessEvents: Bool {
+        credentialsProvider.businessEvents
+    }
+
+    /// This should be the single point of reporting telemetry events. Before we do anything with the event,
+    /// we need to check if the user agreed to collecting telemetry data or the B2B requires it.
+    public func report(event: any TelemetryEvent) async throws {
+        if mayReport {
+            try await sendEvent(event)
+        } else {
+            throw Error(localizedDescription: "Didn't send \(isBusiness ? "Business" : "Telemetry") event, feature disabled")
+        }
+    }
+
+    /// Sends event to API or saves to buffer for sending later.
+    ///
+    /// We'll first check if we should save the events to storage in case that the network call fails.
+    ///
+    /// If we shouldn't, then we'll just try sending the event and log failure if the call fails.
+    ///
+    /// Otherwise we check if the buffer is not empty, if it isn't, save to to the end of the queue
+    /// and try sending all the buffered events immediately after that.
+    ///
+    /// If the buffer is empty, try to send the event to out API, if it fails, save it to the buffer.
+    private func sendEvent(_ event: any TelemetryEvent) async throws {
+        guard await buffer.events.isEmpty else {
+            try await scheduleEvent(event)
+            await sendScheduledEvents()
+            return
+        }
+        do {
+            let response = try await telemetryAPI.flushEvent(event: event.toJSONDictionary(), isBusiness: isBusiness)
+            log.info("Event sent with code: \(response.code) \(event) ", category: .telemetry)
+        } catch {
+            log.warning("Failed to send telemetry event: \(event) with error: \(error), saving to storage.", category: .telemetry)
+            try await scheduleEvent(event)
+        }
+    }
+
+    /// Save the event to local storage
+    private func scheduleEvent(_ event: any TelemetryEvent) async throws {
+        let bufferedEvent: TelemetryBuffer.BufferedEvent
+        do {
+            bufferedEvent = try .init(encoder.encode(event), id: UUID())
+            try await buffer.save(event: bufferedEvent)
+        } catch {
+            throw Error(localizedDescription: "Failed scheduling telemetry event: \(event), error: \(error)")
+        }
+        log.debug("Telemetry event scheduled:\n\(String(data: bufferedEvent.data, encoding: .utf8)!)", category: .telemetry)
+    }
+
+    /// Send all telemetry events safely, if the closure won't throw an error, the buffer will purge its storage
+    private func sendScheduledEvents() async {
+        await buffer.scheduledEvents { [telemetryAPI] events in
+            do {
+                let response = try await telemetryAPI.flushMultipleEvents(events: events, isBusiness: isBusiness)
+                log.info("Events: \(events) sent with code: \(response.code).", category: .telemetry)
+            } catch {
+                log.warning("Failed to send scheduled telemetry events, leaving in storage: \(events)", category: .telemetry)
+            }
+        }
+    }
+}

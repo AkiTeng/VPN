@@ -1,0 +1,239 @@
+//
+//  AuthKeychain.swift
+//  vpncore - Created on 26.06.19.
+//
+//  Copyright (c) 2019 Proton Technologies AG
+//
+//  This file is part of LegacyCommon.
+//
+//  vpncore is free software: you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation, either version 3 of the License, or
+//  (at your option) any later version.
+//
+//  vpncore is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License
+//  along with LegacyCommon.  If not, see <https://www.gnu.org/licenses/>.
+
+import Dependencies
+import Domain
+import Ergonomics
+import Foundation
+import KeychainAccess
+import PMLogger
+
+public protocol AuthKeychainHandle {
+    var username: String? { get }
+    var userId: String? { get }
+    var usernameCachedOrFetched: String? { get }
+    var userIdCachedOrFetched: String? { get }
+    /// Whenever we try storing credentials or fetching them from keychain
+    /// We also save them to memory as a quick cache that would save us
+    /// a lot of trips to the keychain.
+    func saveToCache(_ credentials: AuthCredentials?)
+    func fetch(forContext: AppContext?) -> AuthCredentials?
+    func fetch(forContext: AppContext?) throws -> AuthCredentials
+    func store(_ credentials: AuthCredentials, forContext: AppContext?, source: AuthCredentialsSource) throws
+    func clear(_ reason: ClearKeychainReason)
+}
+
+public extension AuthKeychainHandle {
+    var usernameCachedOrFetched: String? {
+        username ?? fetch()?.username
+    }
+
+    var userIdCachedOrFetched: String? {
+        userId ?? fetch()?.userId
+    }
+}
+
+public enum AuthCredentialsSource {
+    case sessionObtained
+    case additionalCredentialsInfoObtained
+    case credentialsUpdated
+    case userLogin
+    case passwordChange
+}
+
+public enum ClearKeychainReason {
+    case logOutCleanup
+    case recoveryAttemptFromAFailedKeychainWrite
+    case authenticatedSessionInvalidated
+    case guestModeCleanup
+    case clearApplicationData
+}
+
+public extension AuthKeychainHandle {
+    func fetch() -> AuthCredentials? {
+        let credentials: AuthCredentials? = fetch(forContext: nil)
+        saveToCache(credentials)
+        return credentials
+    }
+
+    func fetch() throws -> AuthCredentials {
+        let credentials: AuthCredentials = try fetch(forContext: nil)
+        saveToCache(credentials)
+        return credentials
+    }
+
+    func store(_ credentials: AuthCredentials, source: AuthCredentialsSource) throws {
+        saveToCache(credentials)
+        try store(credentials, forContext: nil, source: source)
+    }
+}
+
+struct AuthKeychainHandleDependencyKey: DependencyKey {
+    static let liveValue: AuthKeychainHandle = AuthKeychain.default
+    static let testValue: AuthKeychainHandle = MockAuthKeychain()
+}
+
+public extension DependencyValues {
+    var authKeychain: AuthKeychainHandle {
+        get { self[AuthKeychainHandleDependencyKey.self] }
+        set { self[AuthKeychainHandleDependencyKey.self] = newValue }
+    }
+}
+
+public final class AuthKeychain {
+    private enum StorageKey {
+        static let authCredentials = "authCredentials"
+
+        static let contextKeys: [AppContext: String] = [
+            .mainApp: authCredentials,
+            .wireGuardExtension: "\(authCredentials)_\(AppContext.wireGuardExtension)",
+        ]
+    }
+
+    public static let `default`: AuthKeychainHandle = AuthKeychain()
+
+    static let dispatchQueue = DispatchQueue(
+        label: "ch.protonvpn.VPNShared.AuthKeychain",
+        attributes: .concurrent
+    )
+    @ConcurrentlyReadable(queue: AuthKeychain.dispatchQueue)
+    public var username: String? = nil
+
+    @ConcurrentlyReadable(queue: AuthKeychain.dispatchQueue)
+    public var userId: String? = nil
+
+    public static func fetch() -> AuthCredentials? {
+        `default`.fetch()
+    }
+
+    public static func store(_ credentials: AuthCredentials, source: AuthCredentialsSource) throws {
+        try `default`.store(credentials, source: source)
+    }
+
+    public static func clear(_ reason: ClearKeychainReason) {
+        `default`.clear(reason)
+    }
+
+    private let keychain = KeychainActor()
+
+    @Dependency(\.appContext) private var context
+}
+
+extension AuthKeychain: AuthKeychainHandle {
+    public func saveToCache(_ credentials: AuthCredentials?) {
+        AuthKeychain.dispatchQueue.sync(flags: .barrier) {
+            self._username.unsafeUpdateNoSync { $0 = credentials?.username }
+            self._userId.unsafeUpdateNoSync { $0 = credentials?.userId }
+        }
+    }
+
+    private var defaultStorageKey: String {
+        storageKey(forContext: context) ?? StorageKey.authCredentials
+    }
+
+    private func storageKey(forContext context: AppContext) -> String? {
+        StorageKey.contextKeys[context]
+    }
+
+    public func fetch(forContext context: AppContext?) -> AuthCredentials? {
+        do {
+            // Explicitly state type as AuthCredentials to resolve ambiguity between throwing and non throwing functions
+            let credentials: AuthCredentials = try fetch(forContext: context)
+            return credentials
+        } catch {
+            if let keychainError = error as? KeychainError, case let .credentialsMissing(key) = keychainError {
+                log.debug("Credentials missing from auth keychain", metadata: ["storageKey": "\(key)"])
+                return nil
+            }
+            log.error("Failed to fetch auth credentials", category: .keychain, metadata: ["error": "\(error)"])
+            return nil
+        }
+    }
+
+    public func fetch(forContext context: AppContext?) throws -> AuthCredentials {
+        guard let key = (context != nil) ? context.flatMap({ storageKey(forContext: $0) }) : defaultStorageKey else {
+            throw KeychainError.credentialsMissing("No valid storage key found.")
+        }
+
+        guard let data = try keychain.getData(key) else {
+            throw KeychainError.credentialsMissing(key)
+        }
+
+        do {
+            return try JSONDecoder().decode(AuthCredentials.self, from: data)
+        } catch {
+            try? keychain.remove(key)
+            log.error("Failed to decode AuthCredentials; removed stale keychain entry", category: .keychain, metadata: ["error": "\(error)", "storageKey": "\(key)"])
+            throw KeychainError.credentialsMissing(key)
+        }
+    }
+
+    public func store(_ credentials: AuthCredentials, forContext context: AppContext?, source: AuthCredentialsSource) throws {
+        var key = defaultStorageKey
+        if let context, let contextKey = storageKey(forContext: context) {
+            key = contextKey
+        }
+        #if DEBUG
+            log.debug("Storing auth credentials, source: \(source), \(credentials.debugDescription)", category: .keychain)
+        #else
+            log.debug("Storing auth credentials, source: \(source)", category: .keychain, metadata: ["key": "\(key)", "guest": "\(credentials.isCredentialLess)"])
+        #endif
+
+        do {
+            let fetched: AuthCredentials? = fetch(forContext: context)
+            let credsWithScopes = credentials.withAddedScopes(fetched?.scopes ?? [])
+            let data = try JSONEncoder().encode(credsWithScopes)
+            try keychain.set(data, key: key)
+        } catch {
+            log.error("Keychain (auth) write error: \(error). Will clean and retry.", category: .keychain, metadata: ["error": "\(error)"])
+            do { // In case of error try to clean keychain and retry with storing data
+                clear(.recoveryAttemptFromAFailedKeychainWrite)
+                let data = try JSONEncoder().encode(credentials)
+                try keychain.set(data, key: key)
+            } catch let error2 {
+                #if os(macOS)
+                    log.error("Keychain (auth) write error: \(error2). Will lock keychain to try to recover from this error.", category: .keychain, metadata: ["error": "\(error2)"])
+                    do { // Last chance. Locking/unlocking keychain sometimes helps.
+                        SecKeychainLock(nil)
+                        let data = try JSONEncoder().encode(credentials)
+                        try keychain.set(data, key: key)
+                    } catch let error3 {
+                        log.error("Keychain (auth) write error. Giving up.", category: .keychain, metadata: ["error": "\(error3)"])
+                        throw error3
+                    }
+                #else
+                    log.error("Keychain (auth) write error. Giving up.", category: .keychain, metadata: ["error": "\(error2)"])
+                    throw error2
+                #endif
+            }
+        }
+    }
+
+    public func clear(_ reason: ClearKeychainReason) {
+        log.debug("Clearing auth credentials from keychain, reason: \(reason)", category: .keychain)
+        keychain.clear(contextValues: [String](StorageKey.contextKeys.values))
+        saveToCache(nil)
+    }
+}
+
+public enum KeychainError: Error {
+    case credentialsMissing(String)
+}
