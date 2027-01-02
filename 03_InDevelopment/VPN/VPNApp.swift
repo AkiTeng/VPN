@@ -12,7 +12,7 @@ let ink = Color(red:0.16,green:0.16,blue:0.18)
 }
 
 enum Panel: String, Identifiable {
-    case places = "所有位置", plan = "会员方案", map = "位置地图", settings = "设置", mesh = "网状网络", stats = "统计数据"
+    case places = "所有位置", map = "位置地图", settings = "设置", mesh = "网状网络", stats = "统计数据"
     var id: String { rawValue }
 }
 enum Phase { case idle, pending, active }
@@ -43,8 +43,11 @@ struct Home: View {
     @State var phase = Phase.idle
     @State var start = Date()
     @State var used = 0
+    @State private var freeUsed = 0
     @State var pendingSwitch: Place?
-    @State var pro = false
+    @State var membership: Subscription?
+    @State private var showingPlans = false
+    var pro: Bool { membership != nil }
     @State var mesh = false
     @AppStorage("confirm") var confirm = true
     @State private var selected: AppTab = {
@@ -55,13 +58,13 @@ struct Home: View {
     }()
     let timer = Timer.publish(every:1,on:.main,in:.common).autoconnect()
     var remaining: String {
-        let seconds = max(0,1800-used)
+        let seconds = max(0,1800-freeUsed)
         return String(format:"%02d:%02d",seconds/60,seconds%60)
     }
 
     func connect() {
         if phase != .idle { phase = .idle }
-        else if !pro && used >= 1800 { panel = .plan }
+        else if !pro && freeUsed >= 1800 { showingPlans = true }
         else { phase = .pending }
     }
     func choose(_ item: Place) {
@@ -79,6 +82,13 @@ struct Home: View {
 
     var body: some View {
         tabs
+            .fullScreenCover(isPresented: $showingPlans) {
+                SubscriptionView(current: membership) { selection in
+                    membership = selection
+                    if selection == nil && freeUsed >= 1800 { phase = .idle }
+                    showingPlans = false
+                }
+            }
             .sheet(item: $panel, onDismiss: { query = "" }) { page in detail(page) }
             .alert("切换到" + (pendingSwitch?.name ?? "") + "？", isPresented: Binding(get:{ pendingSwitch != nil },set:{ if !$0 { pendingSwitch = nil } })) {
                 Button("切换") { if let item = pendingSwitch { change(item) } }
@@ -94,8 +104,9 @@ struct Home: View {
                 guard phase == .active else { return }
                 let elapsed = max(0,Int(date.timeIntervalSince(start)))
                 used += elapsed
+                if !pro { freeUsed += elapsed }
                 start.addTimeInterval(Double(elapsed))
-                if !pro && used >= 1800 { used = 1800; phase = .idle; panel = .plan }
+                if !pro && freeUsed >= 1800 { freeUsed = 1800; phase = .idle; showingPlans = true }
             }
     }
 
@@ -179,7 +190,7 @@ struct Home: View {
     }
 
     private var planButton: some View {
-        Button { panel = .plan } label: {
+        Button { showingPlans = true } label: {
             HStack(spacing:12) {
                 Image(systemName:"sailboat.fill").font(.title3).foregroundStyle(.white)
                     .frame(width:40,height:40).background(blue,in:RoundedRectangle(cornerRadius:10))
@@ -244,7 +255,7 @@ struct Home: View {
                     Spacer()
                 }.padding(.bottom,12)
                 Button(action:connect) {
-                    Text(phase == .idle ? (!pro && used >= 1800 ? "查看会员方案" : "保护连接安全") : phase == .pending ? "取消连接" : "断开连接")
+                    Text(phase == .idle ? (!pro && freeUsed >= 1800 ? "查看会员方案" : "保护连接安全") : phase == .pending ? "取消连接" : "断开连接")
                         .font(.system(size:16,weight:.semibold)).foregroundStyle(.white)
                         .frame(maxWidth:.infinity,minHeight:49).background(blue,in:Capsule())
                 }
