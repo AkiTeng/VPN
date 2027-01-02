@@ -136,28 +136,34 @@ struct SubscriptionView: View {
                 .clipShape(RoundedRectangle(cornerRadius: 12))
                 .overlay(RoundedRectangle(cornerRadius: 12).stroke(expanded ? blue : .gray))
         }
-        .overlay(alignment: .bottom) {
+        .overlay(alignment: .top) {
             if expanded {
-                VStack(spacing: 0) {
-                    ForEach(Billing.allCases, id: \.self) { cycle in
-                        Button {
-                            selection.billing = cycle
-                            expanded = false
-                        } label: {
-                            HStack {
-                                Text(cycle.rawValue)
-                                Text(cycle == .annual ? "最高立省 50%" : "立省 0%")
-                                    .font(.caption).foregroundStyle(cycle == .annual ? blue : .gray)
-                                Spacer()
-                                if selection.billing == cycle { Image(systemName: "checkmark").foregroundStyle(.teal) }
-                            }.padding(.horizontal, 16).frame(minHeight: 44).contentShape(Rectangle())
-                        }
-                    }
-                }.padding(.vertical, 4).background(.white, in: RoundedRectangle(cornerRadius: 14))
-                    .shadow(color: .black.opacity(0.16), radius: 10, y: 6)
-                    .alignmentGuide(.bottom) { d in d[.top] - 4 }
+                GeometryReader { bounds in
+                    cycleOptions.offset(y: bounds.size.height + 4)
+                }
             }
         }
+    }
+
+    private var cycleOptions: some View {
+        VStack(spacing: 0) {
+            ForEach(Billing.allCases, id: \.self) { cycle in
+                Button {
+                    selection.billing = cycle
+                    expanded = false
+                } label: {
+                    HStack {
+                        Text(cycle.rawValue)
+                        Text(cycle == .annual ? "最高立省 50%" : "立省 0%")
+                            .font(.caption).foregroundStyle(cycle == .annual ? blue : .gray)
+                        Spacer()
+                        if selection.billing == cycle { Image(systemName: "checkmark").foregroundStyle(.teal) }
+                    }.padding(.horizontal, 16).frame(minHeight: 44).contentShape(Rectangle())
+                }
+            }
+        }.padding(.vertical, 4).background(.white, in: RoundedRectangle(cornerRadius: 14))
+            .shadow(color: .black.opacity(0.16), radius: 10, y: 6)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     private func card(_ plan: Subscription) -> some View {
@@ -173,21 +179,25 @@ struct SubscriptionView: View {
                     Label("热门选项", systemImage: "sparkles").font(.caption.bold())
                         .frame(maxWidth: .infinity, minHeight: 27)
                 }
-                VStack(spacing: 6) {
-                    HStack {
+                HStack {
+                    VStack(alignment: .leading, spacing: 5) {
                         Text(plan.tier.rawValue).font(.body.bold())
-                        Spacer()
-                        Text(plan.annual ? "立省 \(plan.discount)%" : "月付示例价")
-                            .font(.caption).foregroundStyle(blue).padding(.horizontal, 7)
-                            .padding(.vertical, 3).background(blue.opacity(0.06), in: Capsule())
+                        if plan.annual {
+                            HStack(spacing: 4) {
+                                Text(plan.renewal).strikethrough().foregroundStyle(.secondary)
+                                Text(plan.total).bold()
+                            }
+                        }
                     }
-                    HStack(spacing: 4) {
-                        if plan.annual { Text(plan.renewal).strikethrough().foregroundStyle(.secondary) }
-                        Text(plan.total).bold()
-                        Spacer()
-                        Text(plan.annual ? "每月 \(plan.perMonth)" : "每月续订").bold()
-                    }.minimumScaleFactor(0.8)
-                }.padding(14).background(.white, in: shape)
+                    Spacer()
+                    VStack(alignment: .trailing, spacing: 5) {
+                        Text("立省 \(plan.discount)%")
+                            .font(.caption).foregroundStyle(plan.annual ? blue : ink)
+                            .padding(.horizontal, 7).padding(.vertical, 3)
+                            .background(plan.annual ? blue.opacity(0.06) : .gray.opacity(0.12), in: Capsule())
+                        Text("每月 \(plan.perMonth)").bold()
+                    }
+                }.minimumScaleFactor(0.8).padding(14).background(.white, in: shape)
                     .overlay(shape.strokeBorder(selected ? blue : .clear, lineWidth: 2))
             }
             .background {

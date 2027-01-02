@@ -3,12 +3,12 @@ import Foundation
 enum Tier: String, CaseIterable {
     case basic = "基本", complete = "完整", ultimate = "至尊完整"
 
-    // Prices in US cents. Monthly billing uses demo values.
+    // Prices in US cents. Values match the annual and monthly reference screens.
     var prices: (intro: Int, renewal: Int, monthly: Int, discount: Int) {
         switch self {
-        case .basic: (5990, 9999, 1299, 40)
-        case .complete: (6199, 12499, 1499, 50)
-        case .ultimate: (8390, 16999, 1999, 50)
+        case .basic: (5990, 9999, 1399, 40)
+        case .complete: (6199, 12499, 1899, 50)
+        case .ultimate: (8390, 16999, 2099, 50)
         }
     }
 
@@ -41,7 +41,7 @@ struct Subscription: Equatable {
     var perMonth: String { annual ? dollars((tier.prices.intro + 6) / 12) : total }
     var terms: String {
         annual ? "仅限新用户。首年 \(total)，之后每年自动续费 \(renewal)。"
-               : "月付示例价 \(total)，每月按相同价格续费。"
+               : "每月按 \(total) 续订，直到取消为止。"
     }
 
     private func dollars(_ cents: Int) -> String {
