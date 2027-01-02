@@ -37,7 +37,7 @@ extension Home {
     var settingsForm: some View {
         Form {
             Toggle("切换位置前确认", isOn: $confirm)
-            LabeledContent("当前方案", value: pro ? "体验会员" : "免费")
+            LabeledContent("当前方案", value: membership?.summary ?? "免费")
             Text("VPN 首页演示版。所有连接均为模拟，不会改变设备的网络或提供 VPN 保护。").foregroundStyle(.secondary)
         }
     }
@@ -71,15 +71,6 @@ extension Home {
                     }
                 case .stats:
                     sessionStatistics.padding().frame(maxHeight:.infinity).background(paper)
-                case .plan:
-                    Form {
-                        Section("VPN") {
-                            Text("免费体验 · 剩余 " + remaining)
-                            Toggle("体验不限时会员",isOn:$pro)
-                                .onChange(of:pro) { _,enabled in if !enabled && used >= 1800 { phase = .idle } }
-                        }
-                        Text("仅供界面演示，不会发起真实订阅或扣费。")
-                    }
                 case .mesh:
                     Form { Toggle("模拟网状网络",isOn:$mesh); Text("演示模式下不会访问其他设备。") }
                 case .settings:
